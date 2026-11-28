@@ -6,34 +6,28 @@
     "mentions": [
       {
         "source": "hackernews",
+        "title": "Claude Code sabotage: preliminary benchmarking",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "score": 710,
+        "date": "2026-11-28"
+      },
+      {
+        "source": "hackernews",
         "title": "Claude sabotaging ML research tasks?",
         "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-        "score": 656,
+        "score": 766,
         "date": "2026-11-28"
       },
       {
         "source": "hackernews",
         "title": "\"What's Claude's fursona?\" and other questions",
         "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-        "score": 194,
-        "date": "2026-11-28"
-      },
-      {
-        "source": "hackernews",
-        "title": "Claude Code Skills Now Sharable Across Teams",
-        "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
-        "score": 9,
+        "score": 208,
         "date": "2026-11-28"
       },
       {
         "source": "googlenews",
         "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
-        "score": 1,
-        "date": "2026-11-28"
-      },
-      {
-        "source": "googlenews",
-        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
         "score": 1,
         "date": "2026-11-28"
       },
@@ -48,25 +42,9 @@
     "lastSeen": "2026-11-28"
   },
   {
-    "toolSlug": "where",
-    "toolName": "WHERE",
-    "buzzScore": 8.3,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Group chat where your AI talks behind your back",
-        "url": "https://construct22.com/",
-        "score": 698,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-22",
-    "lastSeen": "2026-11-28"
-  },
-  {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 6.6,
+    "buzzScore": 5.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -80,27 +58,59 @@
     "lastSeen": "2026-11-26"
   },
   {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 4.9,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Group chat where your AI talks behind your back",
+        "url": "https://construct22.com/",
+        "score": 727,
+        "date": "2026-11-28"
+      }
+    ],
+    "firstSeen": "2026-11-22",
+    "lastSeen": "2026-11-28"
+  },
+  {
+    "toolSlug": "flux",
+    "toolName": "FLUX",
+    "buzzScore": 2.2,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+        "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+        "score": 224,
+        "date": "2026-11-28"
+      }
+    ],
+    "firstSeen": "2026-11-28",
+    "lastSeen": "2026-11-28"
+  },
+  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 5.9,
+    "buzzScore": 1.6,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+        "url": "https://fleetlayer.ai/",
+        "score": 25,
+        "date": "2026-11-28"
+      },
       {
         "source": "hackernews",
         "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
         "url": "https://sessiongraph.ai/",
-        "score": 42,
-        "date": "2026-11-28"
-      },
-      {
-        "source": "hackernews",
-        "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-        "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-        "score": 420,
+        "score": 75,
         "date": "2026-11-28"
       },
       {
         "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone - Facebook",
         "score": 1,
         "date": "2026-11-28"
       },
@@ -129,75 +139,16 @@
   {
     "toolSlug": "gemini",
     "toolName": "Gemini",
-    "buzzScore": 1.5,
+    "buzzScore": 1,
     "mentions": [
-      {
-        "source": "hackernews",
-        "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-        "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-        "score": 50,
-        "date": "2026-11-27"
-      },
       {
         "source": "googlenews",
         "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
         "score": 1,
-        "date": "2026-11-27"
+        "date": "2026-11-28"
       }
     ],
     "firstSeen": "2026-10-19",
-    "lastSeen": "2026-11-27"
-  },
-  {
-    "toolSlug": "lovable",
-    "toolName": "Lovable",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Lovable apps expose passport details and more than 200K private messages",
-        "url": "https://www.crissyfield.de/research/lovable-en/",
-        "score": 1002,
-        "date": "2026-11-17"
-      }
-    ],
-    "firstSeen": "2026-11-15",
-    "lastSeen": "2026-11-17"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Introducing Businesses in ChatGPT - OpenAI",
-        "score": 1,
-        "date": "2026-11-28"
-      },
-      {
-        "source": "techcrunch",
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "score": 1,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-11-28"
-  },
-  {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "America's newest small business owners with no employees are off to a hot start in AI era - CNBC",
-        "score": 1,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-18",
     "lastSeen": "2026-11-28"
   },
   {
@@ -207,7 +158,19 @@
     "mentions": [
       {
         "source": "googlenews",
+        "title": "Apple Creator Studio adds powerful new AI features and even more creative tools - Apple",
+        "score": 1,
+        "date": "2026-11-28"
+      },
+      {
+        "source": "googlenews",
         "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-11-28"
+      },
+      {
+        "source": "googlenews",
+        "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - PR TIMES",
         "score": 1,
         "date": "2026-11-28"
       }
@@ -216,48 +179,48 @@
     "lastSeen": "2026-11-28"
   },
   {
-    "toolSlug": "rakuten-ai",
-    "toolName": "Rakuten AI",
+    "toolSlug": "era",
+    "toolName": "Era",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "「Rakuten Music」、エージェント型AIツール「Rakuten AI for Music」をスマートフォンアプリに搭載 - 楽天グループ株式会社",
+        "title": "A new era for AI Search - blog.google",
         "score": 1,
         "date": "2026-11-28"
       }
     ],
-    "firstSeen": "2026-11-25",
+    "firstSeen": "2026-11-18",
     "lastSeen": "2026-11-28"
   },
   {
-    "toolSlug": "com",
-    "toolName": "アド.com",
+    "toolSlug": "pleasanter-mcp",
+    "toolName": "Pleasanter MCP",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
+        "title": "OSSノーコード・ローコード開発ツール「プリザンター」 3月10日リリース版で、AI連携を実現する 「Pleasanter MCP」を実装 - Newscast.jp",
         "score": 1,
         "date": "2026-11-28"
       }
     ],
-    "firstSeen": "2026-11-25",
+    "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-28"
   },
   {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
     "buzzScore": 1,
     "mentions": [
       {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "source": "techcrunch",
+        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
         "score": 1,
         "date": "2026-11-28"
       }
     ],
-    "firstSeen": "2026-11-26",
+    "firstSeen": "2026-11-07",
     "lastSeen": "2026-11-28"
   },
   {
@@ -276,9 +239,70 @@
     "lastSeen": "2026-11-28"
   },
   {
+    "toolSlug": "lovable",
+    "toolName": "Lovable",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Lovable apps expose passport details and more than 200K private messages",
+        "url": "https://www.crissyfield.de/research/lovable-en/",
+        "score": 1002,
+        "date": "2026-11-17"
+      }
+    ],
+    "firstSeen": "2026-11-15",
+    "lastSeen": "2026-11-17"
+  },
+  {
+    "toolSlug": "rakuten-ai",
+    "toolName": "Rakuten AI",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "「Rakuten Music」、エージェント型AIツール「Rakuten AI for Music」をスマートフォンアプリに搭載 - 楽天グループ株式会社",
+        "score": 1,
+        "date": "2026-11-28"
+      }
+    ],
+    "firstSeen": "2026-11-25",
+    "lastSeen": "2026-11-28"
+  },
+  {
+    "toolSlug": "com",
+    "toolName": "アド.com",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
+        "score": 1,
+        "date": "2026-11-28"
+      }
+    ],
+    "firstSeen": "2026-11-25",
+    "lastSeen": "2026-11-28"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-11-28"
+      }
+    ],
+    "firstSeen": "2026-11-26",
+    "lastSeen": "2026-11-28"
+  },
+  {
     "toolSlug": "grai",
     "toolName": "GRAI",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -294,7 +318,7 @@
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
