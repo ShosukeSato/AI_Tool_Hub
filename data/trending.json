@@ -8,21 +8,26 @@
         "source": "hackernews",
         "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
         "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "score": 950,
+        "score": 979,
         "date": "2026-11-29"
       },
       {
         "source": "hackernews",
-        "title": "Claude sabotaging ML research tasks?",
-        "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-        "score": 793,
+        "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+        "url": "https://twitter.com/nixonist/status/2126542374914650114",
+        "score": 64,
         "date": "2026-11-29"
       },
       {
-        "source": "hackernews",
-        "title": "\"What's Claude's fursona?\" and other questions",
-        "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-        "score": 212,
+        "source": "googlenews",
+        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
+        "score": 1,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "googlenews",
+        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
+        "score": 1,
         "date": "2026-11-29"
       },
       {
@@ -42,9 +47,64 @@
     "lastSeen": "2026-11-29"
   },
   {
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 6,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "score": 516,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "hackernews",
+        "title": "Have You Tried Using Your Agent?",
+        "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+        "score": 14,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "hackernews",
+        "title": "The Tao of Coding with Agent Harnesses",
+        "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+        "score": 6,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "hackernews",
+        "title": "Show HN: Pippin – Message your agents from any device",
+        "url": "https://pippin.chat",
+        "score": 47,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "googlenews",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "score": 1,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "googlenews",
+        "title": "Nvidia launches new tool to keep AI agents from going rogue | CNN Business - CNN",
+        "score": 1,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+        "score": 1,
+        "date": "2026-11-29"
+      }
+    ],
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-11-29"
+  },
+  {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 5.3,
+    "buzzScore": 4.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -60,7 +120,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 4.4,
+    "buzzScore": 4,
     "mentions": [
       {
         "source": "hackernews",
@@ -76,7 +136,7 @@
   {
     "toolSlug": "flux",
     "toolName": "FLUX",
-    "buzzScore": 2,
+    "buzzScore": 1.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -90,72 +150,61 @@
     "lastSeen": "2026-11-28"
   },
   {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 1.7,
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1.2,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Show HN: Pippin – Message your agents from any device",
-        "url": "https://pippin.chat",
-        "score": 33,
-        "date": "2026-11-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "url": "https://fleetlayer.ai/",
-        "score": 32,
-        "date": "2026-11-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-        "url": "https://sessiongraph.ai/",
-        "score": 79,
-        "date": "2026-11-29"
-      },
-      {
-        "source": "googlenews",
-        "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone - Facebook",
-        "score": 1,
-        "date": "2026-11-29"
-      },
-      {
-        "source": "googlenews",
-        "title": "AWS Summit New York 2026: New ways to make AI agents more effective at work - About Amazon",
-        "score": 1,
-        "date": "2026-11-29"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-        "score": 1,
-        "date": "2026-11-29"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Even the best AI agents struggle with everyday life",
-        "score": 1,
+        "title": "Study explains why radiation-triggered failures occur in electronics",
+        "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+        "score": 29,
         "date": "2026-11-29"
       }
     ],
-    "firstSeen": "2026-04-16",
+    "firstSeen": "2026-11-29",
     "lastSeen": "2026-11-29"
   },
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
+        "title": "Introducing Businesses in ChatGPT - OpenAI",
+        "score": 1,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "googlenews",
+        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-11-29"
+      },
+      {
+        "source": "techcrunch",
+        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
         "score": 1,
         "date": "2026-11-29"
       }
     ],
-    "firstSeen": "2026-10-19",
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-11-29"
+  },
+  {
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "America's newest small business owners with no employees are off to a hot start in AI era - CNBC",
+        "score": 1,
+        "date": "2026-11-29"
+      }
+    ],
+    "firstSeen": "2026-11-18",
     "lastSeen": "2026-11-29"
   },
   {
@@ -165,7 +214,7 @@
     "mentions": [
       {
         "source": "googlenews",
-        "title": "Apple Creator Studio adds powerful new AI features and even more creative tools - Apple",
+        "title": "【最大65%オフ】Tripo Studio のブラックフライデーセールが開催中！年間・2年プランにクレジットのおまけも（12月4日まで） - CGinterest",
         "score": 1,
         "date": "2026-11-29"
       },
@@ -180,33 +229,18 @@
     "lastSeen": "2026-11-29"
   },
   {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Pinterest’s new AI tools for the discovery era: from ads to personalized shopping - Pinterest Newsroom",
-        "score": 1,
-        "date": "2026-11-29"
-      }
-    ],
-    "firstSeen": "2026-11-18",
-    "lastSeen": "2026-11-29"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
+    "toolSlug": "lovable",
+    "toolName": "Lovable",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "techcrunch",
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
         "score": 1,
         "date": "2026-11-29"
       }
     ],
-    "firstSeen": "2026-11-07",
+    "firstSeen": "2026-11-15",
     "lastSeen": "2026-11-29"
   },
   {
@@ -225,9 +259,24 @@
     "lastSeen": "2026-11-29"
   },
   {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
+        "score": 1,
+        "date": "2026-11-29"
+      }
+    ],
+    "firstSeen": "2026-10-19",
+    "lastSeen": "2026-11-29"
+  },
+  {
     "toolSlug": "pleasanter-mcp",
     "toolName": "Pleasanter MCP",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -240,25 +289,9 @@
     "lastSeen": "2026-11-28"
   },
   {
-    "toolSlug": "lovable",
-    "toolName": "Lovable",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Lovable apps expose passport details and more than 200K private messages",
-        "url": "https://www.crissyfield.de/research/lovable-en/",
-        "score": 1002,
-        "date": "2026-11-17"
-      }
-    ],
-    "firstSeen": "2026-11-15",
-    "lastSeen": "2026-11-17"
-  },
-  {
     "toolSlug": "rakuten-ai",
     "toolName": "Rakuten AI",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
@@ -273,7 +306,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
@@ -288,7 +321,7 @@
   {
     "toolSlug": "microsoft-copilot",
     "toolName": "Microsoft Copilot",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
