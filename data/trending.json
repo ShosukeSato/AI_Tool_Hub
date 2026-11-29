@@ -6,45 +6,45 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Claude Code sabotage: preliminary benchmarking",
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
         "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "score": 710,
-        "date": "2026-11-28"
+        "score": 950,
+        "date": "2026-11-29"
       },
       {
         "source": "hackernews",
         "title": "Claude sabotaging ML research tasks?",
         "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-        "score": 766,
-        "date": "2026-11-28"
+        "score": 793,
+        "date": "2026-11-29"
       },
       {
         "source": "hackernews",
         "title": "\"What's Claude's fursona?\" and other questions",
         "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-        "score": 208,
-        "date": "2026-11-28"
-      },
-      {
-        "source": "googlenews",
-        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
-        "score": 1,
-        "date": "2026-11-28"
+        "score": 212,
+        "date": "2026-11-29"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "score": 1,
+        "date": "2026-11-29"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-11-28"
+    "lastSeen": "2026-11-29"
   },
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 5.9,
+    "buzzScore": 5.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -60,23 +60,23 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 4.9,
+    "buzzScore": 4.4,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Group chat where your AI talks behind your back",
         "url": "https://construct22.com/",
-        "score": 727,
-        "date": "2026-11-28"
+        "score": 734,
+        "date": "2026-11-29"
       }
     ],
     "firstSeen": "2026-11-22",
-    "lastSeen": "2026-11-28"
+    "lastSeen": "2026-11-29"
   },
   {
     "toolSlug": "flux",
     "toolName": "FLUX",
-    "buzzScore": 2.2,
+    "buzzScore": 2,
     "mentions": [
       {
         "source": "hackernews",
@@ -92,49 +92,56 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.6,
+    "buzzScore": 1.7,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: Pippin – Message your agents from any device",
+        "url": "https://pippin.chat",
+        "score": 33,
+        "date": "2026-11-29"
+      },
       {
         "source": "hackernews",
         "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
         "url": "https://fleetlayer.ai/",
-        "score": 25,
-        "date": "2026-11-28"
+        "score": 32,
+        "date": "2026-11-29"
       },
       {
         "source": "hackernews",
         "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
         "url": "https://sessiongraph.ai/",
-        "score": 75,
-        "date": "2026-11-28"
+        "score": 79,
+        "date": "2026-11-29"
       },
       {
         "source": "googlenews",
         "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone - Facebook",
         "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
+      },
+      {
+        "source": "googlenews",
+        "title": "AWS Summit New York 2026: New ways to make AI agents more effective at work - About Amazon",
+        "score": 1,
+        "date": "2026-11-29"
       },
       {
         "source": "techcrunch",
         "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
         "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "source": "techcrunch",
         "title": "Even the best AI agents struggle with everyday life",
         "score": 1,
-        "date": "2026-11-28"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-        "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-11-28"
+    "lastSeen": "2026-11-29"
   },
   {
     "toolSlug": "gemini",
@@ -145,11 +152,11 @@
         "source": "googlenews",
         "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
         "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ],
     "firstSeen": "2026-10-19",
-    "lastSeen": "2026-11-28"
+    "lastSeen": "2026-11-29"
   },
   {
     "toolSlug": "udio",
@@ -160,23 +167,17 @@
         "source": "googlenews",
         "title": "Apple Creator Studio adds powerful new AI features and even more creative tools - Apple",
         "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "source": "googlenews",
         "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
         "score": 1,
-        "date": "2026-11-28"
-      },
-      {
-        "source": "googlenews",
-        "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - PR TIMES",
-        "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ],
     "firstSeen": "2026-10-27",
-    "lastSeen": "2026-11-28"
+    "lastSeen": "2026-11-29"
   },
   {
     "toolSlug": "era",
@@ -185,18 +186,48 @@
     "mentions": [
       {
         "source": "googlenews",
-        "title": "A new era for AI Search - blog.google",
+        "title": "Pinterest’s new AI tools for the discovery era: from ads to personalized shopping - Pinterest Newsroom",
         "score": 1,
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ],
     "firstSeen": "2026-11-18",
-    "lastSeen": "2026-11-28"
+    "lastSeen": "2026-11-29"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+        "score": 1,
+        "date": "2026-11-29"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-11-29"
+  },
+  {
+    "toolSlug": "hats",
+    "toolName": "HATS",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+        "score": 1,
+        "date": "2026-11-29"
+      }
+    ],
+    "firstSeen": "2026-11-25",
+    "lastSeen": "2026-11-29"
   },
   {
     "toolSlug": "pleasanter-mcp",
     "toolName": "Pleasanter MCP",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -209,39 +240,9 @@
     "lastSeen": "2026-11-28"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "score": 1,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-11-28"
-  },
-  {
-    "toolSlug": "hats",
-    "toolName": "HATS",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-        "score": 1,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-25",
-    "lastSeen": "2026-11-28"
-  },
-  {
     "toolSlug": "lovable",
     "toolName": "Lovable",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -257,7 +258,7 @@
   {
     "toolSlug": "rakuten-ai",
     "toolName": "Rakuten AI",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -272,7 +273,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -287,7 +288,7 @@
   {
     "toolSlug": "microsoft-copilot",
     "toolName": "Microsoft Copilot",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -298,37 +299,5 @@
     ],
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-11-28"
-  },
-  {
-    "toolSlug": "grai",
-    "toolName": "GRAI",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Marginal Grains",
-        "url": "https://asteriskmag.com/issues/16/marginal-grains",
-        "score": 6,
-        "date": "2026-11-26"
-      }
-    ],
-    "firstSeen": "2026-11-26",
-    "lastSeen": "2026-11-26"
-  },
-  {
-    "toolSlug": "openrouter",
-    "toolName": "OpenRouter",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "OpenRouter users spent more $ on models from Google than OpenAI last week",
-        "url": "https://twitter.com/openrouter/status/2124925631012209137",
-        "score": 11,
-        "date": "2026-11-24"
-      }
-    ],
-    "firstSeen": "2026-11-24",
-    "lastSeen": "2026-11-24"
   }
 ]
