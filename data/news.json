@@ -9,6 +9,24 @@
     "source": "hackernews"
   },
   {
+    "id": "trending-gemini-2026-12-01",
+    "type": "trending",
+    "toolSlug": "gemini",
+    "title": "Gemini が話題沸騰中（バズスコア: 9）",
+    "summary": "hackernewsで注目: I built an LLM where Gemini 4 wrote the initial weights as code",
+    "date": "2026-12-01",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-agent-2026-12-01",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 8.6）",
+    "summary": "hackernewsで注目: Show HN: A GUI for polishing the text your coding agent writes",
+    "date": "2026-12-01",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-11-30",
     "type": "trending",
     "toolSlug": "claude",
