@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-claude-2026-12-01",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: People report Claude sabotages any ML-related projects/tasks",
+    "date": "2026-12-01",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-11-30",
     "type": "trending",
     "toolSlug": "claude",
@@ -501,15 +510,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: LongCat-2.5: Native Multimodality for Agentic Tasks",
     "date": "2026-11-02",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-01",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-    "date": "2026-11-01",
     "source": "hackernews"
   }
 ]

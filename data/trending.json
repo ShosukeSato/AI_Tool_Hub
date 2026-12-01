@@ -6,99 +6,81 @@
     "mentions": [
       {
         "source": "hackernews",
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "score": 1030,
+        "date": "2026-12-01"
+      },
+      {
+        "source": "hackernews",
         "title": "Claude and I found a dwarf planet candidate",
         "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "score": 260,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "hackernews",
-        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "score": 988,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "hackernews",
-        "title": "Claude may be putting a negative weight on solutions that are too correct",
-        "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
-        "score": 23,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "googlenews",
-        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
-        "score": 1,
-        "date": "2026-11-30"
+        "score": 519,
+        "date": "2026-12-01"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
-        "score": 1,
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       },
       {
         "source": "techcrunch",
         "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
         "score": 1,
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-01"
   },
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 5.8,
+    "buzzScore": 6.2,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "A Visual Guide to Agent Harnesses",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "score": 158,
+        "date": "2026-12-01"
+      },
+      {
+        "source": "hackernews",
+        "title": "What Are Agent Swarms?",
+        "url": "https://www.philschmid.de/what-are-agent-swarms",
+        "score": 14,
+        "date": "2026-12-01"
+      },
+      {
+        "source": "hackernews",
+        "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+        "url": "https://symphony.stavros.io",
+        "score": 41,
+        "date": "2026-12-01"
+      },
       {
         "source": "hackernews",
         "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
         "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-        "score": 622,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "hackernews",
-        "title": "Have You Tried Using Your Agent?",
-        "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
-        "score": 38,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "hackernews",
-        "title": "The Tao of Coding with Agent Harnesses",
-        "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
-        "score": 16,
-        "date": "2026-11-30"
+        "score": 662,
+        "date": "2026-12-01"
       },
       {
         "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone - Facebook",
         "score": 1,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-        "score": 1,
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-01"
   },
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 4.3,
+    "buzzScore": 3.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -112,9 +94,31 @@
     "lastSeen": "2026-11-26"
   },
   {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 3.8,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "score": 475,
+        "date": "2026-12-01"
+      },
+      {
+        "source": "googlenews",
+        "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
+        "score": 1,
+        "date": "2026-12-01"
+      }
+    ],
+    "firstSeen": "2026-10-19",
+    "lastSeen": "2026-12-01"
+  },
+  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 3.6,
+    "buzzScore": 3.2,
     "mentions": [
       {
         "source": "hackernews",
@@ -130,7 +134,7 @@
   {
     "toolSlug": "flux",
     "toolName": "FLUX",
-    "buzzScore": 1.6,
+    "buzzScore": 1.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -146,23 +150,131 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 1.4,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Study explains why radiation-triggered failures occur in electronics",
-        "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-        "score": 59,
-        "date": "2026-11-30"
+        "title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+        "url": "https://fat16.asciitweezers.com/",
+        "score": 11,
+        "date": "2026-12-01"
       }
     ],
     "firstSeen": "2026-11-29",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-01"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studio adds powerful new AI features and even more creative tools - Apple",
+        "score": 1,
+        "date": "2026-12-01"
+      },
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-01"
+      },
+      {
+        "source": "googlenews",
+        "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-01"
+      }
+    ],
+    "firstSeen": "2026-10-27",
+    "lastSeen": "2026-12-01"
+  },
+  {
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Pinterest’s new AI tools for the discovery era: from ads to personalized shopping - Pinterest Newsroom",
+        "score": 1,
+        "date": "2026-12-01"
+      }
+    ],
+    "firstSeen": "2026-11-18",
+    "lastSeen": "2026-12-01"
+  },
+  {
+    "toolSlug": "rakuten-ai",
+    "toolName": "Rakuten AI",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "「Rakuten Music」、エージェント型AIツール「Rakuten AI for Music」をスマートフォンアプリに搭載 - 楽天グループ株式会社",
+        "score": 1,
+        "date": "2026-12-01"
+      },
+      {
+        "source": "googlenews",
+        "title": "楽天、エージェント型AIツール「Rakuten AI」を「楽天市場」のスマートフォンアプリに搭載 - 楽天グループ株式会社",
+        "score": 1,
+        "date": "2026-12-01"
+      }
+    ],
+    "firstSeen": "2026-11-25",
+    "lastSeen": "2026-12-01"
+  },
+  {
+    "toolSlug": "com",
+    "toolName": "アド.com",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-01"
+      }
+    ],
+    "firstSeen": "2026-11-25",
+    "lastSeen": "2026-12-01"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-01"
+      }
+    ],
+    "firstSeen": "2026-11-26",
+    "lastSeen": "2026-12-01"
+  },
+  {
+    "toolSlug": "lovable",
+    "toolName": "Lovable",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "score": 1,
+        "date": "2026-12-01"
+      }
+    ],
+    "firstSeen": "2026-11-15",
+    "lastSeen": "2026-12-01"
   },
   {
     "toolSlug": "chatgpt",
     "toolName": "ChatGPT",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -187,45 +299,9 @@
     "lastSeen": "2026-11-30"
   },
   {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "America's newest small business owners with no employees are off to a hot start in AI era - CNBC",
-        "score": 1,
-        "date": "2026-11-30"
-      }
-    ],
-    "firstSeen": "2026-11-18",
-    "lastSeen": "2026-11-30"
-  },
-  {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Adobe Firefly Expands as the AI Creative Studio, Bringing Adobe’s Trusted Creative Tools to Every Creator - Adobe Newsroom",
-        "score": 1,
-        "date": "2026-11-30"
-      },
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-11-30"
-      }
-    ],
-    "firstSeen": "2026-10-27",
-    "lastSeen": "2026-11-30"
-  },
-  {
     "toolSlug": "dify",
     "toolName": "Dify",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -238,39 +314,9 @@
     "lastSeen": "2026-11-30"
   },
   {
-    "toolSlug": "com",
-    "toolName": "アド.com",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
-        "score": 1,
-        "date": "2026-11-30"
-      }
-    ],
-    "firstSeen": "2026-11-25",
-    "lastSeen": "2026-11-30"
-  },
-  {
-    "toolSlug": "lovable",
-    "toolName": "Lovable",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-        "score": 1,
-        "date": "2026-11-30"
-      }
-    ],
-    "firstSeen": "2026-11-15",
-    "lastSeen": "2026-11-30"
-  },
-  {
     "toolSlug": "hats",
     "toolName": "HATS",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -283,24 +329,9 @@
     "lastSeen": "2026-11-30"
   },
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 0.8,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
-        "score": 1,
-        "date": "2026-11-29"
-      }
-    ],
-    "firstSeen": "2026-10-19",
-    "lastSeen": "2026-11-29"
-  },
-  {
     "toolSlug": "pleasanter-mcp",
     "toolName": "Pleasanter MCP",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -310,36 +341,6 @@
       }
     ],
     "firstSeen": "2026-11-28",
-    "lastSeen": "2026-11-28"
-  },
-  {
-    "toolSlug": "rakuten-ai",
-    "toolName": "Rakuten AI",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "「Rakuten Music」、エージェント型AIツール「Rakuten AI for Music」をスマートフォンアプリに搭載 - 楽天グループ株式会社",
-        "score": 1,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-25",
-    "lastSeen": "2026-11-28"
-  },
-  {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
-        "score": 1,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-26",
     "lastSeen": "2026-11-28"
   }
 ]
