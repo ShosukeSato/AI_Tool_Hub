@@ -18,6 +18,33 @@
     "source": "hackernews"
   },
   {
+    "id": "trending-agent-2026-12-02",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Truss: A programming language optimized for agent-written software",
+    "date": "2026-12-02",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-factory-2026-12-02",
+    "type": "trending",
+    "toolSlug": "factory",
+    "title": "Factory が話題沸騰中（バズスコア: 9.8）",
+    "summary": "hackernewsで注目: The Bitter Lesson Ate Your AI Factory",
+    "date": "2026-12-02",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-plain-2026-12-02",
+    "type": "trending",
+    "toolSlug": "plain",
+    "title": "Plain が話題沸騰中（バズスコア: 8.2）",
+    "summary": "hackernewsで注目: Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "date": "2026-12-02",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-01",
     "type": "trending",
     "toolSlug": "claude",

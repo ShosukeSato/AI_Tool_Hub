@@ -3,25 +3,25 @@
     "toolSlug": "chatgpt",
     "overall": 7.2,
     "performance": 9,
-    "buzz": 0.7,
+    "buzz": 1,
     "easeOfUse": 9,
     "costPerformance": 7,
     "lastCalculated": "2026-12-02"
   },
   {
     "toolSlug": "claude",
-    "overall": 8,
+    "overall": 7,
     "performance": 9,
-    "buzz": 7.9,
+    "buzz": 1.1,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-02"
   },
   {
     "toolSlug": "gemini",
-    "overall": 8.3,
+    "overall": 7,
     "performance": 8,
-    "buzz": 10,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-02"
@@ -46,9 +46,9 @@
   },
   {
     "toolSlug": "microsoft-copilot",
-    "overall": 6.3,
+    "overall": 6.4,
     "performance": 7,
-    "buzz": 0.8,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-02"
@@ -255,7 +255,7 @@
     "toolSlug": "lovable",
     "overall": 6.3,
     "performance": 7,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-02"
@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 7.2,
+    "overall": 7.8,
     "performance": 6,
-    "buzz": 6.3,
+    "buzz": 10,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-02"
@@ -505,9 +505,9 @@
   },
   {
     "toolSlug": "factory",
-    "overall": 5.2,
+    "overall": 6.6,
     "performance": 8,
-    "buzz": 0.9,
+    "buzz": 9.8,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-02"
@@ -651,7 +651,7 @@
     "toolSlug": "flux",
     "overall": 6.8,
     "performance": 8,
-    "buzz": 1.2,
+    "buzz": 1.1,
     "easeOfUse": 5,
     "costPerformance": 10,
     "lastCalculated": "2026-12-02"
@@ -705,7 +705,7 @@
     "toolSlug": "perplexity",
     "overall": 7.5,
     "performance": 9,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-02"
@@ -739,9 +739,9 @@
   },
   {
     "toolSlug": "where",
-    "overall": 5.8,
+    "overall": 5.7,
     "performance": 9,
-    "buzz": 2.6,
+    "buzz": 2.3,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-02"
@@ -802,9 +802,9 @@
   },
   {
     "toolSlug": "com",
-    "overall": 6.9,
+    "overall": 7,
     "performance": 8,
-    "buzz": 0.9,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-02"
@@ -847,9 +847,9 @@
   },
   {
     "toolSlug": "dify",
-    "overall": 7,
+    "overall": 6.9,
     "performance": 8,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-02"
@@ -894,7 +894,7 @@
     "toolSlug": "rakuten-ai",
     "overall": 7.2,
     "performance": 7,
-    "buzz": 0.9,
+    "buzz": 1,
     "easeOfUse": 9,
     "costPerformance": 9,
     "lastCalculated": "2026-12-02"
@@ -1333,9 +1333,9 @@
   },
   {
     "toolSlug": "hats",
-    "overall": 7.8,
+    "overall": 7.7,
     "performance": 8,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 9,
     "costPerformance": 10,
     "lastCalculated": "2026-12-02"
@@ -2413,9 +2413,9 @@
   },
   {
     "toolSlug": "litellm",
-    "overall": 6.9,
+    "overall": 6.8,
     "performance": 8,
-    "buzz": 2,
+    "buzz": 1.8,
     "easeOfUse": 7,
     "costPerformance": 8,
     "lastCalculated": "2026-12-02"
@@ -2665,9 +2665,9 @@
   },
   {
     "toolSlug": "plain",
-    "overall": 7.8,
+    "overall": 8,
     "performance": 7,
-    "buzz": 6.4,
+    "buzz": 8.2,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-02"
@@ -2838,7 +2838,7 @@
     "toolSlug": "ternary-bonsai",
     "overall": 8.1,
     "performance": 8,
-    "buzz": 3.2,
+    "buzz": 2.9,
     "easeOfUse": 9,
     "costPerformance": 10,
     "lastCalculated": "2026-12-02"
@@ -2955,7 +2955,7 @@
     "toolSlug": "era",
     "overall": 5.2,
     "performance": 8,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-02"
