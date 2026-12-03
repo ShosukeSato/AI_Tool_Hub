@@ -6,67 +6,61 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Truss: A programming language optimized for agent-written software",
-        "url": "https://github.com/finiteloop/truss",
-        "score": 26,
-        "date": "2026-12-02"
+        "title": "Agent harnesses need their eBPF",
+        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "score": 220,
+        "date": "2026-12-03"
       },
       {
         "source": "hackernews",
         "title": "Finding faster quantum algorithms with agents and formal verification",
         "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-        "score": 67,
-        "date": "2026-12-02"
+        "score": 135,
+        "date": "2026-12-03"
       },
       {
         "source": "hackernews",
-        "title": "Ask HN: Should kids today learn programming or jump to directing agents ()",
-        "score": 6,
-        "date": "2026-12-02"
+        "title": "Truss: A programming language optimized for agent-written software",
+        "url": "https://github.com/finiteloop/truss",
+        "score": 125,
+        "date": "2026-12-03"
       },
       {
-        "source": "hackernews",
-        "title": "Show HN: A GUI for polishing the text your coding agent writes",
-        "url": "https://draftmux.raine.dev/",
-        "score": 224,
-        "date": "2026-12-02"
+        "source": "googlenews",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "score": 1,
+        "date": "2026-12-03"
       },
       {
         "source": "techcrunch",
         "title": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for AI agents",
         "score": 1,
-        "date": "2026-12-02"
-      },
-      {
-        "source": "techcrunch",
-        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-        "score": 1,
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-02"
+    "lastSeen": "2026-12-03"
   },
   {
     "toolSlug": "factory",
     "toolName": "Factory",
-    "buzzScore": 9.8,
+    "buzzScore": 8.4,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "The Bitter Lesson Ate Your AI Factory",
+        "title": "The bitter lesson ate your AI factory",
         "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-        "score": 317,
-        "date": "2026-12-02"
+        "score": 395,
+        "date": "2026-12-03"
       }
     ],
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-02"
+    "lastSeen": "2026-12-03"
   },
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 8.2,
+    "buzzScore": 7.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -82,7 +76,7 @@
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 2.9,
+    "buzzScore": 2.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -98,7 +92,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 2.3,
+    "buzzScore": 2.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -112,9 +106,31 @@
     "lastSeen": "2026-11-29"
   },
   {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1.6,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+        "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+        "score": 31,
+        "date": "2026-12-03"
+      },
+      {
+        "source": "techcrunch",
+        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "score": 1,
+        "date": "2026-12-03"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-03"
+  },
+  {
     "toolSlug": "litellm",
     "toolName": "LiteLLM",
-    "buzzScore": 1.8,
+    "buzzScore": 1.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -136,28 +152,118 @@
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       {
         "source": "techcrunch",
         "title": "AWS is making Anthropic Claude available on-premises for the first time",
         "score": 1,
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       {
         "source": "techcrunch",
         "title": "You can now use Claude by talking to your Apple Watch",
         "score": 1,
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-02"
+    "lastSeen": "2026-12-03"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-03"
+      }
+    ],
+    "firstSeen": "2026-10-27",
+    "lastSeen": "2026-12-03"
+  },
+  {
+    "toolSlug": "rakuten-ai",
+    "toolName": "Rakuten AI",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "「Rakuten Music」、エージェント型AIツール「Rakuten AI for Music」をスマートフォンアプリに搭載 - 楽天グループ株式会社",
+        "score": 1,
+        "date": "2026-12-03"
+      }
+    ],
+    "firstSeen": "2026-11-25",
+    "lastSeen": "2026-12-03"
+  },
+  {
+    "toolSlug": "com",
+    "toolName": "アド.com",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-03"
+      }
+    ],
+    "firstSeen": "2026-11-25",
+    "lastSeen": "2026-12-03"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-03"
+      }
+    ],
+    "firstSeen": "2026-11-26",
+    "lastSeen": "2026-12-03"
+  },
+  {
+    "toolSlug": "cursor",
+    "toolName": "Cursor",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "score": 1,
+        "date": "2026-12-03"
+      }
+    ],
+    "firstSeen": "2026-12-03",
+    "lastSeen": "2026-12-03"
+  },
+  {
+    "toolSlug": "perplexity",
+    "toolName": "Perplexity",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "score": 1,
+        "date": "2026-12-03"
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-03"
   },
   {
     "toolSlug": "flux",
     "toolName": "FLUX",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "hackernews",
@@ -173,7 +279,7 @@
   {
     "toolSlug": "gemini",
     "toolName": "Gemini",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -186,111 +292,9 @@
     "lastSeen": "2026-12-02"
   },
   {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-12-02"
-      },
-      {
-        "source": "googlenews",
-        "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-10-27",
-    "lastSeen": "2026-12-02"
-  },
-  {
-    "toolSlug": "rakuten-ai",
-    "toolName": "Rakuten AI",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "「Rakuten Music」、エージェント型AIツール「Rakuten AI for Music」をスマートフォンアプリに搭載 - 楽天グループ株式会社",
-        "score": 1,
-        "date": "2026-12-02"
-      },
-      {
-        "source": "googlenews",
-        "title": "楽天、エージェント型AIツール「Rakuten AI」を「楽天市場」のスマートフォンアプリに搭載 - 楽天グループ株式会社",
-        "score": 1,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-02"
-  },
-  {
-    "toolSlug": "com",
-    "toolName": "アド.com",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-11-25",
-    "lastSeen": "2026-12-02"
-  },
-  {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-02"
-  },
-  {
-    "toolSlug": "perplexity",
-    "toolName": "Perplexity",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-        "score": 1,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-        "score": 1,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-02"
-  },
-  {
     "toolSlug": "lovable",
     "toolName": "Lovable",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -305,7 +309,7 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -316,35 +320,5 @@
     ],
     "firstSeen": "2026-11-18",
     "lastSeen": "2026-12-01"
-  },
-  {
-    "toolSlug": "dify",
-    "toolName": "Dify",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【ご好評につきアンコール開催】株式会社バイタリフィ、Dify活用ウェビナー「Difyで進める自社専用AIエージェント開発～本格導入と運用コストのリアル～」を2026年12月21日（月）12:00に開催 - ZDNET Japan",
-        "score": 1,
-        "date": "2026-11-30"
-      }
-    ],
-    "firstSeen": "2026-11-30",
-    "lastSeen": "2026-11-30"
-  },
-  {
-    "toolSlug": "hats",
-    "toolName": "HATS",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-        "score": 1,
-        "date": "2026-11-30"
-      }
-    ],
-    "firstSeen": "2026-11-25",
-    "lastSeen": "2026-11-30"
   }
 ]

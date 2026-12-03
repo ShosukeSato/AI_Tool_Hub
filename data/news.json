@@ -1,5 +1,32 @@
 [
   {
+    "id": "trending-agent-2026-12-03",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Agent harnesses need their eBPF",
+    "date": "2026-12-03",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-factory-2026-12-03",
+    "type": "trending",
+    "toolSlug": "factory",
+    "title": "Factory が話題沸騰中（バズスコア: 8.4）",
+    "summary": "hackernewsで注目: The bitter lesson ate your AI factory",
+    "date": "2026-12-03",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-plain-2026-12-03",
+    "type": "trending",
+    "toolSlug": "plain",
+    "title": "Plain が話題沸騰中（バズスコア: 7.4）",
+    "summary": "hackernewsで注目: Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "date": "2026-12-03",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-gemini-2026-12-02",
     "type": "trending",
     "toolSlug": "gemini",
@@ -537,24 +564,6 @@
     "title": "Gemini が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Tell HN: Gemini trains on chat history, even for subscribers",
     "date": "2026-11-04",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-03",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: LongCat-2.5: Native Multimodality for Agentic Tasks",
-    "date": "2026-11-03",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-hats-2026-11-03",
-    "type": "trending",
-    "toolSlug": "hats",
-    "title": "HATS が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: OpenAI seems to be silently re-enabling model training on Codex chats ()",
-    "date": "2026-11-03",
     "source": "hackernews"
   }
 ]
