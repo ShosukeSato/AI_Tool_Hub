@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-agent-2026-12-04",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Honeypots that hack the hacking agent back",
+    "date": "2026-12-04",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-agent-2026-12-03",
     "type": "trending",
     "toolSlug": "agent",
@@ -546,24 +555,6 @@
     "title": "HATS が話題沸騰中（バズスコア: 8.8）",
     "summary": "hackernewsで注目: OpenAI seems to be silently re-enabling model training on Codex chats ()",
     "date": "2026-11-05",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-hats-2026-11-04",
-    "type": "trending",
-    "toolSlug": "hats",
-    "title": "HATS が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: OpenAI seems to be silently re-enabling model training on Codex chats ()",
-    "date": "2026-11-04",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-gemini-2026-11-04",
-    "type": "trending",
-    "toolSlug": "gemini",
-    "title": "Gemini が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Tell HN: Gemini trains on chat history, even for subscribers",
-    "date": "2026-11-04",
     "source": "hackernews"
   }
 ]

@@ -8,88 +8,110 @@
         "source": "hackernews",
         "title": "Honeypots that hack the hacking agent back",
         "url": "https://github.com/NebuSec/ArtexPot",
-        "score": 14,
-        "date": "2026-12-03"
+        "score": 115,
+        "date": "2026-12-04"
       },
       {
         "source": "hackernews",
         "title": "Agent harnesses need their eBPF",
         "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-        "score": 282,
-        "date": "2026-12-03"
+        "score": 292,
+        "date": "2026-12-04"
       },
       {
         "source": "hackernews",
         "title": "Finding faster quantum algorithms with agents and formal verification",
         "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-        "score": 139,
-        "date": "2026-12-03"
+        "score": 140,
+        "date": "2026-12-04"
       },
       {
         "source": "hackernews",
         "title": "Truss: A programming language optimized for agent-written software",
         "url": "https://github.com/finiteloop/truss",
-        "score": 129,
-        "date": "2026-12-03"
+        "score": 130,
+        "date": "2026-12-04"
       },
       {
         "source": "googlenews",
-        "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone - Facebook",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
-        "date": "2026-12-03"
+        "date": "2026-12-04"
       },
       {
         "source": "techcrunch",
         "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
         "score": 1,
-        "date": "2026-12-03"
+        "date": "2026-12-04"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-03"
+    "lastSeen": "2026-12-04"
   },
   {
     "toolSlug": "factory",
     "toolName": "Factory",
-    "buzzScore": 7.6,
+    "buzzScore": 6.8,
     "mentions": [
       {
         "source": "hackernews",
         "title": "The bitter lesson ate your AI factory",
         "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-        "score": 415,
-        "date": "2026-12-03"
+        "score": 436,
+        "date": "2026-12-04"
       }
     ],
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-03"
+    "lastSeen": "2026-12-04"
   },
   {
     "toolSlug": "chatgpt",
     "toolName": "ChatGPT",
-    "buzzScore": 3.1,
+    "buzzScore": 4.1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+        "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
         "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-        "score": 131,
-        "date": "2026-12-03"
+        "score": 233,
+        "date": "2026-12-04"
       },
       {
         "source": "techcrunch",
         "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
         "score": 1,
-        "date": "2026-12-03"
+        "date": "2026-12-04"
       }
     ],
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-03"
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 3.4,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Personal Finance in Claude",
+        "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+        "score": 182,
+        "date": "2026-12-04"
+      },
+      {
+        "source": "googlenews",
+        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-04-02",
+    "lastSeen": "2026-12-04"
   },
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 2.3,
+    "buzzScore": 2.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -103,9 +125,31 @@
     "lastSeen": "2026-11-26"
   },
   {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1.7,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Plain Text Accounting",
+        "url": "https://plaintextaccounting.org/",
+        "score": 51,
+        "date": "2026-12-04"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "score": 1,
+        "date": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-11-29",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 1.9,
+    "buzzScore": 1.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -119,37 +163,9 @@
     "lastSeen": "2026-11-29"
   },
   {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 1.7,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-        "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-        "score": 44,
-        "date": "2026-12-03"
-      },
-      {
-        "source": "googlenews",
-        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-03"
-      },
-      {
-        "source": "techcrunch",
-        "title": "AWS is making Anthropic Claude available on-premises for the first time",
-        "score": 1,
-        "date": "2026-12-03"
-      }
-    ],
-    "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-03"
-  },
-  {
     "toolSlug": "litellm",
     "toolName": "LiteLLM",
-    "buzzScore": 1.4,
+    "buzzScore": 1.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -163,9 +179,39 @@
     "lastSeen": "2026-12-02"
   },
   {
+    "toolSlug": "cursor",
+    "toolName": "Cursor",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "score": 1,
+        "date": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-03",
+    "lastSeen": "2026-12-04"
+  },
+  {
+    "toolSlug": "perplexity",
+    "toolName": "Perplexity",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "score": 1,
+        "date": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-04"
+  },
+  {
     "toolSlug": "gemini",
     "toolName": "Gemini",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -180,7 +226,7 @@
   {
     "toolSlug": "project-glasswing",
     "toolName": "Project Glasswing",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -195,7 +241,7 @@
   {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -210,7 +256,7 @@
   {
     "toolSlug": "rakuten-ai",
     "toolName": "Rakuten AI",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -225,7 +271,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -238,54 +284,9 @@
     "lastSeen": "2026-12-03"
   },
   {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-        "score": 1,
-        "date": "2026-12-03"
-      }
-    ],
-    "firstSeen": "2026-11-29",
-    "lastSeen": "2026-12-03"
-  },
-  {
-    "toolSlug": "cursor",
-    "toolName": "Cursor",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "score": 1,
-        "date": "2026-12-03"
-      }
-    ],
-    "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-03"
-  },
-  {
-    "toolSlug": "perplexity",
-    "toolName": "Perplexity",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-        "score": 1,
-        "date": "2026-12-03"
-      }
-    ],
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-03"
-  },
-  {
     "toolSlug": "microsoft-copilot",
     "toolName": "Microsoft Copilot",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -300,7 +301,7 @@
   {
     "toolSlug": "flux",
     "toolName": "FLUX",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -312,20 +313,5 @@
     ],
     "firstSeen": "2026-11-28",
     "lastSeen": "2026-11-28"
-  },
-  {
-    "toolSlug": "lovable",
-    "toolName": "Lovable",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-        "score": 1,
-        "date": "2026-12-01"
-      }
-    ],
-    "firstSeen": "2026-11-15",
-    "lastSeen": "2026-12-01"
   }
 ]
