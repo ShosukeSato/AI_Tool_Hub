@@ -8,20 +8,7 @@
         "source": "hackernews",
         "title": "Claude still falls for old jailbreak exploits",
         "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "score": 337,
-        "date": "2026-12-05"
-      },
-      {
-        "source": "hackernews",
-        "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-        "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-        "score": 22,
-        "date": "2026-12-05"
-      },
-      {
-        "source": "googlenews",
-        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
-        "score": 1,
+        "score": 395,
         "date": "2026-12-05"
       },
       {
@@ -37,7 +24,7 @@
   {
     "toolSlug": "chatgpt",
     "toolName": "ChatGPT",
-    "buzzScore": 8,
+    "buzzScore": 7.2,
     "mentions": [
       {
         "source": "hackernews",
@@ -57,15 +44,31 @@
     "lastSeen": "2026-12-05"
   },
   {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 6.8,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "score": 253,
+        "date": "2026-12-05"
+      }
+    ],
+    "firstSeen": "2026-11-22",
+    "lastSeen": "2026-12-05"
+  },
+  {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 5.6,
+    "buzzScore": 5.4,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Plain Text Accounting",
         "url": "https://plaintextaccounting.org/",
-        "score": 181,
+        "score": 194,
         "date": "2026-12-05"
       },
       {
@@ -81,31 +84,31 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 4.8,
+    "buzzScore": 5.1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Honeypots that hack the hacking agent back",
-        "url": "https://github.com/NebuSec/ArtexPot",
-        "score": 148,
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "score": 173,
         "date": "2026-12-05"
       },
       {
         "source": "hackernews",
-        "title": "Your Ambition is your Agent's Bottleneck",
-        "url": "https://twitter.com/addyosmani/status/2128026328871952420",
-        "score": 3,
+        "title": "Agentic Action-Channel Steganography",
+        "url": "https://glthr.com/agentic-action-channel-steganography",
+        "score": 6,
         "date": "2026-12-05"
       },
       {
         "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "title": "AWS re:Invent 2026: 8 Major AI, Bedrock, OpenAI, Agentic And Partner Launches - CRN",
         "score": 1,
         "date": "2026-12-05"
       },
       {
         "source": "googlenews",
-        "title": "Nvidia launches new tool to keep AI agents from going rogue | CNN Business - CNN",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
         "date": "2026-12-05"
       },
@@ -120,25 +123,9 @@
     "lastSeen": "2026-12-05"
   },
   {
-    "toolSlug": "where",
-    "toolName": "WHERE",
-    "buzzScore": 2.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "score": 45,
-        "date": "2026-12-05"
-      }
-    ],
-    "firstSeen": "2026-11-22",
-    "lastSeen": "2026-12-05"
-  },
-  {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 1.7,
+    "buzzScore": 1.5,
     "mentions": [
       {
         "source": "hackernews",
@@ -150,22 +137,6 @@
     ],
     "firstSeen": "2026-11-24",
     "lastSeen": "2026-11-26"
-  },
-  {
-    "toolSlug": "litellm",
-    "toolName": "LiteLLM",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-        "url": "https://gomodel.enterpilot.io/",
-        "score": 60,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
   },
   {
     "toolSlug": "factory",
@@ -183,9 +154,25 @@
     "lastSeen": "2026-12-05"
   },
   {
+    "toolSlug": "litellm",
+    "toolName": "LiteLLM",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "url": "https://gomodel.enterpilot.io/",
+        "score": 60,
+        "date": "2026-12-02"
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "lastSeen": "2026-12-02"
+  },
+  {
     "toolSlug": "cursor",
     "toolName": "Cursor",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -200,7 +187,7 @@
   {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -215,7 +202,7 @@
   {
     "toolSlug": "gemini",
     "toolName": "Gemini",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -230,7 +217,7 @@
   {
     "toolSlug": "project-glasswing",
     "toolName": "Project Glasswing",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -245,7 +232,7 @@
   {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -260,7 +247,7 @@
   {
     "toolSlug": "rakuten-ai",
     "toolName": "Rakuten AI",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -275,7 +262,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -286,36 +273,5 @@
     ],
     "firstSeen": "2026-11-25",
     "lastSeen": "2026-12-03"
-  },
-  {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-03"
-      }
-    ],
-    "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-03"
-  },
-  {
-    "toolSlug": "flux",
-    "toolName": "FLUX",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-        "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-        "score": 224,
-        "date": "2026-11-28"
-      }
-    ],
-    "firstSeen": "2026-11-28",
-    "lastSeen": "2026-11-28"
   }
 ]
