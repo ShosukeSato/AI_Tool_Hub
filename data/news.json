@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-claude-2026-12-05",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Claude still falls for old jailbreak exploits",
+    "date": "2026-12-05",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-chatgpt-2026-12-05",
+    "type": "trending",
+    "toolSlug": "chatgpt",
+    "title": "ChatGPT が話題沸騰中（バズスコア: 8）",
+    "summary": "hackernewsで注目: Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "date": "2026-12-05",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-agent-2026-12-04",
     "type": "trending",
     "toolSlug": "agent",
@@ -546,33 +564,6 @@
     "title": "Claude が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Claude Code sends your email address to websites",
     "date": "2026-11-06",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-05",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
-    "date": "2026-11-05",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-gemini-2026-11-05",
-    "type": "trending",
-    "toolSlug": "gemini",
-    "title": "Gemini が話題沸騰中（バズスコア: 9.5）",
-    "summary": "hackernewsで注目: Tell HN: Gemini trains on chat history, even for subscribers",
-    "date": "2026-11-05",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-hats-2026-11-05",
-    "type": "trending",
-    "toolSlug": "hats",
-    "title": "HATS が話題沸騰中（バズスコア: 8.8）",
-    "summary": "hackernewsで注目: OpenAI seems to be silently re-enabling model training on Codex chats ()",
-    "date": "2026-11-05",
     "source": "hackernews"
   }
 ]
