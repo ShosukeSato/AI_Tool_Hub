@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-agent-2026-12-06",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: The bitter lesson for agent memory",
+    "date": "2026-12-06",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-05",
     "type": "trending",
     "toolSlug": "claude",
@@ -537,33 +546,6 @@
     "title": "Claude が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Claude Code sends your email address to websites",
     "date": "2026-11-07",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-06",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Show HN: Stroq – a local audit of what your coding agent did and why",
-    "date": "2026-11-06",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-hats-2026-11-06",
-    "type": "trending",
-    "toolSlug": "hats",
-    "title": "HATS が話題沸騰中（バズスコア: 7.1）",
-    "summary": "hackernewsで注目: OpenAI seems to be silently re-enabling model training on Codex chats ()",
-    "date": "2026-11-06",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-06",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Claude Code sends your email address to websites",
-    "date": "2026-11-06",
     "source": "hackernews"
   }
 ]
