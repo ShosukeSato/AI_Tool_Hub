@@ -8,14 +8,20 @@
         "source": "hackernews",
         "title": "The bitter lesson for agent memory",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 212,
+        "score": 496,
         "date": "2026-12-06"
       },
       {
         "source": "hackernews",
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 363,
+        "score": 474,
+        "date": "2026-12-06"
+      },
+      {
+        "source": "googlenews",
+        "title": "AWS re:Invent 2026 Wrap-Up: 8 Major AI, Bedrock, OpenAI, Agentic And Partner Launches - CRN",
+        "score": 1,
         "date": "2026-12-06"
       },
       {
@@ -29,38 +35,29 @@
     "lastSeen": "2026-12-06"
   },
   {
-    "toolSlug": "where",
-    "toolName": "WHERE",
-    "buzzScore": 5.2,
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 6.9,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "score": 270,
+        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+        "score": 203,
         "date": "2026-12-06"
-      }
-    ],
-    "firstSeen": "2026-11-22",
-    "lastSeen": "2026-12-06"
-  },
-  {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 3.5,
-    "mentions": [
+      },
       {
         "source": "hackernews",
         "title": "I gave Claude a $100 drone and some instructions",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 120,
+        "score": 310,
         "date": "2026-12-06"
       },
       {
         "source": "hackernews",
         "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
         "url": "https://ghollbeck.github.io/claude-coke-blog/",
-        "score": 40,
+        "score": 122,
         "date": "2026-12-06"
       },
       {
@@ -74,15 +71,31 @@
     "lastSeen": "2026-12-06"
   },
   {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 4.7,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "score": 270,
+        "date": "2026-12-06"
+      }
+    ],
+    "firstSeen": "2026-11-22",
+    "lastSeen": "2026-12-06"
+  },
+  {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 2,
+    "buzzScore": 3.8,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
         "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-        "score": 61,
+        "score": 302,
         "date": "2026-12-06"
       }
     ],
@@ -92,7 +105,7 @@
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 1.4,
+    "buzzScore": 1.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -106,18 +119,18 @@
     "lastSeen": "2026-11-26"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
+    "toolSlug": "gbrain",
+    "toolName": "GBrain",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "Introducing Businesses in ChatGPT - OpenAI",
+        "title": "チームのAIに、一つの記憶を――AIエージェントのメモリと権限を扱うGBrain共同創業者 Jamison Mercurio氏がTranspose Founders' Day 2026に登壇決定 - PR TIMES",
         "score": 1,
         "date": "2026-12-06"
       }
     ],
-    "firstSeen": "2026-11-07",
+    "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-06"
   },
   {
@@ -151,9 +164,24 @@
     "lastSeen": "2026-12-06"
   },
   {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Introducing Businesses in ChatGPT - OpenAI",
+        "score": 1,
+        "date": "2026-12-06"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-06"
+  },
+  {
     "toolSlug": "litellm",
     "toolName": "LiteLLM",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -169,7 +197,7 @@
   {
     "toolSlug": "cursor",
     "toolName": "Cursor",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -184,7 +212,7 @@
   {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",

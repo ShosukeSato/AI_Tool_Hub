@@ -3,16 +3,16 @@
     "toolSlug": "chatgpt",
     "overall": 7.2,
     "performance": 9,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 9,
     "costPerformance": 7,
     "lastCalculated": "2026-12-06"
   },
   {
     "toolSlug": "claude",
-    "overall": 7.3,
+    "overall": 7.8,
     "performance": 9,
-    "buzz": 3.5,
+    "buzz": 6.9,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-06"
@@ -183,7 +183,7 @@
     "toolSlug": "cursor",
     "overall": 6.9,
     "performance": 9,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-06"
@@ -705,7 +705,7 @@
     "toolSlug": "perplexity",
     "overall": 7.5,
     "performance": 9,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-06"
@@ -739,9 +739,9 @@
   },
   {
     "toolSlug": "where",
-    "overall": 6.2,
+    "overall": 6.1,
     "performance": 9,
-    "buzz": 5.2,
+    "buzz": 4.7,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-06"
@@ -1126,9 +1126,9 @@
   },
   {
     "toolSlug": "gaia",
-    "overall": 6.7,
+    "overall": 6.9,
     "performance": 8,
-    "buzz": 2,
+    "buzz": 3.8,
     "easeOfUse": 5,
     "costPerformance": 9,
     "lastCalculated": "2026-12-06"
@@ -2359,9 +2359,9 @@
   },
   {
     "toolSlug": "gbrain",
-    "overall": 6,
+    "overall": 6.1,
     "performance": 6,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 7,
     "costPerformance": 8,
     "lastCalculated": "2026-12-06"
@@ -2415,7 +2415,7 @@
     "toolSlug": "litellm",
     "overall": 6.7,
     "performance": 8,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 7,
     "costPerformance": 8,
     "lastCalculated": "2026-12-06"
@@ -2836,9 +2836,9 @@
   },
   {
     "toolSlug": "ternary-bonsai",
-    "overall": 7.9,
+    "overall": 7.8,
     "performance": 8,
-    "buzz": 1.4,
+    "buzz": 1.3,
     "easeOfUse": 9,
     "costPerformance": 10,
     "lastCalculated": "2026-12-06"
