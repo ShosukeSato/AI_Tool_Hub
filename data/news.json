@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-agent-2026-12-07",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "date": "2026-12-07",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-agent-2026-12-06",
     "type": "trending",
     "toolSlug": "agent",
@@ -537,15 +546,6 @@
     "title": "Claude が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
     "date": "2026-11-08",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-07",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Claude Code sends your email address to websites",
-    "date": "2026-11-07",
     "source": "hackernews"
   }
 ]
