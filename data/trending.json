@@ -6,16 +6,35 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "The bitter lesson for agent memory",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 700,
+        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+        "url": "https://github.com/riseandignite/minimail",
+        "score": 28,
         "date": "2026-12-08"
       },
       {
         "source": "hackernews",
-        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-        "score": 154,
+        "title": "Asked coding agents to record the problems while working, they recorded nothing",
+        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+        "score": 48,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "hackernews",
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "score": 705,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "googlenews",
+        "title": "Canva’s new AI agent can design across its entire platform - The Verge",
+        "score": 1,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "googlenews",
+        "title": "Canva is launching a new AI agent it says will cut AI costs by 90% - Quartz",
+        "score": 1,
         "date": "2026-12-08"
       },
       {
@@ -25,8 +44,26 @@
         "date": "2026-12-08"
       },
       {
-        "source": "googlenews",
-        "title": "Nvidia launches new tool to keep AI agents from going rogue | CNN Business - CNN",
+        "source": "techcrunch",
+        "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "score": 1,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "score": 1,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Nori launches an AI agent to help families manage their everyday lives",
+        "score": 1,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
         "score": 1,
         "date": "2026-12-08"
       },
@@ -43,44 +80,38 @@
   {
     "toolSlug": "claude",
     "toolName": "Claude",
-    "buzzScore": 8,
+    "buzzScore": 8.1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-        "url": "https://getfrostbyte.dev/?via=hn",
-        "score": 41,
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "score": 570,
         "date": "2026-12-08"
       },
       {
         "source": "hackernews",
-        "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
-        "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
-        "score": 32,
+        "title": "Anthropic bans cryptography research using Claude",
+        "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+        "score": 25,
         "date": "2026-12-08"
       },
       {
         "source": "hackernews",
-        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-        "url": "https://twitter.com/game00dev/status/2129709935953076495",
-        "score": 589,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "googlenews",
-        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "googlenews",
-        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
-        "score": 1,
+        "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+        "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+        "score": 23,
         "date": "2026-12-08"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
         "score": 1,
         "date": "2026-12-08"
       }
@@ -91,7 +122,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 3.4,
+    "buzzScore": 3.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -105,9 +136,25 @@
     "lastSeen": "2026-12-06"
   },
   {
+    "toolSlug": "openrouter",
+    "toolName": "OpenRouter",
+    "buzzScore": 2.7,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+        "score": 153,
+        "date": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-08"
+  },
+  {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 2.9,
+    "buzzScore": 2.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -121,15 +168,29 @@
     "lastSeen": "2026-12-07"
   },
   {
-    "toolSlug": "openrouter",
-    "toolName": "OpenRouter",
-    "buzzScore": 2.5,
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
     "mentions": [
       {
-        "source": "hackernews",
-        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-        "score": 140,
+        "source": "googlenews",
+        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-08"
+  },
+  {
+    "toolSlug": "grok",
+    "toolName": "Grok",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "score": 1,
         "date": "2026-12-08"
       }
     ],
@@ -152,24 +213,9 @@
     "lastSeen": "2026-12-08"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-        "score": 1,
-        "date": "2026-12-08"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-08"
-  },
-  {
     "toolSlug": "anything",
     "toolName": "Anything",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -184,7 +230,7 @@
   {
     "toolSlug": "factory",
     "toolName": "Factory",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -199,7 +245,7 @@
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -215,7 +261,7 @@
   {
     "toolSlug": "gbrain",
     "toolName": "GBrain",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -230,7 +276,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",

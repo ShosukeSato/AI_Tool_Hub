@@ -12,7 +12,7 @@
     "toolSlug": "claude",
     "overall": 8,
     "performance": 9,
-    "buzz": 8,
+    "buzz": 8.1,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-08"
@@ -37,9 +37,9 @@
   },
   {
     "toolSlug": "grok",
-    "overall": 5.4,
+    "overall": 5.5,
     "performance": 6,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 7,
     "costPerformance": 6,
     "lastCalculated": "2026-12-08"
@@ -444,7 +444,7 @@
     "toolSlug": "anything",
     "overall": 4.9,
     "performance": 5,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 6,
     "costPerformance": 6,
     "lastCalculated": "2026-12-08"
@@ -505,9 +505,9 @@
   },
   {
     "toolSlug": "factory",
-    "overall": 5.3,
+    "overall": 5.2,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-08"
@@ -741,7 +741,7 @@
     "toolSlug": "where",
     "overall": 5.9,
     "performance": 9,
-    "buzz": 3.4,
+    "buzz": 3.1,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-08"
@@ -1126,9 +1126,9 @@
   },
   {
     "toolSlug": "gaia",
-    "overall": 6.8,
+    "overall": 6.7,
     "performance": 8,
-    "buzz": 2.9,
+    "buzz": 2.6,
     "easeOfUse": 5,
     "costPerformance": 9,
     "lastCalculated": "2026-12-08"
@@ -2359,9 +2359,9 @@
   },
   {
     "toolSlug": "gbrain",
-    "overall": 6.1,
+    "overall": 6,
     "performance": 6,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 7,
     "costPerformance": 8,
     "lastCalculated": "2026-12-08"
@@ -2478,7 +2478,7 @@
     "toolSlug": "openrouter",
     "overall": 7.5,
     "performance": 9,
-    "buzz": 2.5,
+    "buzz": 2.7,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-08"
@@ -2667,7 +2667,7 @@
     "toolSlug": "plain",
     "overall": 6.9,
     "performance": 7,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-08"
@@ -2838,7 +2838,7 @@
     "toolSlug": "ternary-bonsai",
     "overall": 7.8,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 9,
     "costPerformance": 10,
     "lastCalculated": "2026-12-08"
