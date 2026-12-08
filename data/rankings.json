@@ -10,9 +10,9 @@
   },
   {
     "toolSlug": "claude",
-    "overall": 7.9,
+    "overall": 8,
     "performance": 9,
-    "buzz": 7.3,
+    "buzz": 8,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-08"
@@ -739,9 +739,9 @@
   },
   {
     "toolSlug": "where",
-    "overall": 6,
+    "overall": 5.9,
     "performance": 9,
-    "buzz": 3.8,
+    "buzz": 3.4,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-08"
@@ -1128,7 +1128,7 @@
     "toolSlug": "gaia",
     "overall": 6.8,
     "performance": 8,
-    "buzz": 3.2,
+    "buzz": 2.9,
     "easeOfUse": 5,
     "costPerformance": 9,
     "lastCalculated": "2026-12-08"
@@ -2361,7 +2361,7 @@
     "toolSlug": "gbrain",
     "overall": 6.1,
     "performance": 6,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 7,
     "costPerformance": 8,
     "lastCalculated": "2026-12-08"
@@ -2476,9 +2476,9 @@
   },
   {
     "toolSlug": "openrouter",
-    "overall": 7.4,
+    "overall": 7.5,
     "performance": 9,
-    "buzz": 1.9,
+    "buzz": 2.5,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-08"
@@ -2667,7 +2667,7 @@
     "toolSlug": "plain",
     "overall": 6.9,
     "performance": 7,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-08"
@@ -2838,7 +2838,7 @@
     "toolSlug": "ternary-bonsai",
     "overall": 7.8,
     "performance": 8,
-    "buzz": 1.1,
+    "buzz": 1,
     "easeOfUse": 9,
     "costPerformance": 10,
     "lastCalculated": "2026-12-08"

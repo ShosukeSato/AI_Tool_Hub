@@ -8,20 +8,14 @@
         "source": "hackernews",
         "title": "The bitter lesson for agent memory",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 696,
+        "score": 700,
         "date": "2026-12-08"
       },
       {
         "source": "hackernews",
         "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
         "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-        "score": 149,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "hackernews",
-        "title": "Ask HN: Is there a real need for agentic transactions? ()",
-        "score": 16,
+        "score": 154,
         "date": "2026-12-08"
       },
       {
@@ -49,31 +43,38 @@
   {
     "toolSlug": "claude",
     "toolName": "Claude",
-    "buzzScore": 7.3,
+    "buzzScore": 8,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "score": 41,
+        "date": "2026-12-08"
+      },
       {
         "source": "hackernews",
         "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
         "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
-        "score": 27,
+        "score": 32,
         "date": "2026-12-08"
       },
       {
         "source": "hackernews",
         "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
         "url": "https://twitter.com/game00dev/status/2129709935953076495",
-        "score": 577,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "googlenews",
-        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
-        "score": 1,
+        "score": 589,
         "date": "2026-12-08"
       },
       {
         "source": "googlenews",
         "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
+        "score": 1,
+        "date": "2026-12-08"
+      },
+      {
+        "source": "googlenews",
+        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
         "score": 1,
         "date": "2026-12-08"
       },
@@ -90,7 +91,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 3.8,
+    "buzzScore": 3.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -106,7 +107,7 @@
   {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 3.2,
+    "buzzScore": 2.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -122,34 +123,18 @@
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 1.9,
+    "buzzScore": 2.5,
     "mentions": [
       {
         "source": "hackernews",
         "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
         "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-        "score": 89,
+        "score": 140,
         "date": "2026-12-08"
       }
     ],
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08"
-  },
-  {
-    "toolSlug": "ternary-bonsai",
-    "toolName": "Ternary Bonsai",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Ternary Bonsai 2.5 27B",
-        "url": "https://prismml.com/news/bonsai-2-5-27b",
-        "score": 533,
-        "date": "2026-11-26"
-      }
-    ],
-    "firstSeen": "2026-11-24",
-    "lastSeen": "2026-11-26"
   },
   {
     "toolSlug": "suno",
@@ -212,9 +197,25 @@
     "lastSeen": "2026-12-08"
   },
   {
+    "toolSlug": "ternary-bonsai",
+    "toolName": "Ternary Bonsai",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Ternary Bonsai 2.5 27B",
+        "url": "https://prismml.com/news/bonsai-2-5-27b",
+        "score": 533,
+        "date": "2026-11-26"
+      }
+    ],
+    "firstSeen": "2026-11-24",
+    "lastSeen": "2026-11-26"
+  },
+  {
     "toolSlug": "gbrain",
     "toolName": "GBrain",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
@@ -229,7 +230,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -240,21 +241,5 @@
     ],
     "firstSeen": "2026-11-29",
     "lastSeen": "2026-12-06"
-  },
-  {
-    "toolSlug": "litellm",
-    "toolName": "LiteLLM",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-        "url": "https://gomodel.enterpilot.io/",
-        "score": 60,
-        "date": "2026-12-02"
-      }
-    ],
-    "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-02"
   }
 ]
