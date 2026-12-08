@@ -6,94 +6,91 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-        "score": 68,
-        "date": "2026-12-07"
-      },
-      {
-        "source": "hackernews",
         "title": "The bitter lesson for agent memory",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 596,
-        "date": "2026-12-07"
+        "score": 696,
+        "date": "2026-12-08"
       },
       {
         "source": "hackernews",
-        "title": "DOJ now investigating Alice Huang for potential foreign agent violations",
-        "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
-        "score": 8,
-        "date": "2026-12-07"
+        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+        "score": 149,
+        "date": "2026-12-08"
       },
       {
         "source": "hackernews",
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "url": "https://mistral.ai/products/vibe/",
-        "score": 483,
-        "date": "2026-12-07"
+        "title": "Ask HN: Is there a real need for agentic transactions? ()",
+        "score": 16,
+        "date": "2026-12-08"
       },
       {
         "source": "googlenews",
         "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       },
       {
         "source": "googlenews",
         "title": "Nvidia launches new tool to keep AI agents from going rogue | CNN Business - CNN",
         "score": 1,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "score": 1,
+        "date": "2026-12-08"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-08"
   },
   {
     "toolSlug": "claude",
     "toolName": "Claude",
-    "buzzScore": 6,
+    "buzzScore": 7.3,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+        "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+        "score": 27,
+        "date": "2026-12-08"
+      },
       {
         "source": "hackernews",
         "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
         "url": "https://twitter.com/game00dev/status/2129709935953076495",
-        "score": 284,
-        "date": "2026-12-07"
-      },
-      {
-        "source": "hackernews",
-        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "score": 236,
-        "date": "2026-12-07"
-      },
-      {
-        "source": "hackernews",
-        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-        "url": "https://ghollbeck.github.io/claude-coke-blog/",
-        "score": 127,
-        "date": "2026-12-07"
+        "score": 577,
+        "date": "2026-12-08"
       },
       {
         "source": "googlenews",
         "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
         "score": 1,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
+      },
+      {
+        "source": "googlenews",
+        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
+        "score": 1,
+        "date": "2026-12-08"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-08"
   },
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 4.2,
+    "buzzScore": 3.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -109,7 +106,7 @@
   {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 3.6,
+    "buzzScore": 3.2,
     "mentions": [
       {
         "source": "hackernews",
@@ -123,9 +120,25 @@
     "lastSeen": "2026-12-07"
   },
   {
+    "toolSlug": "openrouter",
+    "toolName": "OpenRouter",
+    "buzzScore": 1.9,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+        "score": 89,
+        "date": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-08"
+  },
+  {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 1.2,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -139,25 +152,34 @@
     "lastSeen": "2026-11-26"
   },
   {
+    "toolSlug": "suno",
+    "toolName": "Suno",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Suno wants to redefine what counts as AI-generated music with new label",
+        "score": 1,
+        "date": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-08"
+  },
+  {
     "toolSlug": "chatgpt",
     "toolName": "ChatGPT",
     "buzzScore": 1,
     "mentions": [
       {
-        "source": "googlenews",
-        "title": "Introducing Businesses in ChatGPT - OpenAI",
+        "source": "techcrunch",
+        "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
         "score": 1,
-        "date": "2026-12-07"
-      },
-      {
-        "source": "googlenews",
-        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
-        "score": 1,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     ],
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-08"
   },
   {
     "toolSlug": "anything",
@@ -168,11 +190,11 @@
         "source": "techcrunch",
         "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
         "score": 1,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     ],
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-08"
   },
   {
     "toolSlug": "factory",
@@ -183,16 +205,16 @@
         "source": "techcrunch",
         "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
         "score": 1,
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     ],
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2026-12-08"
   },
   {
     "toolSlug": "gbrain",
     "toolName": "GBrain",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -207,7 +229,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -222,7 +244,7 @@
   {
     "toolSlug": "litellm",
     "toolName": "LiteLLM",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -234,20 +256,5 @@
     ],
     "firstSeen": "2026-12-02",
     "lastSeen": "2026-12-02"
-  },
-  {
-    "toolSlug": "cursor",
-    "toolName": "Cursor",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "score": 1,
-        "date": "2026-12-05"
-      }
-    ],
-    "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-05"
   }
 ]

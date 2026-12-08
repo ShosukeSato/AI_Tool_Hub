@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-agent-2026-12-08",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: The bitter lesson for agent memory",
+    "date": "2026-12-08",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-claude-2026-12-08",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 7.3）",
+    "summary": "hackernewsで注目: Amazon Ergo vs. Claude: A Code Review Benchmark",
+    "date": "2026-12-08",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-agent-2026-12-07",
     "type": "trending",
     "toolSlug": "agent",
@@ -537,15 +555,6 @@
     "title": "Claude が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Goldman Sachs is pulling Claude Code from its bankers and traders",
     "date": "2026-11-09",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-08",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-    "date": "2026-11-08",
     "source": "hackernews"
   }
 ]
