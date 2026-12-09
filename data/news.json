@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-claude-2026-12-09",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "date": "2026-12-09",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-agent-2026-12-09",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 8.8）",
+    "summary": "hackernewsで注目: Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+    "date": "2026-12-09",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-agent-2026-12-08",
     "type": "trending",
     "toolSlug": "agent",
@@ -546,15 +564,6 @@
     "title": "Gemini が話題沸騰中（バズスコア: 7.9）",
     "summary": "hackernewsで注目: Gemini 4 Carbon is now available",
     "date": "2026-11-10",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-09",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Goldman Sachs is pulling Claude Code from its bankers and traders",
-    "date": "2026-11-09",
     "source": "hackernews"
   }
 ]

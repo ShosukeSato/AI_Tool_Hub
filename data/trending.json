@@ -1,128 +1,115 @@
 [
   {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 10,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-        "url": "https://github.com/riseandignite/minimail",
-        "score": 28,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "hackernews",
-        "title": "Asked coding agents to record the problems while working, they recorded nothing",
-        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-        "score": 48,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "hackernews",
-        "title": "The bitter lesson for agent memory",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 705,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "googlenews",
-        "title": "Canva’s new AI agent can design across its entire platform - The Verge",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "googlenews",
-        "title": "Canva is launching a new AI agent it says will cut AI costs by 90% - Quartz",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Nori launches an AI agent to help families manage their everyday lives",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-        "score": 1,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Instinct and DoorDash team up for agent-led deliveries",
-        "score": 1,
-        "date": "2026-12-08"
-      }
-    ],
-    "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-08"
-  },
-  {
     "toolSlug": "claude",
     "toolName": "Claude",
-    "buzzScore": 8.1,
+    "buzzScore": 10,
     "mentions": [
       {
         "source": "hackernews",
         "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
         "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "score": 570,
-        "date": "2026-12-08"
+        "score": 873,
+        "date": "2026-12-09"
       },
       {
         "source": "hackernews",
-        "title": "Anthropic bans cryptography research using Claude",
-        "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-        "score": 25,
-        "date": "2026-12-08"
-      },
-      {
-        "source": "hackernews",
-        "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-        "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-        "score": 23,
-        "date": "2026-12-08"
+        "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+        "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+        "score": 9,
+        "date": "2026-12-09"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
       {
         "source": "techcrunch",
         "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
         "score": 1,
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
+  },
+  {
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 8.8,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+        "url": "https://github.com/riseandignite/minimail",
+        "score": 41,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "hackernews",
+        "title": "Dial. My Favorite Coding Agent and Project by Far",
+        "url": "https://dial.rootatlas.dev/",
+        "score": 11,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "hackernews",
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "score": 707,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "googlenews",
+        "title": "Canva’s new AI agent can design across its entire platform - The Verge",
+        "score": 1,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "googlenews",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "score": 1,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+        "score": 1,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "score": 1,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Nori launches an AI agent to help families manage their everyday lives",
+        "score": 1,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+        "score": 1,
+        "date": "2026-12-09"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Instinct and DoorDash team up for agent-led deliveries",
+        "score": 1,
+        "date": "2026-12-09"
+      }
+    ],
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-09"
   },
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 3.1,
+    "buzzScore": 2.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -138,23 +125,23 @@
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 2.7,
+    "buzzScore": 2.6,
     "mentions": [
       {
         "source": "hackernews",
         "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
         "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-        "score": 153,
-        "date": "2026-12-08"
+        "score": 154,
+        "date": "2026-12-09"
       }
     ],
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 2.6,
+    "buzzScore": 2.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -168,19 +155,66 @@
     "lastSeen": "2026-12-07"
   },
   {
+    "toolSlug": "superhuman",
+    "toolName": "Superhuman",
+    "buzzScore": 1.6,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Why I worry about superhuman AI persuasion",
+        "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+        "score": 57,
+        "date": "2026-12-09"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
+  },
+  {
     "toolSlug": "chatgpt",
     "toolName": "ChatGPT",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack",
+        "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+        "score": 13,
+        "date": "2026-12-09"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-09"
+  },
+  {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "title": "【Gemini】自治体AI zevoにて「Gemini 4 Neon」を2026年12月8日 火曜日に提供開始！ - ひなた宮崎経済新聞",
         "score": 1,
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-08"
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
+  },
+  {
+    "toolSlug": "genspark",
+    "toolName": "Genspark",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "AI発信者8組が今年を振り返り、来年を語る。年末無料オンラインライブ「AI ゆく年くる年 2026→2027」12月27日（日）開催｜Supported by Genspark - PR TIMES",
+        "score": 1,
+        "date": "2026-12-09"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
   },
   {
     "toolSlug": "grok",
@@ -191,16 +225,16 @@
         "source": "techcrunch",
         "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
         "score": 1,
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
   },
   {
     "toolSlug": "suno",
     "toolName": "Suno",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -215,7 +249,7 @@
   {
     "toolSlug": "anything",
     "toolName": "Anything",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -230,7 +264,7 @@
   {
     "toolSlug": "factory",
     "toolName": "Factory",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -245,7 +279,7 @@
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -257,35 +291,5 @@
     ],
     "firstSeen": "2026-11-24",
     "lastSeen": "2026-11-26"
-  },
-  {
-    "toolSlug": "gbrain",
-    "toolName": "GBrain",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "チームのAIに、一つの記憶を――AIエージェントのメモリと権限を扱うGBrain共同創業者 Jamison Mercurio氏がTranspose Founders' Day 2026に登壇決定 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-06"
-      }
-    ],
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
-  },
-  {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-        "score": 1,
-        "date": "2026-12-06"
-      }
-    ],
-    "firstSeen": "2026-11-29",
-    "lastSeen": "2026-12-06"
   }
 ]
