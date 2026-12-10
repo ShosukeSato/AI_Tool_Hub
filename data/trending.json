@@ -6,110 +6,59 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "score": 873,
-        "date": "2026-12-09"
+        "title": "Anthropic announces Explore, a Claude artifacts app store",
+        "url": "https://claude.com/resources/articles/explore-artifacts",
+        "score": 48,
+        "date": "2026-12-10"
       },
       {
         "source": "hackernews",
-        "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-        "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-        "score": 9,
-        "date": "2026-12-09"
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "score": 326,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "hackernews",
+        "title": "Anthropic tries to block Claude from being used to crack security systems",
+        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+        "score": 213,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "hackernews",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "score": 1081,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude Explore",
+        "url": "https://claude.ai/explore",
+        "score": 15,
+        "date": "2026-12-10"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       },
       {
         "source": "techcrunch",
-        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
         "score": 1,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-09"
-  },
-  {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 8.8,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-        "url": "https://github.com/riseandignite/minimail",
-        "score": 41,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "hackernews",
-        "title": "Dial. My Favorite Coding Agent and Project by Far",
-        "url": "https://dial.rootatlas.dev/",
-        "score": 11,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "hackernews",
-        "title": "The bitter lesson for agent memory",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 707,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "googlenews",
-        "title": "Canva’s new AI agent can design across its entire platform - The Verge",
-        "score": 1,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
-        "score": 1,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-        "score": 1,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-        "score": 1,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Nori launches an AI agent to help families manage their everyday lives",
-        "score": 1,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-        "score": 1,
-        "date": "2026-12-09"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Instinct and DoorDash team up for agent-led deliveries",
-        "score": 1,
-        "date": "2026-12-09"
-      }
-    ],
-    "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
   },
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 2.8,
+    "buzzScore": 2.5,
     "mentions": [
       {
         "source": "hackernews",
@@ -125,7 +74,7 @@
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 2.6,
+    "buzzScore": 2.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -141,7 +90,7 @@
   {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 2.3,
+    "buzzScore": 2.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -155,9 +104,68 @@
     "lastSeen": "2026-12-07"
   },
   {
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 1.6,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Zerostack Client SDK – the Unix-like library for building agents",
+        "url": "https://crates.io/crates/zerostack-client-sdk",
+        "score": 20,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "hackernews",
+        "title": "Google AI Ultra plan in eligible coding agents",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "score": 72,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "googlenews",
+        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
+        "score": 1,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "googlenews",
+        "title": "Canva’s new AI agent can design across its entire platform - The Verge",
+        "score": 1,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "googlenews",
+        "title": "Nori launches an AI agent to help families manage their everyday lives - TechCrunch",
+        "score": 1,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "googlenews",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "score": 1,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "techcrunch",
+        "title": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
+        "score": 1,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "techcrunch",
+        "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+        "score": 1,
+        "date": "2026-12-10"
+      }
+    ],
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-10"
+  },
+  {
     "toolSlug": "superhuman",
     "toolName": "Superhuman",
-    "buzzScore": 1.6,
+    "buzzScore": 1.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -171,20 +179,20 @@
     "lastSeen": "2026-12-09"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1.1,
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack",
-        "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-        "score": 13,
-        "date": "2026-12-09"
+        "title": "Oil Wells Hidden in Plain Sight in L.A",
+        "url": "https://lamag.com/technology/hidden-oil-wells/",
+        "score": 4,
+        "date": "2026-12-10"
       }
     ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-09"
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-10"
   },
   {
     "toolSlug": "gemini",
@@ -193,18 +201,51 @@
     "mentions": [
       {
         "source": "googlenews",
-        "title": "【Gemini】自治体AI zevoにて「Gemini 4 Neon」を2026年12月8日 火曜日に提供開始！ - ひなた宮崎経済新聞",
+        "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers - CNBC",
         "score": 1,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
+      },
+      {
+        "source": "googlenews",
+        "title": "【Gemini】自治体AI zevoにて「Gemini 4 Neon」を2026年12月8日 火曜日に提供開始！ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+        "score": 1,
+        "date": "2026-12-10"
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-10"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-12-10"
+      },
+      {
+        "source": "techcrunch",
+        "title": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
+        "score": 1,
+        "date": "2026-12-10"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-10"
   },
   {
     "toolSlug": "genspark",
     "toolName": "Genspark",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -219,7 +260,7 @@
   {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -234,7 +275,7 @@
   {
     "toolSlug": "suno",
     "toolName": "Suno",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -249,7 +290,7 @@
   {
     "toolSlug": "anything",
     "toolName": "Anything",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -264,7 +305,7 @@
   {
     "toolSlug": "factory",
     "toolName": "Factory",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -279,7 +320,7 @@
   {
     "toolSlug": "ternary-bonsai",
     "toolName": "Ternary Bonsai",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "hackernews",
