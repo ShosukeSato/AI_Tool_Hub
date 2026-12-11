@@ -1,37 +1,21 @@
 [
   {
-    "toolSlug": "deepseek",
-    "toolName": "DeepSeek",
+    "toolSlug": "claude",
+    "toolName": "Claude",
     "buzzScore": 10,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-        "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-        "score": 339,
-        "date": "2026-12-11"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
-  },
-  {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 8.7,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-        "score": 198,
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "score": 318,
         "date": "2026-12-11"
       },
       {
         "source": "hackernews",
-        "title": "Claude likes to silently change your contracts",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-        "score": 90,
+        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+        "score": 202,
         "date": "2026-12-11"
       },
       {
@@ -45,27 +29,37 @@
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
         "date": "2026-12-11"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
-        "score": 1,
-        "date": "2026-12-11"
       }
     ],
     "firstSeen": "2026-04-02",
     "lastSeen": "2026-12-11"
   },
   {
+    "toolSlug": "deepseek",
+    "toolName": "DeepSeek",
+    "buzzScore": 9,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+        "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+        "score": 339,
+        "date": "2026-12-11"
+      }
+    ],
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-11"
+  },
+  {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 4,
+    "buzzScore": 3,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Oil Wells Hidden in Plain Sight in L.A",
         "url": "https://lamag.com/technology/hidden-oil-wells/",
-        "score": 113,
+        "score": 115,
         "date": "2026-12-11"
       }
     ],
@@ -75,7 +69,7 @@
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 1.9,
+    "buzzScore": 1.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -91,7 +85,7 @@
   {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 1.7,
+    "buzzScore": 1.5,
     "mentions": [
       {
         "source": "hackernews",
@@ -103,22 +97,6 @@
     ],
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-07"
-  },
-  {
-    "toolSlug": "superhuman",
-    "toolName": "Superhuman",
-    "buzzScore": 1.2,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Why I worry about superhuman AI persuasion",
-        "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-        "score": 57,
-        "date": "2026-12-09"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-09"
   },
   {
     "toolSlug": "gemini",
@@ -159,20 +137,8 @@
         "date": "2026-12-11"
       },
       {
-        "source": "googlenews",
-        "title": "Canva’s new AI agent can design across its entire platform - The Verge",
-        "score": 1,
-        "date": "2026-12-11"
-      },
-      {
-        "source": "googlenews",
-        "title": "ACTAVA Launches Agent Cloud to Accelerate Enterprise AI Deployment - USA Today",
-        "score": 1,
-        "date": "2026-12-11"
-      },
-      {
-        "source": "googlenews",
-        "title": "Nori launches an AI agent to help families manage their everyday lives - TechCrunch",
+        "source": "techcrunch",
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
         "score": 1,
         "date": "2026-12-11"
       },
@@ -184,6 +150,52 @@
       }
     ],
     "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "toolSlug": "superhuman",
+    "toolName": "Superhuman",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Why I worry about superhuman AI persuasion",
+        "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+        "score": 57,
+        "date": "2026-12-09"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
+  },
+  {
+    "toolSlug": "",
+    "toolName": "ナレフルチャット",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "生成AI活用で業務効率化を支援、CLINKS「ナレフルチャット」が「【AI-PAX 2026 冬】第4回 AIの実践的な活用展」に出展決定 - ドリームニュース",
+        "score": 1,
+        "date": "2026-12-11"
+      }
+    ],
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-11"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-11"
+      }
+    ],
+    "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-11"
   },
   {
@@ -204,7 +216,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -217,24 +229,9 @@
     "lastSeen": "2026-12-10"
   },
   {
-    "toolSlug": "",
-    "toolName": "ナレフルチャット",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "法人向け生成AIプラットフォーム「ナレフルチャット」、「AIエージェント博 2026 byAI博覧会」出展のお知らせ - ドリームニュース",
-        "score": 1,
-        "date": "2026-12-10"
-      }
-    ],
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-10"
-  },
-  {
     "toolSlug": "genspark",
     "toolName": "Genspark",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -249,7 +246,7 @@
   {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
@@ -260,20 +257,5 @@
     ],
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-09"
-  },
-  {
-    "toolSlug": "suno",
-    "toolName": "Suno",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Suno wants to redefine what counts as AI-generated music with new label",
-        "score": 1,
-        "date": "2026-12-08"
-      }
-    ],
-    "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-08"
   }
 ]
