@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-deepseek-2026-12-11",
+    "type": "trending",
+    "toolSlug": "deepseek",
+    "title": "DeepSeek が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "date": "2026-12-11",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-claude-2026-12-11",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 8.7）",
+    "summary": "hackernewsで注目: Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "date": "2026-12-11",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-10",
     "type": "trending",
     "toolSlug": "claude",
@@ -537,24 +555,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: United Airlines bans AI agents from booking flights on behalf of travelers",
     "date": "2026-11-12",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-11",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Life on Claude Nine",
-    "date": "2026-11-11",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-11",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 8.9）",
-    "summary": "hackernewsで注目: AWS Emulator and the engineer's job when agents write the code",
-    "date": "2026-11-11",
     "source": "hackernews"
   }
 ]
