@@ -6,38 +6,45 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-        "score": 318,
-        "date": "2026-12-11"
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "score": 335,
+        "date": "2026-12-12"
       },
       {
         "source": "hackernews",
-        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-        "score": 202,
-        "date": "2026-12-11"
+        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+        "url": "https://twitter.com/jcenters/status/2131159012800626885",
+        "score": 396,
+        "date": "2026-12-12"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "score": 522,
+        "date": "2026-12-12"
       },
       {
         "source": "googlenews",
         "title": "Anthropic launches Explore for sharing Claude creations, claim your username - 9to5Mac",
         "score": 1,
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 9,
+    "buzzScore": 8.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -51,25 +58,62 @@
     "lastSeen": "2026-12-11"
   },
   {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 3,
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 1.5,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Oil Wells Hidden in Plain Sight in L.A",
-        "url": "https://lamag.com/technology/hidden-oil-wells/",
-        "score": 115,
-        "date": "2026-12-11"
+        "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+        "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+        "score": 54,
+        "date": "2026-12-12"
+      },
+      {
+        "source": "hackernews",
+        "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+        "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+        "score": 9,
+        "date": "2026-12-12"
+      },
+      {
+        "source": "googlenews",
+        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
+        "score": 1,
+        "date": "2026-12-12"
+      },
+      {
+        "source": "googlenews",
+        "title": "Solid Introduces AI Modeling Agent to Accelerate Reliable Enterprise AI - HPCwire",
+        "score": 1,
+        "date": "2026-12-12"
+      },
+      {
+        "source": "googlenews",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "score": 1,
+        "date": "2026-12-12"
+      },
+      {
+        "source": "techcrunch",
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "score": 1,
+        "date": "2026-12-12"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "score": 1,
+        "date": "2026-12-12"
       }
     ],
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-11"
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-12"
   },
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 1.7,
+    "buzzScore": 1.5,
     "mentions": [
       {
         "source": "hackernews",
@@ -85,7 +129,7 @@
   {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 1.5,
+    "buzzScore": 1.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -99,63 +143,118 @@
     "lastSeen": "2026-12-07"
   },
   {
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 1.2,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "score": 26,
+        "date": "2026-12-12"
+      }
+    ],
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-12"
+  },
+  {
     "toolSlug": "gemini",
     "toolName": "Gemini",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
         "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers - CNBC",
         "score": 1,
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
         "source": "googlenews",
         "title": "【Gemini】自治体AI zevoにて「Gemini 4 Neon」を2026年12月8日 火曜日に提供開始！ - PR TIMES",
         "score": 1,
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
         "source": "techcrunch",
         "title": "Gemini in Chrome can now automatically apply saved AI skills",
         "score": 1,
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-12"
   },
   {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 1.1,
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio - The Verge",
         "score": 1,
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
-        "source": "techcrunch",
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
         "score": 1,
-        "date": "2026-12-11"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "score": 1,
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       }
     ],
-    "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-11"
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-12"
+  },
+  {
+    "toolSlug": "",
+    "toolName": "ナレフルチャット",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "生成AI活用で業務効率化を支援、CLINKS「ナレフルチャット」が「【AI-PAX 2026 冬】第4回 AIの実践的な活用展」に出展決定 - ドリームニュース",
+        "score": 1,
+        "date": "2026-12-12"
+      }
+    ],
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-12"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-12"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-12"
+  },
+  {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "score": 1,
+        "date": "2026-12-12"
+      }
+    ],
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-12"
   },
   {
     "toolSlug": "superhuman",
     "toolName": "Superhuman",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "hackernews",
@@ -169,54 +268,9 @@
     "lastSeen": "2026-12-09"
   },
   {
-    "toolSlug": "",
-    "toolName": "ナレフルチャット",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "生成AI活用で業務効率化を支援、CLINKS「ナレフルチャット」が「【AI-PAX 2026 冬】第4回 AIの実践的な活用展」に出展決定 - ドリームニュース",
-        "score": 1,
-        "date": "2026-12-11"
-      }
-    ],
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-11"
-  },
-  {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-12-11"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-11"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-11"
-  },
-  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -227,35 +281,5 @@
     ],
     "firstSeen": "2026-11-22",
     "lastSeen": "2026-12-10"
-  },
-  {
-    "toolSlug": "genspark",
-    "toolName": "Genspark",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "AI発信者8組が今年を振り返り、来年を語る。年末無料オンラインライブ「AI ゆく年くる年 2026→2027」12月27日（日）開催｜Supported by Genspark - PR TIMES",
-        "score": 1,
-        "date": "2026-12-09"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-09"
-  },
-  {
-    "toolSlug": "grok",
-    "toolName": "Grok",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "score": 1,
-        "date": "2026-12-09"
-      }
-    ],
-    "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-09"
   }
 ]
