@@ -1,43 +1,74 @@
 [
   {
-    "toolSlug": "claude",
-    "toolName": "Claude",
+    "toolSlug": "agent",
+    "toolName": "Agent",
     "buzzScore": 10,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-        "score": 510,
-        "date": "2026-12-13"
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "score": 460,
+        "date": "2026-12-14"
       },
       {
         "source": "hackernews",
-        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-        "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "score": 519,
-        "date": "2026-12-13"
+        "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+        "url": "https://superglass.dev/",
+        "score": 3,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "hackernews",
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "score": 91,
+        "date": "2026-12-14"
       },
       {
         "source": "googlenews",
-        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       {
         "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
+        "title": "Nvidia launches new tool to keep AI agents from going rogue | CNN Business - CNN",
         "score": 1,
-        "date": "2026-12-13"
+        "date": "2026-12-14"
+      },
+      {
+        "source": "googlenews",
+        "title": "Introducing Muse in the UK: A Personal AI Agent You Control - Facebook",
+        "score": 1,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "googlenews",
+        "title": "Cisco and OpenAI Launch Shirudo, A New Project to Safeguard Agentic AI - Cisco Newsroom",
+        "score": 1,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "techcrunch",
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "score": 1,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "score": 1,
+        "date": "2026-12-14"
       }
     ],
-    "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-13"
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-14"
   },
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 5.9,
+    "buzzScore": 5.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -51,9 +82,31 @@
     "lastSeen": "2026-12-11"
   },
   {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1.6,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "TldrTLS: TLS in Plain English",
+        "url": "https://tldrtls.com/",
+        "score": 35,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "techcrunch",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "score": 1,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-14"
+  },
+  {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 1.6,
+    "buzzScore": 1.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -67,9 +120,74 @@
     "lastSeen": "2026-12-13"
   },
   {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Companies got workers to use AI. Now they're wondering where the return is",
+        "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+        "score": 7,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  {
+    "toolSlug": "fragment",
+    "toolName": "Fragment",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+        "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+        "score": 6,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  {
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
+        "score": 1,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "googlenews",
+        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "googlenews",
+        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Claude users’ biggest request is AI safety",
+        "score": 1,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-04-02",
+    "lastSeen": "2026-12-14"
+  },
+  {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 1.2,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -83,9 +201,70 @@
     "lastSeen": "2026-12-09"
   },
   {
+    "toolSlug": "bild-ai",
+    "toolName": "Bild AI",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Bild AI",
+        "url": "YC W25) Is a Founding Product Engineer (https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+        "score": 1,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-14"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-14"
+  },
+  {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "score": 1,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-14"
+  },
+  {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "hackernews",
@@ -99,96 +278,9 @@
     "lastSeen": "2026-12-07"
   },
   {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio - The Verge",
-        "score": 1,
-        "date": "2026-12-13"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-13"
-  },
-  {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
-        "score": 1,
-        "date": "2026-12-13"
-      },
-      {
-        "source": "techcrunch",
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "score": 1,
-        "date": "2026-12-13"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "score": 1,
-        "date": "2026-12-13"
-      }
-    ],
-    "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-13"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
-        "score": 1,
-        "date": "2026-12-13"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-13"
-  },
-  {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "score": 1,
-        "date": "2026-12-13"
-      }
-    ],
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-13"
-  },
-  {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "score": 1,
-        "date": "2026-12-13"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-13"
-  },
-  {
     "toolSlug": "",
     "toolName": "ナレフルチャット",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -203,7 +295,7 @@
   {
     "toolSlug": "superhuman",
     "toolName": "Superhuman",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
