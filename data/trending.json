@@ -8,21 +8,7 @@
         "source": "hackernews",
         "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
         "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-        "score": 460,
-        "date": "2026-12-14"
-      },
-      {
-        "source": "hackernews",
-        "title": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
-        "url": "https://superglass.dev/",
-        "score": 3,
-        "date": "2026-12-14"
-      },
-      {
-        "source": "hackernews",
-        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-        "url": "https://www.air.security/blog-posts/ai-hulud",
-        "score": 91,
+        "score": 635,
         "date": "2026-12-14"
       },
       {
@@ -34,18 +20,6 @@
       {
         "source": "googlenews",
         "title": "Nvidia launches new tool to keep AI agents from going rogue | CNN Business - CNN",
-        "score": 1,
-        "date": "2026-12-14"
-      },
-      {
-        "source": "googlenews",
-        "title": "Introducing Muse in the UK: A Personal AI Agent You Control - Facebook",
-        "score": 1,
-        "date": "2026-12-14"
-      },
-      {
-        "source": "googlenews",
-        "title": "Cisco and OpenAI Launch Shirudo, A New Project to Safeguard Agentic AI - Cisco Newsroom",
         "score": 1,
         "date": "2026-12-14"
       },
@@ -68,7 +42,7 @@
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 5.3,
+    "buzzScore": 4.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -90,7 +64,7 @@
         "source": "hackernews",
         "title": "TldrTLS: TLS in Plain English",
         "url": "https://tldrtls.com/",
-        "score": 35,
+        "score": 40,
         "date": "2026-12-14"
       },
       {
@@ -106,7 +80,7 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 1.4,
+    "buzzScore": 1.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -120,38 +94,6 @@
     "lastSeen": "2026-12-13"
   },
   {
-    "toolSlug": "where",
-    "toolName": "WHERE",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Companies got workers to use AI. Now they're wondering where the return is",
-        "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
-        "score": 7,
-        "date": "2026-12-14"
-      }
-    ],
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-14"
-  },
-  {
-    "toolSlug": "fragment",
-    "toolName": "Fragment",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
-        "url": "https://twitter.com/gokayfem/status/2132155118778757339",
-        "score": 6,
-        "date": "2026-12-14"
-      }
-    ],
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-14"
-  },
-  {
     "toolSlug": "claude",
     "toolName": "Claude",
     "buzzScore": 1.1,
@@ -159,6 +101,12 @@
       {
         "source": "googlenews",
         "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
+        "score": 1,
+        "date": "2026-12-14"
+      },
+      {
+        "source": "googlenews",
+        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes - TechCrunch",
         "score": 1,
         "date": "2026-12-14"
       },
@@ -183,22 +131,6 @@
     ],
     "firstSeen": "2026-04-02",
     "lastSeen": "2026-12-14"
-  },
-  {
-    "toolSlug": "openrouter",
-    "toolName": "OpenRouter",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-        "score": 154,
-        "date": "2026-12-09"
-      }
-    ],
-    "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-09"
   },
   {
     "toolSlug": "bild-ai",
@@ -241,6 +173,12 @@
         "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
         "score": 1,
         "date": "2026-12-14"
+      },
+      {
+        "source": "googlenews",
+        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-12-14"
       }
     ],
     "firstSeen": "2026-11-07",
@@ -262,9 +200,57 @@
     "lastSeen": "2026-12-14"
   },
   {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Companies got workers to use AI. Now they're wondering where the return is",
+        "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+        "score": 7,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  {
+    "toolSlug": "fragment",
+    "toolName": "Fragment",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+        "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+        "score": 6,
+        "date": "2026-12-14"
+      }
+    ],
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-14"
+  },
+  {
+    "toolSlug": "openrouter",
+    "toolName": "OpenRouter",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+        "score": 154,
+        "date": "2026-12-09"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-09"
+  },
+  {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -276,36 +262,5 @@
     ],
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-07"
-  },
-  {
-    "toolSlug": "",
-    "toolName": "ナレフルチャット",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "生成AI活用で業務効率化を支援、CLINKS「ナレフルチャット」が「【AI-PAX 2026 冬】第4回 AIの実践的な活用展」に出展決定 - ドリームニュース",
-        "score": 1,
-        "date": "2026-12-12"
-      }
-    ],
-    "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-12"
-  },
-  {
-    "toolSlug": "superhuman",
-    "toolName": "Superhuman",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Why I worry about superhuman AI persuasion",
-        "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-        "score": 57,
-        "date": "2026-12-09"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-09"
   }
 ]
