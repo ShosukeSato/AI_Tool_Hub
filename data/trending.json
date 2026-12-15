@@ -8,7 +8,7 @@
         "source": "hackernews",
         "title": "Gemini Agent",
         "url": "https://gemini.google/overview/agent/",
-        "score": 529,
+        "score": 610,
         "date": "2026-12-15"
       },
       {
@@ -19,7 +19,7 @@
       },
       {
         "source": "googlenews",
-        "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+        "title": "Google’s new Gemini agent takes on Muse and Instinct - TechCrunch",
         "score": 1,
         "date": "2026-12-15"
       },
@@ -36,32 +36,45 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 5,
+    "buzzScore": 6,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Brazil's Nubank will provide an MCP server for AI agents",
         "url": "https://nu-mcp.nubank.com.br/?lang=en",
-        "score": 50,
+        "score": 114,
         "date": "2026-12-15"
       },
       {
         "source": "hackernews",
         "title": "Launch HN: AgentJam",
         "url": "YC W25) – Allow your agent to speak to any agent on the web (",
-        "score": 71,
+        "score": 78,
         "date": "2026-12-15"
       },
       {
         "source": "hackernews",
         "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
         "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-        "score": 116,
+        "score": 121,
+        "date": "2026-12-15"
+      },
+      {
+        "source": "hackernews",
+        "title": "Evidence from Scaling Agents at Anthropic",
+        "url": "https://www.anthropic.com/institute/scaling-agents",
+        "score": 22,
         "date": "2026-12-15"
       },
       {
         "source": "googlenews",
         "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation - Microsoft Source",
+        "score": 1,
+        "date": "2026-12-15"
+      },
+      {
+        "source": "techcrunch",
+        "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
         "score": 1,
         "date": "2026-12-15"
       }
@@ -72,7 +85,7 @@
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 4.3,
+    "buzzScore": 3.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -88,31 +101,32 @@
   {
     "toolSlug": "claude",
     "toolName": "Claude",
-    "buzzScore": 3,
+    "buzzScore": 3.6,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "score": 8,
+        "date": "2026-12-15"
+      },
       {
         "source": "hackernews",
         "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
         "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-        "score": 105,
+        "score": 142,
         "date": "2026-12-15"
       },
       {
         "source": "hackernews",
         "title": "Make your own phone widgets with Claude",
         "url": "https://claude.com/resources/articles/make-widgets",
-        "score": 12,
+        "score": 27,
         "date": "2026-12-15"
       },
       {
-        "source": "googlenews",
-        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-15"
-      },
-      {
-        "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
+        "source": "techcrunch",
+        "title": "Claude now lets you create widgets on iOS and Android",
         "score": 1,
         "date": "2026-12-15"
       },
@@ -127,9 +141,25 @@
     "lastSeen": "2026-12-15"
   },
   {
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 2.3,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "score": 90,
+        "date": "2026-12-15"
+      }
+    ],
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-15"
+  },
+  {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 2.2,
+    "buzzScore": 2,
     "mentions": [
       {
         "source": "hackernews",
@@ -143,20 +173,54 @@
     "lastSeen": "2026-12-15"
   },
   {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 1.2,
+    "toolSlug": "perplexity",
+    "toolName": "Perplexity",
+    "buzzScore": 1.9,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-        "url": "https://eraofai.org/",
-        "score": 96,
-        "date": "2026-12-13"
+        "title": "Perplexity: The Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "score": 59,
+        "date": "2026-12-15"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "score": 1,
+        "date": "2026-12-15"
       }
     ],
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-13"
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-15"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1.9,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "score": 62,
+        "date": "2026-12-15"
+      },
+      {
+        "source": "googlenews",
+        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-15"
+      },
+      {
+        "source": "googlenews",
+        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-12-15"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-15"
   },
   {
     "toolSlug": "bild-ai",
@@ -184,46 +248,19 @@
         "title": "The AI winners and losers of 2026 – from useful to just plain evil - ZDNET",
         "score": 1,
         "date": "2026-12-15"
-      },
-      {
-        "source": "techcrunch",
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "score": 1,
-        "date": "2026-12-15"
       }
     ],
     "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-15"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
+    "toolSlug": "com",
+    "toolName": "アド.com",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-15"
-      },
-      {
-        "source": "googlenews",
-        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
-        "score": 1,
-        "date": "2026-12-15"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-15"
-  },
-  {
-    "toolSlug": "perplexity",
-    "toolName": "Perplexity",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
         "score": 1,
         "date": "2026-12-15"
       }
@@ -234,7 +271,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -250,7 +287,7 @@
   {
     "toolSlug": "fragment",
     "toolName": "Fragment",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -266,7 +303,7 @@
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -282,7 +319,7 @@
   {
     "toolSlug": "gaia",
     "toolName": "GAIA",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "hackernews",

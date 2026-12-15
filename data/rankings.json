@@ -1,9 +1,9 @@
 [
   {
     "toolSlug": "chatgpt",
-    "overall": 7.2,
+    "overall": 7.3,
     "performance": 9,
-    "buzz": 1,
+    "buzz": 1.9,
     "easeOfUse": 9,
     "costPerformance": 7,
     "lastCalculated": "2026-12-15"
@@ -12,7 +12,7 @@
     "toolSlug": "claude",
     "overall": 7.3,
     "performance": 9,
-    "buzz": 3,
+    "buzz": 3.6,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-15"
@@ -28,9 +28,9 @@
   },
   {
     "toolSlug": "deepseek",
-    "overall": 7.8,
+    "overall": 7.7,
     "performance": 8,
-    "buzz": 4.3,
+    "buzz": 3.9,
     "easeOfUse": 7,
     "costPerformance": 10,
     "lastCalculated": "2026-12-15"
@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 7,
+    "overall": 7.1,
     "performance": 6,
-    "buzz": 5,
+    "buzz": 6,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-15"
@@ -703,9 +703,9 @@
   },
   {
     "toolSlug": "perplexity",
-    "overall": 7.5,
+    "overall": 7.7,
     "performance": 9,
-    "buzz": 1,
+    "buzz": 1.9,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-15"
@@ -741,7 +741,7 @@
     "toolSlug": "where",
     "overall": 5.5,
     "performance": 9,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-15"
@@ -802,9 +802,9 @@
   },
   {
     "toolSlug": "com",
-    "overall": 6.9,
+    "overall": 7,
     "performance": 8,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-15"
@@ -1128,7 +1128,7 @@
     "toolSlug": "gaia",
     "overall": 6.5,
     "performance": 8,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 5,
     "costPerformance": 9,
     "lastCalculated": "2026-12-15"
@@ -1308,7 +1308,7 @@
     "toolSlug": "fragment",
     "overall": 5.2,
     "performance": 8,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-15"
@@ -1360,9 +1360,9 @@
   },
   {
     "toolSlug": "udio",
-    "overall": 6.6,
+    "overall": 6.5,
     "performance": 8,
-    "buzz": 2.2,
+    "buzz": 2,
     "easeOfUse": 7,
     "costPerformance": 7,
     "lastCalculated": "2026-12-15"
@@ -2478,7 +2478,7 @@
     "toolSlug": "openrouter",
     "overall": 7.2,
     "performance": 9,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-15"
@@ -2953,9 +2953,9 @@
   },
   {
     "toolSlug": "era",
-    "overall": 5.3,
+    "overall": 5.4,
     "performance": 8,
-    "buzz": 1.2,
+    "buzz": 2.3,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-15"
