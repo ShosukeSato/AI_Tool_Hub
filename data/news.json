@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-gemini-2026-12-16",
+    "type": "trending",
+    "toolSlug": "gemini",
+    "title": "Gemini が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Gemini Agent",
+    "date": "2026-12-16",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-gemini-2026-12-15",
     "type": "trending",
     "toolSlug": "gemini",
@@ -537,15 +546,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Advancing computer-use agents for healthcare teams",
     "date": "2026-11-17",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-lovable-2026-11-16",
-    "type": "trending",
-    "toolSlug": "lovable",
-    "title": "Lovable が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Lovable apps expose passport details and more than 200K private messages",
-    "date": "2026-11-16",
     "source": "hackernews"
   }
 ]
