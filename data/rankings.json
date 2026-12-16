@@ -1,36 +1,36 @@
 [
   {
     "toolSlug": "chatgpt",
-    "overall": 7.6,
+    "overall": 7.3,
     "performance": 9,
-    "buzz": 3.4,
+    "buzz": 1.6,
     "easeOfUse": 9,
     "costPerformance": 7,
     "lastCalculated": "2026-12-16"
   },
   {
     "toolSlug": "claude",
-    "overall": 7.3,
+    "overall": 7.1,
     "performance": 9,
-    "buzz": 3.1,
+    "buzz": 2,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-16"
   },
   {
     "toolSlug": "gemini",
-    "overall": 8.3,
+    "overall": 7,
     "performance": 8,
-    "buzz": 10,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-16"
   },
   {
     "toolSlug": "deepseek",
-    "overall": 7.4,
+    "overall": 8.1,
     "performance": 8,
-    "buzz": 1.4,
+    "buzz": 6,
     "easeOfUse": 7,
     "costPerformance": 10,
     "lastCalculated": "2026-12-16"
@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 7.1,
+    "overall": 6.4,
     "performance": 6,
-    "buzz": 5.4,
+    "buzz": 1.1,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-16"
@@ -705,7 +705,7 @@
     "toolSlug": "perplexity",
     "overall": 7.5,
     "performance": 9,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-16"
@@ -1360,9 +1360,9 @@
   },
   {
     "toolSlug": "udio",
-    "overall": 6.5,
+    "overall": 6.4,
     "performance": 8,
-    "buzz": 1.6,
+    "buzz": 1,
     "easeOfUse": 7,
     "costPerformance": 7,
     "lastCalculated": "2026-12-16"
@@ -2613,7 +2613,7 @@
     "toolSlug": "bild-ai",
     "overall": 4.6,
     "performance": 6,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-16"
@@ -2953,9 +2953,9 @@
   },
   {
     "toolSlug": "era",
-    "overall": 6.2,
+    "overall": 6.6,
     "performance": 8,
-    "buzz": 7.3,
+    "buzz": 10,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-16"

@@ -1,54 +1,14 @@
 [
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 10,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Gemini Agent",
-        "url": "https://gemini.google/overview/agent/",
-        "score": 627,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-        "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg.com",
-        "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "Google’s new Gemini agent takes on Muse and Instinct - TechCrunch",
-        "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Google&#8217;s new Gemini agent takes on Muse and Instinct",
-        "score": 1,
-        "date": "2026-12-16"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-16"
-  },
-  {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 7.3,
+    "buzzScore": 10,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
-        "score": 443,
+        "score": 507,
         "date": "2026-12-16"
       }
     ],
@@ -56,34 +16,92 @@
     "lastSeen": "2026-12-16"
   },
   {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 5.4,
+    "toolSlug": "deepseek",
+    "toolName": "DeepSeek",
+    "buzzScore": 6,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Browser in the Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "score": 91,
+        "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "score": 170,
         "date": "2026-12-16"
       },
       {
         "source": "hackernews",
-        "title": "Launch HN: AgentJam",
-        "url": "YC W25) – Allow your agent to speak to any agent on the web (",
-        "score": 83,
+        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "score": 112,
+        "date": "2026-12-16"
+      }
+    ],
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-16"
+  },
+  {
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 2,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+        "score": 57,
+        "date": "2026-12-16"
+      }
+    ],
+    "firstSeen": "2026-04-02",
+    "lastSeen": "2026-12-16"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1.6,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+        "url": "https://github.com/yazinsai/localgpt",
+        "score": 35,
         "date": "2026-12-16"
       },
       {
-        "source": "hackernews",
-        "title": "Brazil's Nubank will provide an MCP server for AI agents",
-        "url": "https://nu-mcp.nubank.com.br/?lang=en",
-        "score": 128,
+        "source": "googlenews",
+        "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+        "score": 1,
+        "date": "2026-12-16"
+      },
+      {
+        "source": "googlenews",
+        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-12-16"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-16"
+  },
+  {
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping - Adobe Newsroom",
+        "score": 1,
         "date": "2026-12-16"
       },
       {
         "source": "googlenews",
         "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation - Microsoft Source",
+        "score": 1,
+        "date": "2026-12-16"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
         "score": 1,
         "date": "2026-12-16"
       },
@@ -110,92 +128,24 @@
     "lastSeen": "2026-12-16"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 3.4,
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1,
     "mentions": [
       {
-        "source": "hackernews",
-        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-        "url": "https://github.com/yazinsai/localgpt",
-        "score": 17,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "hackernews",
-        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "score": 151,
-        "date": "2026-12-16"
-      },
-      {
         "source": "googlenews",
-        "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+        "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
         "score": 1,
         "date": "2026-12-16"
       },
       {
         "source": "googlenews",
-        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "title": "【Gemini】自治体AI zevoにて「Gemini Nano Banana 3」を2026年12月16日 水曜日に提供開始！ - PR TIMES",
         "score": 1,
         "date": "2026-12-16"
       }
     ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-16"
-  },
-  {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 3.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-        "score": 148,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Claude now lets you create widgets on iOS and Android",
-        "score": 1,
-        "date": "2026-12-16"
-      }
-    ],
-    "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-16"
-  },
-  {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-        "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-        "score": 72,
-        "date": "2026-12-15"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-15"
-  },
-  {
-    "toolSlug": "deepseek",
-    "toolName": "DeepSeek",
-    "buzzScore": 1.4,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-        "score": 26,
-        "date": "2026-12-16"
-      }
-    ],
-    "firstSeen": "2026-12-11",
+    "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-16"
   },
   {
@@ -211,6 +161,21 @@
       }
     ],
     "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-16"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-16"
+      }
+    ],
+    "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-16"
   },
   {
@@ -246,7 +211,7 @@
   {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -261,7 +226,7 @@
   {
     "toolSlug": "bild-ai",
     "toolName": "Bild AI",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -273,53 +238,5 @@
     ],
     "firstSeen": "2026-12-14",
     "lastSeen": "2026-12-15"
-  },
-  {
-    "toolSlug": "where",
-    "toolName": "WHERE",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Companies got workers to use AI. Now they're wondering where the return is",
-        "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
-        "score": 7,
-        "date": "2026-12-14"
-      }
-    ],
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-14"
-  },
-  {
-    "toolSlug": "fragment",
-    "toolName": "Fragment",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
-        "url": "https://twitter.com/gokayfem/status/2132155118778757339",
-        "score": 6,
-        "date": "2026-12-14"
-      }
-    ],
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-14"
-  },
-  {
-    "toolSlug": "openrouter",
-    "toolName": "OpenRouter",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-        "score": 154,
-        "date": "2026-12-09"
-      }
-    ],
-    "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-09"
   }
 ]
