@@ -8,7 +8,7 @@
         "source": "hackernews",
         "title": "Gemini Agent",
         "url": "https://gemini.google/overview/agent/",
-        "score": 625,
+        "score": 627,
         "date": "2026-12-16"
       },
       {
@@ -19,7 +19,7 @@
       },
       {
         "source": "googlenews",
-        "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots - CNBC",
+        "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg.com",
         "score": 1,
         "date": "2026-12-16"
       },
@@ -42,13 +42,13 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 6.4,
+    "buzzScore": 7.3,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
-        "score": 378,
+        "score": 443,
         "date": "2026-12-16"
       }
     ],
@@ -58,7 +58,7 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 5.3,
+    "buzzScore": 5.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -69,16 +69,22 @@
       },
       {
         "source": "hackernews",
-        "title": "Brazil's Nubank will provide an MCP server for AI agents",
-        "url": "https://nu-mcp.nubank.com.br/?lang=en",
-        "score": 126,
+        "title": "Launch HN: AgentJam",
+        "url": "YC W25) – Allow your agent to speak to any agent on the web (",
+        "score": 83,
         "date": "2026-12-16"
       },
       {
         "source": "hackernews",
-        "title": "Launch HN: AgentJam",
-        "url": "YC W25) – Allow your agent to speak to any agent on the web (",
-        "score": 82,
+        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en",
+        "score": 128,
+        "date": "2026-12-16"
+      },
+      {
+        "source": "googlenews",
+        "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation - Microsoft Source",
+        "score": 1,
         "date": "2026-12-16"
       },
       {
@@ -104,31 +110,22 @@
     "lastSeen": "2026-12-16"
   },
   {
-    "toolSlug": "deepseek",
-    "toolName": "DeepSeek",
-    "buzzScore": 3.5,
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 3.4,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-        "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-        "score": 339,
-        "date": "2026-12-11"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 3.1,
-    "mentions": [
+        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+        "url": "https://github.com/yazinsai/localgpt",
+        "score": 17,
+        "date": "2026-12-16"
+      },
       {
         "source": "hackernews",
         "title": "ChatGPT: Chat, Work and Codex now share usage limits",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "score": 146,
+        "score": 151,
         "date": "2026-12-16"
       },
       {
@@ -156,13 +153,7 @@
         "source": "hackernews",
         "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
         "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-        "score": 147,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
-        "score": 1,
+        "score": 148,
         "date": "2026-12-16"
       },
       {
@@ -178,7 +169,7 @@
   {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 1.8,
+    "buzzScore": 1.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -190,6 +181,22 @@
     ],
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-15"
+  },
+  {
+    "toolSlug": "deepseek",
+    "toolName": "DeepSeek",
+    "buzzScore": 1.4,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "score": 26,
+        "date": "2026-12-16"
+      }
+    ],
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-16"
   },
   {
     "toolSlug": "plain",
@@ -254,7 +261,7 @@
   {
     "toolSlug": "bild-ai",
     "toolName": "Bild AI",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -270,7 +277,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -286,7 +293,7 @@
   {
     "toolSlug": "fragment",
     "toolName": "Fragment",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -302,7 +309,7 @@
   {
     "toolSlug": "openrouter",
     "toolName": "OpenRouter",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -314,21 +321,5 @@
     ],
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-09"
-  },
-  {
-    "toolSlug": "gaia",
-    "toolName": "GAIA",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-        "score": 339,
-        "date": "2026-12-07"
-      }
-    ],
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-07"
   }
 ]

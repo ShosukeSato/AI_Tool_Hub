@@ -9,6 +9,15 @@
     "source": "hackernews"
   },
   {
+    "id": "trending-era-2026-12-16",
+    "type": "trending",
+    "toolSlug": "era",
+    "title": "Era が話題沸騰中（バズスコア: 7.3）",
+    "summary": "hackernewsで注目: Go Contributions in the LLM Era",
+    "date": "2026-12-16",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-gemini-2026-12-15",
     "type": "trending",
     "toolSlug": "gemini",

@@ -1,9 +1,9 @@
 [
   {
     "toolSlug": "chatgpt",
-    "overall": 7.5,
+    "overall": 7.6,
     "performance": 9,
-    "buzz": 3.1,
+    "buzz": 3.4,
     "easeOfUse": 9,
     "costPerformance": 7,
     "lastCalculated": "2026-12-16"
@@ -28,9 +28,9 @@
   },
   {
     "toolSlug": "deepseek",
-    "overall": 7.7,
+    "overall": 7.4,
     "performance": 8,
-    "buzz": 3.5,
+    "buzz": 1.4,
     "easeOfUse": 7,
     "costPerformance": 10,
     "lastCalculated": "2026-12-16"
@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 7,
+    "overall": 7.1,
     "performance": 6,
-    "buzz": 5.3,
+    "buzz": 5.4,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-16"
@@ -741,7 +741,7 @@
     "toolSlug": "where",
     "overall": 5.5,
     "performance": 9,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-16"
@@ -1308,7 +1308,7 @@
     "toolSlug": "fragment",
     "overall": 5.2,
     "performance": 8,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-16"
@@ -1362,7 +1362,7 @@
     "toolSlug": "udio",
     "overall": 6.5,
     "performance": 8,
-    "buzz": 1.8,
+    "buzz": 1.6,
     "easeOfUse": 7,
     "costPerformance": 7,
     "lastCalculated": "2026-12-16"
@@ -2478,7 +2478,7 @@
     "toolSlug": "openrouter",
     "overall": 7.2,
     "performance": 9,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-16"
@@ -2613,7 +2613,7 @@
     "toolSlug": "bild-ai",
     "overall": 4.6,
     "performance": 6,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-16"
@@ -2953,9 +2953,9 @@
   },
   {
     "toolSlug": "era",
-    "overall": 6.1,
+    "overall": 6.2,
     "performance": 8,
-    "buzz": 6.4,
+    "buzz": 7.3,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-16"
