@@ -6,15 +6,41 @@
     "mentions": [
       {
         "source": "hackernews",
+        "title": "Claude Conjectures",
+        "url": "https://www.anthropic.com/conjectures",
+        "score": 46,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "hackernews",
         "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
         "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-        "score": 143,
+        "score": 173,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude started blocking family history DNA research",
+        "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+        "score": 23,
         "date": "2026-12-17"
       },
       {
         "source": "hackernews",
         "title": "I don't want your goddamn Claude output ()",
-        "score": 1205,
+        "score": 1730,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "googlenews",
+        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "googlenews",
+        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
+        "score": 1,
         "date": "2026-12-17"
       }
     ],
@@ -24,7 +50,7 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 9,
+    "buzzScore": 8.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -40,7 +66,7 @@
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 2.7,
+    "buzzScore": 2.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -56,25 +82,11 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.2,
+    "buzzScore": 1,
     "mentions": [
       {
-        "source": "hackernews",
-        "title": "Evaluating AI agents on open-ended computer architecture design",
-        "url": "https://arxiv.org/abs/2612.21142",
-        "score": 16,
-        "date": "2026-12-17"
-      },
-      {
-        "source": "hackernews",
-        "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
-        "url": "https://github.com/arden-hq/arden",
-        "score": 10,
-        "date": "2026-12-17"
-      },
-      {
         "source": "googlenews",
-        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters",
+        "title": "Adobe launches AI agent to help brands sell via personal shopping agents - Reuters",
         "score": 1,
         "date": "2026-12-17"
       },
@@ -86,49 +98,18 @@
       },
       {
         "source": "techcrunch",
-        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
         "score": 1,
         "date": "2026-12-17"
       },
       {
         "source": "techcrunch",
-        "title": "A new kind of cyberattack is targeting coding agents",
+        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
         "score": 1,
         "date": "2026-12-17"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-17"
-  },
-  {
-    "toolSlug": "sora",
-    "toolName": "Sora",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-        "url": "https://nostrface.co/",
-        "score": 6,
-        "date": "2026-12-17"
-      }
-    ],
-    "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-17"
-  },
-  {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "The AI winners and losers of 2026 – from useful to just plain evil - ZDNET",
-        "score": 1,
-        "date": "2026-12-17"
-      }
-    ],
-    "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-17"
   },
   {
@@ -213,9 +194,40 @@
     "lastSeen": "2026-12-17"
   },
   {
+    "toolSlug": "sora",
+    "toolName": "Sora",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "score": 6,
+        "date": "2026-12-17"
+      }
+    ],
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "The AI winners and losers of 2026 – from useful to just plain evil - ZDNET",
+        "score": 1,
+        "date": "2026-12-17"
+      }
+    ],
+    "firstSeen": "2026-12-10",
+    "lastSeen": "2026-12-17"
+  },
+  {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -226,21 +238,5 @@
     ],
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-16"
-  },
-  {
-    "toolSlug": "bild-ai",
-    "toolName": "Bild AI",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Bild AI",
-        "url": "YC W25) Is Hiring Founding Product Engineers (https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-        "score": 1,
-        "date": "2026-12-15"
-      }
-    ],
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-15"
   }
 ]
