@@ -1,8 +1,30 @@
 [
   {
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 10,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+        "score": 143,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "hackernews",
+        "title": "I don't want your goddamn Claude output ()",
+        "score": 1205,
+        "date": "2026-12-17"
+      }
+    ],
+    "firstSeen": "2026-04-02",
+    "lastSeen": "2026-12-17"
+  },
+  {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 10,
+    "buzzScore": 9,
     "mentions": [
       {
         "source": "hackernews",
@@ -18,135 +40,81 @@
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 6,
+    "buzzScore": 2.7,
     "mentions": [
       {
         "source": "hackernews",
         "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
         "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-        "score": 170,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "hackernews",
-        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-        "score": 112,
-        "date": "2026-12-16"
+        "score": 214,
+        "date": "2026-12-17"
       }
     ],
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-16"
-  },
-  {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 2,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-        "score": 57,
-        "date": "2026-12-16"
-      }
-    ],
-    "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-16"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-        "url": "https://github.com/yazinsai/localgpt",
-        "score": 35,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
-        "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
-        "score": 1,
-        "date": "2026-12-16"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
   },
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.1,
+    "buzzScore": 1.2,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Evaluating AI agents on open-ended computer architecture design",
+        "url": "https://arxiv.org/abs/2612.21142",
+        "score": 16,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "hackernews",
+        "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+        "url": "https://github.com/arden-hq/arden",
+        "score": 10,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "googlenews",
+        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters",
+        "score": 1,
+        "date": "2026-12-17"
+      },
       {
         "source": "googlenews",
         "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping - Adobe Newsroom",
         "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation - Microsoft Source",
-        "score": 1,
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       },
       {
         "source": "techcrunch",
         "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
         "score": 1,
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       },
       {
         "source": "techcrunch",
         "title": "A new kind of cyberattack is targeting coding agents",
         "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "techcrunch",
-        "title": "AI agents are running into a busywork problem",
-        "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "techcrunch",
-        "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-        "score": 1,
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
   },
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
+    "toolSlug": "sora",
+    "toolName": "Sora",
     "buzzScore": 1,
     "mentions": [
       {
-        "source": "googlenews",
-        "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-        "score": 1,
-        "date": "2026-12-16"
-      },
-      {
-        "source": "googlenews",
-        "title": "【Gemini】自治体AI zevoにて「Gemini Nano Banana 3」を2026年12月16日 水曜日に提供開始！ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-16"
+        "source": "hackernews",
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "score": 6,
+        "date": "2026-12-17"
       }
     ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-16"
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
   },
   {
     "toolSlug": "plain",
@@ -157,11 +125,26 @@
         "source": "googlenews",
         "title": "The AI winners and losers of 2026 – from useful to just plain evil - ZDNET",
         "score": 1,
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【Gemini】自治体AI zevoにて「Gemini Nano Banana 3」を2026年12月16日 水曜日に提供開始！ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-17"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-17"
   },
   {
     "toolSlug": "udio",
@@ -172,11 +155,32 @@
         "source": "googlenews",
         "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
         "score": 1,
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-17"
+      },
+      {
+        "source": "googlenews",
+        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-12-17"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-17"
   },
   {
     "toolSlug": "com",
@@ -187,11 +191,11 @@
         "source": "googlenews",
         "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
         "score": 1,
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
   },
   {
     "toolSlug": "hats",
@@ -202,16 +206,16 @@
         "source": "techcrunch",
         "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
         "score": 1,
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
   },
   {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -226,7 +230,7 @@
   {
     "toolSlug": "bild-ai",
     "toolName": "Bild AI",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",

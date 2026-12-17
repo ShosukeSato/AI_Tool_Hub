@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-claude-2026-12-17",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "date": "2026-12-17",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-era-2026-12-17",
+    "type": "trending",
+    "toolSlug": "era",
+    "title": "Era が話題沸騰中（バズスコア: 9）",
+    "summary": "hackernewsで注目: Go Contributions in the LLM Era",
+    "date": "2026-12-17",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-gemini-2026-12-16",
     "type": "trending",
     "toolSlug": "gemini",
@@ -537,24 +555,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: AI agents ask better questions than KPMG accountants in audit trial",
     "date": "2026-11-18",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-lovable-2026-11-17",
-    "type": "trending",
-    "toolSlug": "lovable",
-    "title": "Lovable が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Lovable apps expose passport details and more than 200K private messages",
-    "date": "2026-11-17",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-17",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Advancing computer-use agents for healthcare teams",
-    "date": "2026-11-17",
     "source": "hackernews"
   }
 ]
