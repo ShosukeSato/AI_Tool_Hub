@@ -30,7 +30,7 @@
     "toolSlug": "deepseek",
     "overall": 7.5,
     "performance": 8,
-    "buzz": 2.2,
+    "buzz": 2,
     "easeOfUse": 7,
     "costPerformance": 10,
     "lastCalculated": "2026-12-18"
@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 6.5,
+    "overall": 6.4,
     "performance": 6,
-    "buzz": 1.4,
+    "buzz": 1,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-18"
@@ -802,9 +802,9 @@
   },
   {
     "toolSlug": "com",
-    "overall": 7,
+    "overall": 6.9,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-18"
@@ -847,9 +847,9 @@
   },
   {
     "toolSlug": "dify",
-    "overall": 6.9,
+    "overall": 7,
     "performance": 8,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-18"
@@ -1335,7 +1335,7 @@
     "toolSlug": "hats",
     "overall": 7.8,
     "performance": 8,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 9,
     "costPerformance": 10,
     "lastCalculated": "2026-12-18"
@@ -1398,7 +1398,7 @@
     "toolSlug": "sora",
     "overall": 6.1,
     "performance": 9,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 6,
     "costPerformance": 6,
     "lastCalculated": "2026-12-18"
@@ -2667,7 +2667,7 @@
     "toolSlug": "plain",
     "overall": 6.9,
     "performance": 7,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-18"
@@ -2953,9 +2953,9 @@
   },
   {
     "toolSlug": "era",
-    "overall": 6.2,
+    "overall": 6.1,
     "performance": 8,
-    "buzz": 7.3,
+    "buzz": 6.6,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-18"
