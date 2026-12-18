@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-claude-2026-12-18",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Claude Conjectures",
+    "date": "2026-12-18",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-era-2026-12-18",
+    "type": "trending",
+    "toolSlug": "era",
+    "title": "Era が話題沸騰中（バズスコア: 7.3）",
+    "summary": "hackernewsで注目: Go Contributions in the LLM Era",
+    "date": "2026-12-18",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-17",
     "type": "trending",
     "toolSlug": "claude",
@@ -528,33 +546,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: AI agents ask better questions than KPMG accountants in audit trial",
     "date": "2026-11-19",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-18",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Claude was trained on protein sequences at scale",
-    "date": "2026-11-18",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-lovable-2026-11-18",
-    "type": "trending",
-    "toolSlug": "lovable",
-    "title": "Lovable が話題沸騰中（バズスコア: 8.1）",
-    "summary": "hackernewsで注目: Lovable apps expose passport details and more than 200K private messages",
-    "date": "2026-11-18",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-18",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: AI agents ask better questions than KPMG accountants in audit trial",
-    "date": "2026-11-18",
     "source": "hackernews"
   }
 ]

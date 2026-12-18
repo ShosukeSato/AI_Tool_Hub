@@ -8,49 +8,36 @@
         "source": "hackernews",
         "title": "Claude Conjectures",
         "url": "https://www.anthropic.com/conjectures",
-        "score": 46,
-        "date": "2026-12-17"
+        "score": 524,
+        "date": "2026-12-18"
       },
       {
         "source": "hackernews",
         "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
         "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
         "score": 173,
-        "date": "2026-12-17"
-      },
-      {
-        "source": "hackernews",
-        "title": "Claude started blocking family history DNA research",
-        "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
-        "score": 23,
-        "date": "2026-12-17"
-      },
-      {
-        "source": "hackernews",
-        "title": "I don't want your goddamn Claude output ()",
-        "score": 1730,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
-        "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
+        "source": "techcrunch",
+        "title": "Claude will now let you trigger tasks and write emails by voice",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
   },
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 8.1,
+    "buzzScore": 7.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -66,7 +53,7 @@
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 2.4,
+    "buzzScore": 2.2,
     "mentions": [
       {
         "source": "hackernews",
@@ -82,35 +69,57 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1,
+    "buzzScore": 1.4,
     "mentions": [
       {
-        "source": "googlenews",
-        "title": "Adobe launches AI agent to help brands sell via personal shopping agents - Reuters",
-        "score": 1,
-        "date": "2026-12-17"
+        "source": "hackernews",
+        "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+        "url": "https://www.impulselabs.ai/",
+        "score": 25,
+        "date": "2026-12-18"
       },
       {
         "source": "googlenews",
         "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping - Adobe Newsroom",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
+      },
+      {
+        "source": "googlenews",
+        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters",
+        "score": 1,
+        "date": "2026-12-18"
       },
       {
         "source": "techcrunch",
         "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
         "score": 1,
-        "date": "2026-12-17"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-        "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
+  },
+  {
+    "toolSlug": "thinking-machines",
+    "toolName": "Thinking Machines",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it - TechCrunch",
+        "score": 1,
+        "date": "2026-12-18"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "score": 1,
+        "date": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastSeen": "2026-12-18"
   },
   {
     "toolSlug": "gemini",
@@ -119,13 +128,19 @@
     "mentions": [
       {
         "source": "googlenews",
+        "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+        "score": 1,
+        "date": "2026-12-18"
+      },
+      {
+        "source": "googlenews",
         "title": "【Gemini】自治体AI zevoにて「Gemini Nano Banana 3」を2026年12月16日 水曜日に提供開始！ - PR TIMES",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
   },
   {
     "toolSlug": "udio",
@@ -136,11 +151,11 @@
         "source": "googlenews",
         "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
   },
   {
     "toolSlug": "chatgpt",
@@ -151,17 +166,17 @@
         "source": "googlenews",
         "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "source": "googlenews",
         "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
   },
   {
     "toolSlug": "com",
@@ -172,16 +187,46 @@
         "source": "googlenews",
         "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
         "score": 1,
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
+  },
+  {
+    "toolSlug": "grok",
+    "toolName": "Grok",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "score": 1,
+        "date": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastSeen": "2026-12-18"
+  },
+  {
+    "toolSlug": "lovable",
+    "toolName": "Lovable",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Lovable now lets you vibe-code native iOS and Android apps",
+        "score": 1,
+        "date": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastSeen": "2026-12-18"
   },
   {
     "toolSlug": "hats",
     "toolName": "HATS",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -196,7 +241,7 @@
   {
     "toolSlug": "sora",
     "toolName": "Sora",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -212,7 +257,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -227,7 +272,7 @@
   {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
