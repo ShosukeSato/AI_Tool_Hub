@@ -1,14 +1,30 @@
 [
   {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 10,
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 5.3,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Claude Conjectures",
-        "url": "https://www.anthropic.com/conjectures",
-        "score": 665,
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "score": 507,
+        "date": "2026-12-16"
+      }
+    ],
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-16"
+  },
+  {
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 4.4,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+        "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+        "score": 35,
         "date": "2026-12-19"
       },
       {
@@ -28,25 +44,9 @@
     "lastSeen": "2026-12-19"
   },
   {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 5.9,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
-        "score": 507,
-        "date": "2026-12-16"
-      }
-    ],
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-16"
-  },
-  {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 1.8,
+    "buzzScore": 1.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -60,85 +60,9 @@
     "lastSeen": "2026-12-17"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1.3,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "How We Built Intelligent UI in ChatGPT",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui/",
-        "score": 17,
-        "date": "2026-12-19"
-      },
-      {
-        "source": "googlenews",
-        "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
-        "score": 1,
-        "date": "2026-12-19"
-      },
-      {
-        "source": "techcrunch",
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "score": 1,
-        "date": "2026-12-19"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-19"
-  },
-  {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Gemini Helium: fast AI for high-volume workloads - blog.google",
-        "score": 1,
-        "date": "2026-12-19"
-      },
-      {
-        "source": "googlenews",
-        "title": "Google launches Gemini Helium AI model that can cut coding costs - CNBC",
-        "score": 1,
-        "date": "2026-12-19"
-      },
-      {
-        "source": "googlenews",
-        "title": "【Gemini】自治体AI zevoにて「Gemini Nano Banana 3」を2026年12月16日 水曜日に提供開始！ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-19"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-19"
-  },
-  {
-    "toolSlug": "thinking-machines",
-    "toolName": "Thinking Machines",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Thinking Machines launches its real-time AI model in limited preview - TechCrunch",
-        "score": 1,
-        "date": "2026-12-19"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "score": 1,
-        "date": "2026-12-19"
-      }
-    ],
-    "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-19"
-  },
-  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1,
+    "buzzScore": 1.3,
     "mentions": [
       {
         "source": "googlenews",
@@ -163,9 +87,51 @@
     "lastSeen": "2026-12-19"
   },
   {
+    "toolSlug": "thinking-machines",
+    "toolName": "Thinking Machines",
+    "buzzScore": 1.2,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Thinking Machines launches its real-time AI model in limited preview - TechCrunch",
+        "score": 1,
+        "date": "2026-12-19"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
+        "score": 1,
+        "date": "2026-12-19"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastSeen": "2026-12-19"
+  },
+  {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Gemini Helium: fast AI for high-volume workloads - blog.google",
+        "score": 1,
+        "date": "2026-12-19"
+      },
+      {
+        "source": "googlenews",
+        "title": "Google launches Gemini Helium AI model that can cut coding costs - CNBC",
+        "score": 1,
+        "date": "2026-12-19"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-19"
+  },
+  {
     "toolSlug": "dify",
     "toolName": "Dify",
-    "buzzScore": 1,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "googlenews",
@@ -180,7 +146,7 @@
   {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 1,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "googlenews",
@@ -193,9 +159,24 @@
     "lastSeen": "2026-12-19"
   },
   {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "score": 1,
+        "date": "2026-12-19"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-19"
+  },
+  {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 1,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "techcrunch",
@@ -210,7 +191,7 @@
   {
     "toolSlug": "lovable",
     "toolName": "Lovable",
-    "buzzScore": 1,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "techcrunch",
@@ -225,7 +206,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
@@ -240,7 +221,7 @@
   {
     "toolSlug": "hats",
     "toolName": "HATS",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
@@ -250,37 +231,6 @@
       }
     ],
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-17"
-  },
-  {
-    "toolSlug": "sora",
-    "toolName": "Sora",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-        "url": "https://nostrface.co/",
-        "score": 6,
-        "date": "2026-12-17"
-      }
-    ],
-    "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-17"
-  },
-  {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "The AI winners and losers of 2026 – from useful to just plain evil - ZDNET",
-        "score": 1,
-        "date": "2026-12-17"
-      }
-    ],
-    "firstSeen": "2026-12-10",
     "lastSeen": "2026-12-17"
   }
 ]
