@@ -3,7 +3,7 @@
     "toolSlug": "chatgpt",
     "overall": 7.2,
     "performance": 9,
-    "buzz": 1,
+    "buzz": 1.1,
     "easeOfUse": 9,
     "costPerformance": 7,
     "lastCalculated": "2026-12-21"
@@ -30,7 +30,7 @@
     "toolSlug": "deepseek",
     "overall": 7.3,
     "performance": 8,
-    "buzz": 1.2,
+    "buzz": 1.1,
     "easeOfUse": 7,
     "costPerformance": 10,
     "lastCalculated": "2026-12-21"
@@ -39,7 +39,7 @@
     "toolSlug": "grok",
     "overall": 5.5,
     "performance": 6,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 7,
     "costPerformance": 6,
     "lastCalculated": "2026-12-21"
@@ -255,7 +255,7 @@
     "toolSlug": "lovable",
     "overall": 6.3,
     "performance": 7,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-21"
@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 6.5,
+    "overall": 7.5,
     "performance": 6,
-    "buzz": 1.7,
+    "buzz": 8.4,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-21"
@@ -705,7 +705,7 @@
     "toolSlug": "perplexity",
     "overall": 7.5,
     "performance": 9,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-21"
@@ -739,9 +739,9 @@
   },
   {
     "toolSlug": "where",
-    "overall": 5.5,
+    "overall": 6.3,
     "performance": 9,
-    "buzz": 0.6,
+    "buzz": 6.2,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-21"
@@ -802,9 +802,9 @@
   },
   {
     "toolSlug": "com",
-    "overall": 7,
+    "overall": 6.9,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-21"
@@ -849,7 +849,7 @@
     "toolSlug": "dify",
     "overall": 7,
     "performance": 8,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-21"
@@ -1056,7 +1056,7 @@
     "toolSlug": "poke",
     "overall": 6.9,
     "performance": 7,
-    "buzz": 1.1,
+    "buzz": 1,
     "easeOfUse": 9,
     "costPerformance": 8,
     "lastCalculated": "2026-12-21"
@@ -1828,9 +1828,9 @@
   },
   {
     "toolSlug": "voyage",
-    "overall": 5.7,
+    "overall": 6.9,
     "performance": 6,
-    "buzz": 0.6,
+    "buzz": 8.6,
     "easeOfUse": 7,
     "costPerformance": 7,
     "lastCalculated": "2026-12-21"
@@ -2953,9 +2953,9 @@
   },
   {
     "toolSlug": "era",
-    "overall": 5.7,
+    "overall": 5.6,
     "performance": 8,
-    "buzz": 3.9,
+    "buzz": 3.5,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-21"
@@ -3007,9 +3007,9 @@
   },
   {
     "toolSlug": "thinking-machines",
-    "overall": 5.3,
+    "overall": 5.2,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-21"

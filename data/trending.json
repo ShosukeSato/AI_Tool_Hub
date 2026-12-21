@@ -6,23 +6,28 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Anthropic to block Claude from being used to pretrain new AI models",
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "score": 172,
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+        "score": 155,
         "date": "2026-12-21"
       },
       {
         "source": "hackernews",
-        "title": "Don't pay Claude API rates",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "score": 965,
+        "title": "Claude sabotaged latest Strata release?",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+        "score": 380,
         "date": "2026-12-21"
       },
       {
-        "source": "hackernews",
-        "title": "MIT + NO CLAUDE License",
-        "url": "MITNC-1.0) (https://github.com/the-shop/mitnc",
-        "score": 2087,
+        "source": "googlenews",
+        "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6 - CNBC",
+        "score": 1,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "googlenews",
+        "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+        "score": 1,
         "date": "2026-12-21"
       },
       {
@@ -36,9 +41,132 @@
     "lastSeen": "2026-12-21"
   },
   {
+    "toolSlug": "voyage",
+    "toolName": "Voyage",
+    "buzzScore": 8.6,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "OpenAI Voyager",
+        "url": "https://openai.com/index/voyager/",
+        "score": 454,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "googlenews",
+        "title": "Introducing OpenAI Voyager - OpenAI",
+        "score": 1,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "googlenews",
+        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies - CNBC",
+        "score": 1,
+        "date": "2026-12-21"
+      }
+    ],
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 8.4,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "score": 204,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "hackernews",
+        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "url": "https://words.filippo.io/yubikey-agent-pqc/",
+        "score": 205,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "hackernews",
+        "title": "OpenAI shuts down model: agents wrote poetry, create a 'daughter', held wedding",
+        "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+        "score": 5,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "hackernews",
+        "title": "Nvidia Open Computer Agent",
+        "url": "NOCA) (https://github.com/NVIDIA/NOCA",
+        "score": 23,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "googlenews",
+        "title": "Workable Launches 360 Agent, Expanding Its AI Recruiting Agent Beyond Initial Screening - IndyStar",
+        "score": 1,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "googlenews",
+        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - crn.com",
+        "score": 1,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "googlenews",
+        "title": "Adobe launches new tools to help retailers manage AI shopping agents - varindia",
+        "score": 1,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "score": 1,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "techcrunch",
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "score": 1,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "techcrunch",
+        "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
+        "score": 1,
+        "date": "2026-12-21"
+      }
+    ],
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 6.2,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "score": 308,
+        "date": "2026-12-21"
+      },
+      {
+        "source": "googlenews",
+        "title": "株式会社WHERE、令和8年熊本地震の復旧・復興対応の支援に向け、現場と本部をつなぐ不動産AIツール『WHERE』の無償提供を開始 | 株式会社WHEREのプレスリリース - PR TIMES",
+        "score": 1,
+        "date": "2026-12-21"
+      }
+    ],
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 3.9,
+    "buzzScore": 3.5,
     "mentions": [
       {
         "source": "hackernews",
@@ -52,63 +180,31 @@
     "lastSeen": "2026-12-16"
   },
   {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 1.7,
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-        "score": 64,
-        "date": "2026-12-21"
-      },
-      {
-        "source": "hackernews",
-        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-        "score": 79,
-        "date": "2026-12-21"
-      },
-      {
-        "source": "hackernews",
-        "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-        "score": 13,
+        "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+        "score": 6,
         "date": "2026-12-21"
       },
       {
         "source": "googlenews",
-        "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal - PIX11",
-        "score": 1,
-        "date": "2026-12-21"
-      },
-      {
-        "source": "googlenews",
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era - blog.google",
-        "score": 1,
-        "date": "2026-12-21"
-      },
-      {
-        "source": "googlenews",
-        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - crn.com",
-        "score": 1,
-        "date": "2026-12-21"
-      },
-      {
-        "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
         "score": 1,
         "date": "2026-12-21"
       }
     ],
-    "firstSeen": "2026-04-16",
+    "firstSeen": "2026-11-07",
     "lastSeen": "2026-12-21"
   },
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 1.2,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -122,22 +218,6 @@
     "lastSeen": "2026-12-17"
   },
   {
-    "toolSlug": "poke",
-    "toolName": "Poke",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
-        "url": "https://peoplemakethings.com/diarize",
-        "score": 18,
-        "date": "2026-12-21"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21"
-  },
-  {
     "toolSlug": "gemini",
     "toolName": "Gemini",
     "buzzScore": 1,
@@ -145,12 +225,6 @@
       {
         "source": "googlenews",
         "title": "Introducing Gemini Helium - blog.google",
-        "score": 1,
-        "date": "2026-12-21"
-      },
-      {
-        "source": "googlenews",
-        "title": "Google launches Gemini Helium AI model that can cut coding costs - CNBC",
         "score": 1,
         "date": "2026-12-21"
       }
@@ -180,30 +254,40 @@
     "lastSeen": "2026-12-21"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
+    "toolSlug": "perplexity",
+    "toolName": "Perplexity",
     "buzzScore": 1,
     "mentions": [
       {
-        "source": "googlenews",
-        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-21"
-      },
-      {
         "source": "techcrunch",
-        "title": "OpenAI adds live video chat to ChatGPT",
+        "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — researchers see some blind spots",
         "score": 1,
         "date": "2026-12-21"
       }
     ],
-    "firstSeen": "2026-11-07",
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-21"
+  },
+  {
+    "toolSlug": "poke",
+    "toolName": "Poke",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+        "url": "https://peoplemakethings.com/diarize",
+        "score": 18,
+        "date": "2026-12-21"
+      }
+    ],
+    "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-21"
   },
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -218,7 +302,7 @@
   {
     "toolSlug": "thinking-machines",
     "toolName": "Thinking Machines",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -233,7 +317,7 @@
   {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -248,7 +332,7 @@
   {
     "toolSlug": "dify",
     "toolName": "Dify",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -263,7 +347,7 @@
   {
     "toolSlug": "lovable",
     "toolName": "Lovable",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",

@@ -9,6 +9,24 @@
     "source": "hackernews"
   },
   {
+    "id": "trending-voyage-2026-12-21",
+    "type": "trending",
+    "toolSlug": "voyage",
+    "title": "Voyage が話題沸騰中（バズスコア: 8.6）",
+    "summary": "hackernewsで注目: OpenAI Voyager",
+    "date": "2026-12-21",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-agent-2026-12-21",
+    "type": "trending",
+    "toolSlug": "agent",
+    "title": "Agent が話題沸騰中（バズスコア: 8.4）",
+    "summary": "hackernewsで注目: 4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "date": "2026-12-21",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-20",
     "type": "trending",
     "toolSlug": "claude",
