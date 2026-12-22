@@ -1,28 +1,103 @@
 [
   {
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 10,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "score": 1514,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude Opus 5.6 requires data retention by default",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+        "score": 336,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "hackernews",
+        "title": "Ask HN: Where did you move to from Claude Code ()",
+        "score": 1003,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "hackernews",
+        "title": "Ask HN: Are you going to stop using Claude at work? ()",
+        "score": 20,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "score": 690,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "hackernews",
+        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+        "url": "https://github.com/day50-dev/unrefuse",
+        "score": 129,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "hackernews",
+        "title": "With models later than Claude 5.5, structured outputs might never match schema",
+        "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+        "score": 66,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "hackernews",
+        "title": "Evidence of silent model routing shifts in Claude",
+        "url": "https://github.com/Francesco149/claude-routing-watch",
+        "score": 8,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "googlenews",
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+        "score": 1,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "googlenews",
+        "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
+        "score": 1,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-04-02",
+    "lastSeen": "2026-12-22"
+  },
+  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 10,
+    "buzzScore": 5.1,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
-        "score": 593,
+        "score": 918,
         "date": "2026-12-22"
       },
       {
         "source": "hackernews",
         "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
         "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "score": 297,
+        "score": 330,
         "date": "2026-12-22"
       },
       {
         "source": "hackernews",
         "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
         "url": "https://words.filippo.io/yubikey-agent-pqc/",
-        "score": 222,
+        "score": 231,
         "date": "2026-12-22"
       },
       {
@@ -39,25 +114,7 @@
       },
       {
         "source": "googlenews",
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era - blog.google",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
         "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "Adobe launches new tools to help retailers manage AI shopping agents - varindia",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
         "date": "2026-12-22"
       },
@@ -84,102 +141,9 @@
     "lastSeen": "2026-12-22"
   },
   {
-    "toolSlug": "voyage",
-    "toolName": "Voyage",
-    "buzzScore": 5.7,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "OpenAI Voyager",
-        "url": "https://openai.com/index/voyager/",
-        "score": 590,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "Introducing OpenAI Voyager - OpenAI",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22"
-  },
-  {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 3.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "score": 247,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-        "url": "https://github.com/day50-dev/unrefuse",
-        "score": 18,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "With models later than Claude 5.5, structured outputs might never match schema",
-        "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-        "score": 22,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "Updating Claude's Constitution",
-        "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-        "score": 31,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-22"
-  },
-  {
-    "toolSlug": "where",
-    "toolName": "WHERE",
-    "buzzScore": 3.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-        "score": 321,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "株式会社WHERE、令和8年熊本地震の復旧・復興対応の支援に向け、現場と本部をつなぐ不動産AIツール『WHERE』の無償提供を開始 | 株式会社WHEREのプレスリリース - PR TIMES",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22"
-  },
-  {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 3.2,
+    "buzzScore": 2.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -193,9 +157,119 @@
     "lastSeen": "2026-12-16"
   },
   {
+    "toolSlug": "voyage",
+    "toolName": "Voyage",
+    "buzzScore": 2.8,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "OpenAI Voyager",
+        "url": "https://openai.com/index/voyager/",
+        "score": 635,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "googlenews",
+        "title": "Introducing OpenAI Voyager - OpenAI",
+        "score": 1,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "googlenews",
+        "title": "OpenAI Voyager will get its latest AI tools to businesses and researchers to help solve the world's biggest problems - TechRadar",
+        "score": 1,
+        "date": "2026-12-22"
+      },
+      {
+        "source": "googlenews",
+        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies - CNBC",
+        "score": 1,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-22"
+  },
+  {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 1.9,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "score": 340,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-22"
+  },
+  {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Introducing Gemini Helium - blog.google",
+        "score": 1,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-22"
+  },
+  {
+    "toolSlug": "devin",
+    "toolName": "Devin",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "score": 1,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-12-22",
+    "lastSeen": "2026-12-22"
+  },
+  {
+    "toolSlug": "hats",
+    "toolName": "HATS",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "score": 1,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-12-22",
+    "lastSeen": "2026-12-22"
+  },
+  {
+    "toolSlug": "perplexity",
+    "toolName": "Perplexity",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — researchers see some blind spots",
+        "score": 1,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-22"
+  },
+  {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -216,7 +290,7 @@
   {
     "toolSlug": "chatgpt",
     "toolName": "ChatGPT",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -231,7 +305,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -244,24 +318,9 @@
     "lastSeen": "2026-12-22"
   },
   {
-    "toolSlug": "perplexity",
-    "toolName": "Perplexity",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — researchers see some blind spots",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22"
-  },
-  {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -275,24 +334,9 @@
     "lastSeen": "2026-12-17"
   },
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Introducing Gemini Helium - blog.google",
-        "score": 1,
-        "date": "2026-12-21"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-21"
-  },
-  {
     "toolSlug": "poke",
     "toolName": "Poke",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -308,7 +352,7 @@
   {
     "toolSlug": "thinking-machines",
     "toolName": "Thinking Machines",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -323,7 +367,7 @@
   {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -338,7 +382,7 @@
   {
     "toolSlug": "dify",
     "toolName": "Dify",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -353,7 +397,7 @@
   {
     "toolSlug": "lovable",
     "toolName": "Lovable",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
