@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-claude-2026-12-23",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "date": "2026-12-23",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-agent-2026-12-22",
     "type": "trending",
     "toolSlug": "agent",
@@ -492,33 +501,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Show HN: Agent-first-browse – Web automation with delta snapshots and LangGraph",
     "date": "2026-11-24",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-23",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Claude solves two open problems in the physics of black holes",
-    "date": "2026-11-23",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-23",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 7.4）",
-    "summary": "hackernewsで注目: Localcode, open source agentic coding on your Mac with one command",
-    "date": "2026-11-23",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-plain-2026-11-23",
-    "type": "trending",
-    "toolSlug": "plain",
-    "title": "Plain が話題沸騰中（バズスコア: 7.4）",
-    "summary": "hackernewsで注目: If you can't explain something in simple terms, you don't understand it",
-    "date": "2026-11-23",
     "source": "hackernews"
   }
 ]

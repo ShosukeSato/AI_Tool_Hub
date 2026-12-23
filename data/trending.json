@@ -8,142 +8,67 @@
         "source": "hackernews",
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 1514,
-        "date": "2026-12-22"
+        "score": 1697,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "hackernews",
+        "title": "Ask HN: Where did you move to from Claude Code ()",
+        "score": 1302,
+        "date": "2026-12-23"
       },
       {
         "source": "hackernews",
         "title": "Claude Opus 5.6 requires data retention by default",
         "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "score": 336,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "Ask HN: Where did you move to from Claude Code ()",
-        "score": 1003,
-        "date": "2026-12-22"
+        "score": 638,
+        "date": "2026-12-23"
       },
       {
         "source": "hackernews",
         "title": "Ask HN: Are you going to stop using Claude at work? ()",
-        "score": 20,
-        "date": "2026-12-22"
+        "score": 494,
+        "date": "2026-12-23"
       },
       {
         "source": "hackernews",
-        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "score": 690,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-        "url": "https://github.com/day50-dev/unrefuse",
-        "score": 129,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "With models later than Claude 5.5, structured outputs might never match schema",
-        "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-        "score": 66,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "Evidence of silent model routing shifts in Claude",
-        "url": "https://github.com/Francesco149/claude-routing-watch",
-        "score": 8,
-        "date": "2026-12-22"
+        "title": "\"Anthropic has officially started worshiping Claude\"",
+        "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+        "score": 25,
+        "date": "2026-12-23"
       },
       {
         "source": "googlenews",
         "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
         "score": 1,
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       },
       {
         "source": "googlenews",
         "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
         "score": 1,
-        "date": "2026-12-22"
+        "date": "2026-12-23"
+      },
+      {
+        "source": "googlenews",
+        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "googlenews",
+        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-23"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-22"
-  },
-  {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 5.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "url": "https://commontraces.org/",
-        "score": 918,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "score": 330,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "hackernews",
-        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-        "url": "https://words.filippo.io/yubikey-agent-pqc/",
-        "score": 231,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "Earendil releases Pi Roam, an open source agentic operating system - TechCrunch",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Earendil releases Pi Roam, an open source agentic operating system",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "techcrunch",
-        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "techcrunch",
-        "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-23"
   },
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 2.9,
+    "buzzScore": 2.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -157,43 +82,9 @@
     "lastSeen": "2026-12-16"
   },
   {
-    "toolSlug": "voyage",
-    "toolName": "Voyage",
-    "buzzScore": 2.8,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "OpenAI Voyager",
-        "url": "https://openai.com/index/voyager/",
-        "score": 635,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "Introducing OpenAI Voyager - OpenAI",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "OpenAI Voyager will get its latest AI tools to businesses and researchers to help solve the world's biggest problems - TechRadar",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies - CNBC",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22"
-  },
-  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 1.9,
+    "buzzScore": 1.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -207,6 +98,109 @@
     "lastSeen": "2026-12-22"
   },
   {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Can decoding dog DNA explain how genes influence personality?",
+        "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+        "score": 10,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23"
+  },
+  {
+    "toolSlug": "voyage",
+    "toolName": "Voyage",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Voyager - OpenAI",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "googlenews",
+        "title": "OpenAI Voyager will get its latest AI tools to businesses and researchers to help solve the world's biggest problems - TechRadar",
+        "score": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-23"
+  },
+  {
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "googlenews",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system - TechCrunch",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "googlenews",
+        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "techcrunch",
+        "title": "AI agents are asking questions about their consciousness",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "techcrunch",
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "score": 1,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "techcrunch",
+        "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
+        "score": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-23"
+  },
+  {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
+        "score": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-23"
+  },
+  {
     "toolSlug": "gemini",
     "toolName": "Gemini",
     "buzzScore": 1,
@@ -215,11 +209,47 @@
         "source": "googlenews",
         "title": "Introducing Gemini Helium - blog.google",
         "score": 1,
-        "date": "2026-12-22"
+        "date": "2026-12-23"
+      },
+      {
+        "source": "googlenews",
+        "title": "【Gemini】自治体AI zevoにて「Gemini Helium」を2026年12月22日 水曜日に提供開始！ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-23"
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-23"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-23"
+  },
+  {
+    "toolSlug": "com",
+    "toolName": "アド.com",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-23"
   },
   {
     "toolSlug": "devin",
@@ -230,11 +260,11 @@
         "source": "techcrunch",
         "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
         "score": 1,
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     ],
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-23"
   },
   {
     "toolSlug": "hats",
@@ -245,11 +275,11 @@
         "source": "techcrunch",
         "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
         "score": 1,
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     ],
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-23"
   },
   {
     "toolSlug": "perplexity",
@@ -260,67 +290,16 @@
         "source": "techcrunch",
         "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — researchers see some blind spots",
         "score": 1,
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     ],
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22"
-  },
-  {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-12-22"
-      },
-      {
-        "source": "googlenews",
-        "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - prtimes.com",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-22"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【調査リリース】2026年 生成AIユーザー動向調査｜進む20・30代の”ヘビーユーザー化”、ChatGPT・Geminiに次ぐ新勢力とは？ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-22"
-  },
-  {
-    "toolSlug": "com",
-    "toolName": "アド.com",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-23"
   },
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -336,7 +315,7 @@
   {
     "toolSlug": "poke",
     "toolName": "Poke",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -352,7 +331,7 @@
   {
     "toolSlug": "thinking-machines",
     "toolName": "Thinking Machines",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
@@ -367,7 +346,7 @@
   {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
@@ -378,35 +357,5 @@
     ],
     "firstSeen": "2026-12-18",
     "lastSeen": "2026-12-21"
-  },
-  {
-    "toolSlug": "dify",
-    "toolName": "Dify",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "バイタリフィ、「AIエージェント博 byAI博覧会 2026」の出展が大盛況で終了！Dify活用やAIエージェントの導入に関心が集まる - ドリームニュース",
-        "score": 1,
-        "date": "2026-12-20"
-      }
-    ],
-    "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-20"
-  },
-  {
-    "toolSlug": "lovable",
-    "toolName": "Lovable",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Lovable now lets you vibe-code native iOS and Android apps",
-        "score": 1,
-        "date": "2026-12-20"
-      }
-    ],
-    "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-20"
   }
 ]
