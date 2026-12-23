@@ -6,47 +6,42 @@
     "mentions": [
       {
         "source": "hackernews",
+        "title": "Tell HN: Claude Is Stopping My Everything ()",
+        "score": 1477,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "score": 500,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "hackernews",
+        "title": "What Claude 3D Builds produces",
+        "url": "https://compilecad.com/claude-3d-builds",
+        "score": 32,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "hackernews",
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 1697,
+        "score": 1731,
+        "date": "2026-12-23"
+      },
+      {
+        "source": "hackernews",
+        "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+        "score": 12,
         "date": "2026-12-23"
       },
       {
         "source": "hackernews",
         "title": "Ask HN: Where did you move to from Claude Code ()",
-        "score": 1302,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "hackernews",
-        "title": "Claude Opus 5.6 requires data retention by default",
-        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "score": 638,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "hackernews",
-        "title": "Ask HN: Are you going to stop using Claude at work? ()",
-        "score": 494,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "hackernews",
-        "title": "\"Anthropic has officially started worshiping Claude\"",
-        "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
-        "score": 25,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "googlenews",
-        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-        "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "googlenews",
-        "title": "Anthropic launches Claude 5.6 models with tighter safeguards - Reuters",
-        "score": 1,
+        "score": 1352,
         "date": "2026-12-23"
       },
       {
@@ -66,25 +61,9 @@
     "lastSeen": "2026-12-23"
   },
   {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 2.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
-        "score": 507,
-        "date": "2026-12-16"
-      }
-    ],
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-16"
-  },
-  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 1.7,
+    "buzzScore": 1.5,
     "mentions": [
       {
         "source": "hackernews",
@@ -98,47 +77,23 @@
     "lastSeen": "2026-12-22"
   },
   {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 1,
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Can decoding dog DNA explain how genes influence personality?",
-        "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-        "score": 10,
-        "date": "2026-12-23"
-      }
-    ],
-    "firstSeen": "2026-12-23",
-    "lastSeen": "2026-12-23"
-  },
-  {
-    "toolSlug": "voyage",
-    "toolName": "Voyage",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Voyager - OpenAI",
-        "score": 1,
+        "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
+        "url": "https://github.com/ianchitdas/Jade",
+        "score": 15,
         "date": "2026-12-23"
       },
       {
         "source": "googlenews",
-        "title": "OpenAI Voyager will get its latest AI tools to businesses and researchers to help solve the world's biggest problems - TechRadar",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system - TechCrunch",
         "score": 1,
         "date": "2026-12-23"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-23"
-  },
-  {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 1,
-    "mentions": [
+      },
       {
         "source": "googlenews",
         "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
@@ -147,7 +102,7 @@
       },
       {
         "source": "googlenews",
-        "title": "Earendil releases Pi Roam, an open source agentic operating system - TechCrunch",
+        "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI - Decrypt",
         "score": 1,
         "date": "2026-12-23"
       },
@@ -195,9 +150,45 @@
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
         "score": 1,
         "date": "2026-12-23"
+      },
+      {
+        "source": "googlenews",
+        "title": "Meet Dictator, Telegram’s new AI agent. While everyone was busy talking about ChatGPT and Claude, Pavel Durov quietly launched his own AI tool. We put it to the test. - Meduza",
+        "score": 1,
+        "date": "2026-12-23"
       }
     ],
     "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-23"
+  },
+  {
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
+        "score": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-23"
+  },
+  {
+    "toolSlug": "voyage",
+    "toolName": "Voyage",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies - CNBC",
+        "score": 1,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-23"
   },
   {
@@ -205,12 +196,6 @@
     "toolName": "Gemini",
     "buzzScore": 1,
     "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Introducing Gemini Helium - blog.google",
-        "score": 1,
-        "date": "2026-12-23"
-      },
       {
         "source": "googlenews",
         "title": "【Gemini】自治体AI zevoにて「Gemini Helium」を2026年12月22日 水曜日に提供開始！ - PR TIMES",
@@ -297,9 +282,25 @@
     "lastSeen": "2026-12-23"
   },
   {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Can decoding dog DNA explain how genes influence personality?",
+        "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+        "score": 10,
+        "date": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-23"
+  },
+  {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -315,7 +316,7 @@
   {
     "toolSlug": "poke",
     "toolName": "Poke",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -326,36 +327,6 @@
       }
     ],
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21"
-  },
-  {
-    "toolSlug": "thinking-machines",
-    "toolName": "Thinking Machines",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "score": 1,
-        "date": "2026-12-21"
-      }
-    ],
-    "firstSeen": "2026-12-18",
-    "lastSeen": "2026-12-21"
-  },
-  {
-    "toolSlug": "grok",
-    "toolName": "Grok",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "score": 1,
-        "date": "2026-12-21"
-      }
-    ],
-    "firstSeen": "2026-12-18",
     "lastSeen": "2026-12-21"
   }
 ]
