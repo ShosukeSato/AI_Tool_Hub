@@ -6,64 +6,115 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Tell HN: Claude Is Stopping My Everything ()",
-        "score": 1477,
-        "date": "2026-12-23"
+        "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+        "score": 82,
+        "date": "2026-12-24"
       },
       {
         "source": "hackernews",
-        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-        "score": 500,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "hackernews",
-        "title": "What Claude 3D Builds produces",
-        "url": "https://compilecad.com/claude-3d-builds",
-        "score": 32,
-        "date": "2026-12-23"
+        "title": "Tell HN: You can't use Claude to improve your SaaS security ()",
+        "score": 41,
+        "date": "2026-12-24"
       },
       {
         "source": "hackernews",
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 1731,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "hackernews",
-        "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-        "score": 12,
-        "date": "2026-12-23"
+        "score": 1746,
+        "date": "2026-12-24"
       },
       {
         "source": "hackernews",
         "title": "Ask HN: Where did you move to from Claude Code ()",
-        "score": 1352,
-        "date": "2026-12-23"
+        "score": 1372,
+        "date": "2026-12-24"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       },
       {
         "source": "googlenews",
         "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
         "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
+  },
+  {
+    "toolSlug": "agent",
+    "toolName": "Agent",
+    "buzzScore": 2.7,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "score": 137,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "hackernews",
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "score": 213,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "hackernews",
+        "title": "Ask HN: How are you staying sane with Agentic coding? ()",
+        "score": 34,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "googlenews",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system - TechCrunch",
+        "score": 1,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "googlenews",
+        "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI - Decrypt",
+        "score": 1,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "googlenews",
+        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
+        "score": 1,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "score": 1,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "techcrunch",
+        "title": "AI agents are asking questions about their consciousness",
+        "score": 1,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "score": 1,
+        "date": "2026-12-24"
+      }
+    ],
+    "firstSeen": "2026-04-16",
+    "lastSeen": "2026-12-24"
   },
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 1.5,
+    "buzzScore": 1.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -77,68 +128,19 @@
     "lastSeen": "2026-12-22"
   },
   {
-    "toolSlug": "agent",
-    "toolName": "Agent",
-    "buzzScore": 1.1,
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 1,
     "mentions": [
       {
-        "source": "hackernews",
-        "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
-        "url": "https://github.com/ianchitdas/Jade",
-        "score": 15,
-        "date": "2026-12-23"
-      },
-      {
         "source": "googlenews",
-        "title": "Earendil releases Pi Roam, an open source agentic operating system - TechCrunch",
+        "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
         "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "googlenews",
-        "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
-        "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "googlenews",
-        "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI - Decrypt",
-        "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "googlenews",
-        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
-        "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "techcrunch",
-        "title": "AI agents are asking questions about their consciousness",
-        "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Earendil releases Pi Roam, an open source agentic operating system",
-        "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "techcrunch",
-        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-        "score": 1,
-        "date": "2026-12-23"
-      },
-      {
-        "source": "techcrunch",
-        "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
-        "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
-    "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-23"
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-24"
   },
   {
     "toolSlug": "chatgpt",
@@ -149,32 +151,17 @@
         "source": "googlenews",
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
         "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       },
       {
         "source": "googlenews",
         "title": "Meet Dictator, Telegram’s new AI agent. While everyone was busy talking about ChatGPT and Claude, Pavel Durov quietly launched his own AI tool. We put it to the test. - Meduza",
         "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-23"
-  },
-  {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
-        "score": 1,
-        "date": "2026-12-23"
-      }
-    ],
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
   },
   {
     "toolSlug": "voyage",
@@ -185,11 +172,11 @@
         "source": "googlenews",
         "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies - CNBC",
         "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
   },
   {
     "toolSlug": "gemini",
@@ -200,11 +187,11 @@
         "source": "googlenews",
         "title": "【Gemini】自治体AI zevoにて「Gemini Helium」を2026年12月22日 水曜日に提供開始！ - PR TIMES",
         "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
   },
   {
     "toolSlug": "udio",
@@ -215,16 +202,61 @@
         "source": "googlenews",
         "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
         "score": 1,
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-24"
+      }
+    ],
+    "firstSeen": "2026-12-24",
+    "lastSeen": "2026-12-24"
+  },
+  {
+    "toolSlug": "devin",
+    "toolName": "Devin",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "score": 1,
+        "date": "2026-12-24"
+      }
+    ],
+    "firstSeen": "2026-12-22",
+    "lastSeen": "2026-12-24"
+  },
+  {
+    "toolSlug": "hats",
+    "toolName": "HATS",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "score": 1,
+        "date": "2026-12-24"
+      }
+    ],
+    "firstSeen": "2026-12-22",
+    "lastSeen": "2026-12-24"
   },
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -237,39 +269,9 @@
     "lastSeen": "2026-12-23"
   },
   {
-    "toolSlug": "devin",
-    "toolName": "Devin",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "score": 1,
-        "date": "2026-12-23"
-      }
-    ],
-    "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-23"
-  },
-  {
-    "toolSlug": "hats",
-    "toolName": "HATS",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "score": 1,
-        "date": "2026-12-23"
-      }
-    ],
-    "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-23"
-  },
-  {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -284,7 +286,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "hackernews",
@@ -300,7 +302,7 @@
   {
     "toolSlug": "deepseek",
     "toolName": "DeepSeek",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -312,21 +314,5 @@
     ],
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-17"
-  },
-  {
-    "toolSlug": "poke",
-    "toolName": "Poke",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
-        "url": "https://peoplemakethings.com/diarize",
-        "score": 18,
-        "date": "2026-12-21"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-21"
   }
 ]
