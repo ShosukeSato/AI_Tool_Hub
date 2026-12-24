@@ -6,28 +6,22 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-        "score": 82,
-        "date": "2026-12-24"
-      },
-      {
-        "source": "hackernews",
-        "title": "Tell HN: You can't use Claude to improve your SaaS security ()",
-        "score": 41,
-        "date": "2026-12-24"
-      },
-      {
-        "source": "hackernews",
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 1746,
+        "score": 1757,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "hackernews",
+        "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+        "score": 124,
         "date": "2026-12-24"
       },
       {
         "source": "hackernews",
         "title": "Ask HN: Where did you move to from Claude Code ()",
-        "score": 1372,
+        "score": 1385,
         "date": "2026-12-24"
       },
       {
@@ -49,26 +43,20 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 2.7,
+    "buzzScore": 2.9,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
         "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "score": 137,
+        "score": 204,
         "date": "2026-12-24"
       },
       {
         "source": "hackernews",
         "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
         "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-        "score": 213,
-        "date": "2026-12-24"
-      },
-      {
-        "source": "hackernews",
-        "title": "Ask HN: How are you staying sane with Agentic coding? ()",
-        "score": 34,
+        "score": 227,
         "date": "2026-12-24"
       },
       {
@@ -80,6 +68,12 @@
       {
         "source": "googlenews",
         "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI - Decrypt",
+        "score": 1,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "googlenews",
+        "title": "12 Major Tech Launches of 2026: AI Agents, Ad Tools, and Hardware - DesignRush",
         "score": 1,
         "date": "2026-12-24"
       },
@@ -100,21 +94,36 @@
         "title": "AI agents are asking questions about their consciousness",
         "score": 1,
         "date": "2026-12-24"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Earendil releases Pi Roam, an open source agentic operating system",
-        "score": 1,
-        "date": "2026-12-24"
       }
     ],
     "firstSeen": "2026-04-16",
     "lastSeen": "2026-12-24"
   },
   {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1.4,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription? ()",
+        "score": 92,
+        "date": "2026-12-24"
+      },
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-24"
+      }
+    ],
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-24"
+  },
+  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 1.4,
+    "buzzScore": 1.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -158,6 +167,12 @@
         "title": "Meet Dictator, Telegram’s new AI agent. While everyone was busy talking about ChatGPT and Claude, Pavel Durov quietly launched his own AI tool. We put it to the test. - Meduza",
         "score": 1,
         "date": "2026-12-24"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "score": 1,
+        "date": "2026-12-24"
       }
     ],
     "firstSeen": "2026-11-07",
@@ -191,21 +206,6 @@
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-24"
-  },
-  {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-12-24"
-      }
-    ],
-    "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-24"
   },
   {
@@ -256,7 +256,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -271,7 +271,7 @@
   {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -286,7 +286,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -298,21 +298,5 @@
     ],
     "firstSeen": "2026-12-23",
     "lastSeen": "2026-12-23"
-  },
-  {
-    "toolSlug": "deepseek",
-    "toolName": "DeepSeek",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-        "score": 214,
-        "date": "2026-12-17"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-17"
   }
 ]
