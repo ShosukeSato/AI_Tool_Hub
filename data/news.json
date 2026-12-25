@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-claude-2026-12-25",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "date": "2026-12-25",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-24",
     "type": "trending",
     "toolSlug": "claude",
@@ -492,15 +501,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
     "date": "2026-11-26",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-25",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: LLM agents work for their parent companies, not for you",
-    "date": "2026-11-25",
     "source": "hackernews"
   }
 ]
