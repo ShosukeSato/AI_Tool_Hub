@@ -6,22 +6,22 @@
     "mentions": [
       {
         "source": "hackernews",
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? ()",
+        "score": 125,
+        "date": "2026-12-25"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+        "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+        "score": 6,
+        "date": "2026-12-25"
+      },
+      {
+        "source": "hackernews",
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 1761,
-        "date": "2026-12-25"
-      },
-      {
-        "source": "hackernews",
-        "title": "Ask HN: Where did you move to from Claude Code ()",
-        "score": 1393,
-        "date": "2026-12-25"
-      },
-      {
-        "source": "hackernews",
-        "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
-        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-        "score": 128,
+        "score": 1764,
         "date": "2026-12-25"
       },
       {
@@ -43,19 +43,27 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.9,
+    "buzzScore": 2.9,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+        "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+        "score": 6,
+        "date": "2026-12-25"
+      },
+      {
+        "source": "hackernews",
+        "title": "A better way to secure LLM agents",
+        "url": "https://computronium.causalens.com/blog/actions-not-keys",
+        "score": 4,
+        "date": "2026-12-25"
+      },
       {
         "source": "hackernews",
         "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
         "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "score": 212,
-        "date": "2026-12-25"
-      },
-      {
-        "source": "googlenews",
-        "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI - Decrypt",
-        "score": 1,
+        "score": 217,
         "date": "2026-12-25"
       },
       {
@@ -67,6 +75,12 @@
       {
         "source": "googlenews",
         "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
+        "score": 1,
+        "date": "2026-12-25"
+      },
+      {
+        "source": "googlenews",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
         "date": "2026-12-25"
       },
@@ -93,26 +107,17 @@
     "lastSeen": "2026-12-25"
   },
   {
-    "toolSlug": "where",
-    "toolName": "WHERE",
-    "buzzScore": 1.2,
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-        "score": 340,
-        "date": "2026-12-22"
-      }
-    ],
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
+        "title": "Show HN: APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+        "url": "https://aprompt.org/",
+        "score": 5,
+        "date": "2026-12-25"
+      },
       {
         "source": "googlenews",
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
@@ -136,6 +141,22 @@
     "lastSeen": "2026-12-25"
   },
   {
+    "toolSlug": "where",
+    "toolName": "WHERE",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "score": 340,
+        "date": "2026-12-22"
+      }
+    ],
+    "firstSeen": "2026-12-21",
+    "lastSeen": "2026-12-22"
+  },
+  {
     "toolSlug": "era",
     "toolName": "Era",
     "buzzScore": 1,
@@ -151,6 +172,21 @@
     "lastSeen": "2026-12-25"
   },
   {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【Gemini】自治体AI zevoにて「Gemini Helium」を2026年12月22日 水曜日に提供開始！ - PR TIMES",
+        "score": 1,
+        "date": "2026-12-25"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-25"
+  },
+  {
     "toolSlug": "udio",
     "toolName": "Udio",
     "buzzScore": 1,
@@ -163,21 +199,6 @@
       }
     ],
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-25"
-  },
-  {
-    "toolSlug": "yomel",
-    "toolName": "YOMEL",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "議事録AI「YOMEL」、直感的な編集を実現する新機能「吹き出し編集モード」を搭載 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-25"
-      }
-    ],
-    "firstSeen": "2026-12-25",
     "lastSeen": "2026-12-25"
   },
   {
@@ -226,9 +247,24 @@
     "lastSeen": "2026-12-25"
   },
   {
+    "toolSlug": "yomel",
+    "toolName": "YOMEL",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "議事録AI「YOMEL」、直感的な編集を実現する新機能「吹き出し編集モード」を搭載 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-25"
+      }
+    ],
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-25"
+  },
+  {
     "toolSlug": "voyage",
     "toolName": "Voyage",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -241,24 +277,9 @@
     "lastSeen": "2026-12-24"
   },
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【Gemini】自治体AI zevoにて「Gemini Helium」を2026年12月22日 水曜日に提供開始！ - PR TIMES",
-        "score": 1,
-        "date": "2026-12-24"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-24"
-  },
-  {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -273,7 +294,7 @@
   {
     "toolSlug": "perplexity",
     "toolName": "Perplexity",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
@@ -283,22 +304,6 @@
       }
     ],
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-23"
-  },
-  {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Can decoding dog DNA explain how genes influence personality?",
-        "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-        "score": 10,
-        "date": "2026-12-23"
-      }
-    ],
-    "firstSeen": "2026-12-23",
     "lastSeen": "2026-12-23"
   }
 ]
