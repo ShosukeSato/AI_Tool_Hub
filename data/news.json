@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-claude-2026-12-26",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? ()",
+    "date": "2026-12-26",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-25",
     "type": "trending",
     "toolSlug": "claude",
@@ -483,24 +492,6 @@
     "title": "WHERE が話題沸騰中（バズスコア: 8.9）",
     "summary": "hackernewsで注目: Group chat where your AI talks behind your back",
     "date": "2026-11-27",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-ternary-bonsai-2026-11-26",
-    "type": "trending",
-    "toolSlug": "ternary-bonsai",
-    "title": "Ternary Bonsai が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Ternary Bonsai 2.5 27B",
-    "date": "2026-11-26",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-11-26",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-    "date": "2026-11-26",
     "source": "hackernews"
   }
 ]
