@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 6.8,
+    "overall": 7.1,
     "performance": 6,
-    "buzz": 3.4,
+    "buzz": 5.6,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-26"
@@ -739,9 +739,9 @@
   },
   {
     "toolSlug": "where",
-    "overall": 5.6,
+    "overall": 5.5,
     "performance": 9,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-26"
@@ -802,9 +802,9 @@
   },
   {
     "toolSlug": "com",
-    "overall": 7,
+    "overall": 6.9,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-26"
@@ -1828,9 +1828,9 @@
   },
   {
     "toolSlug": "voyage",
-    "overall": 5.8,
+    "overall": 5.7,
     "performance": 6,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 7,
     "costPerformance": 7,
     "lastCalculated": "2026-12-26"
@@ -1873,9 +1873,9 @@
   },
   {
     "toolSlug": "yomel",
-    "overall": 7,
+    "overall": 6.9,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-26"
@@ -2955,7 +2955,7 @@
     "toolSlug": "era",
     "overall": 5.2,
     "performance": 8,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-26"
