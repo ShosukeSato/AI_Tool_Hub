@@ -8,7 +8,7 @@
         "source": "hackernews",
         "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
         "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-        "score": 195,
+        "score": 260,
         "date": "2026-12-27"
       }
     ],
@@ -18,12 +18,12 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 8.8,
+    "buzzScore": 8.2,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Ask HN: How are you hoping to build a business in the AI era? ()",
-        "score": 168,
+        "score": 208,
         "date": "2026-12-27"
       }
     ],
@@ -33,7 +33,7 @@
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.3,
+    "buzzScore": 1.2,
     "mentions": [
       {
         "source": "googlenews",
@@ -76,24 +76,24 @@
     "lastSeen": "2026-12-27"
   },
   {
-    "toolSlug": "udio",
-    "toolName": "Udio",
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
     "buzzScore": 1.1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "title": "Introducing Gemini Helium - blog.google",
         "score": 1,
         "date": "2026-12-27"
       },
       {
         "source": "googlenews",
-        "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - PR TIMES",
+        "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
         "score": 1,
         "date": "2026-12-27"
       }
     ],
-    "firstSeen": "2026-12-11",
+    "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-27"
   },
   {
@@ -101,6 +101,12 @@
     "toolName": "Claude",
     "buzzScore": 1.1,
     "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
+        "score": 1,
+        "date": "2026-12-27"
+      },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
@@ -169,24 +175,39 @@
     "lastSeen": "2026-12-27"
   },
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
+    "toolSlug": "udio",
+    "toolName": "Udio",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "Introducing Gemini Helium - blog.google",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
         "score": 1,
         "date": "2026-12-27"
       }
     ],
-    "firstSeen": "2026-12-09",
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-27"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-27"
+      }
+    ],
+    "firstSeen": "2026-12-24",
     "lastSeen": "2026-12-27"
   },
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -199,24 +220,9 @@
     "lastSeen": "2026-12-27"
   },
   {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
-    "buzzScore": 0.9,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-26"
-      }
-    ],
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-26"
-  },
-  {
     "toolSlug": "yomel",
     "toolName": "YOMEL",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
