@@ -6,29 +6,37 @@
     "mentions": [
       {
         "source": "hackernews",
+        "title": "Time to DeClaude",
+        "url": "https://de-claude.net/",
+        "score": 388,
+        "date": "2026-12-28"
+      },
+      {
+        "source": "hackernews",
+        "title": "Check if Claude's trojan ran on your device",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "score": 237,
+        "date": "2026-12-28"
+      },
+      {
+        "source": "hackernews",
         "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
         "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "score": 479,
+        "score": 2706,
         "date": "2026-12-28"
       },
       {
         "source": "hackernews",
-        "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-        "score": 26,
+        "title": "Claude Desktop ran hidden system checks on users' PCs",
+        "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+        "score": 31,
         "date": "2026-12-28"
       },
       {
         "source": "hackernews",
-        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-        "score": 143,
-        "date": "2026-12-28"
-      },
-      {
-        "source": "googlenews",
-        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
-        "score": 1,
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "score": 579,
         "date": "2026-12-28"
       },
       {
@@ -50,7 +58,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 9,
+    "buzzScore": 8.1,
     "mentions": [
       {
         "source": "hackernews",
@@ -66,7 +74,7 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 7.4,
+    "buzzScore": 6.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -79,29 +87,13 @@
     "lastSeen": "2026-12-27"
   },
   {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 1.1,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-        "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
-        "score": 4,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
-  },
-  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "12 Major Tech Launches of 2026: AI Agents, Ad Tools, and Hardware - DesignRush",
+        "title": "In 2026, AI agents got better at doing tasks? What comes next? - Science News",
         "score": 1,
         "date": "2026-12-28"
       },
@@ -134,6 +126,21 @@
     "lastSeen": "2026-12-28"
   },
   {
+    "toolSlug": "sora",
+    "toolName": "Sora",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "From Sora to GPT-4o, the AI tools and features we said goodbye to in 2026 - Tom's Guide",
+        "score": 1,
+        "date": "2026-12-28"
+      }
+    ],
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28"
+  },
+  {
     "toolSlug": "gemini",
     "toolName": "Gemini",
     "buzzScore": 1,
@@ -145,12 +152,6 @@
         "date": "2026-12-28"
       },
       {
-        "source": "googlenews",
-        "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
-        "score": 1,
-        "date": "2026-12-28"
-      },
-      {
         "source": "techcrunch",
         "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "score": 1,
@@ -158,21 +159,6 @@
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-28"
-  },
-  {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-28"
   },
   {
@@ -197,21 +183,6 @@
     "lastSeen": "2026-12-28"
   },
   {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-28"
-  },
-  {
     "toolSlug": "devin",
     "toolName": "Devin",
     "buzzScore": 1,
@@ -227,9 +198,55 @@
     "lastSeen": "2026-12-28"
   },
   {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Meredith Whittaker explains risks of Agentic AI [video]",
+        "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
+        "score": 4,
+        "date": "2026-12-28"
+      }
+    ],
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
+        "score": 1,
+        "date": "2026-12-28"
+      }
+    ],
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-28"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-28"
+      }
+    ],
+    "firstSeen": "2026-12-24",
+    "lastSeen": "2026-12-28"
+  },
+  {
     "toolSlug": "hats",
     "toolName": "HATS",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -244,7 +261,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
@@ -255,20 +272,5 @@
     ],
     "firstSeen": "2026-12-15",
     "lastSeen": "2026-12-27"
-  },
-  {
-    "toolSlug": "yomel",
-    "toolName": "YOMEL",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "議事録AI「YOMEL」、直感的な編集を実現する新機能「吹き出し編集モード」を搭載 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-26"
-      }
-    ],
-    "firstSeen": "2026-12-25",
-    "lastSeen": "2026-12-26"
   }
 ]

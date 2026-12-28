@@ -46,9 +46,9 @@
   },
   {
     "toolSlug": "microsoft-copilot",
-    "overall": 6.4,
+    "overall": 6.3,
     "performance": 7,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 8,
     "costPerformance": 7,
     "lastCalculated": "2026-12-28"
@@ -453,7 +453,7 @@
     "toolSlug": "agent",
     "overall": 6.4,
     "performance": 6,
-    "buzz": 1.1,
+    "buzz": 1,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-28"
@@ -739,9 +739,9 @@
   },
   {
     "toolSlug": "where",
-    "overall": 6.8,
+    "overall": 6.6,
     "performance": 9,
-    "buzz": 9,
+    "buzz": 8.1,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-28"
@@ -804,7 +804,7 @@
     "toolSlug": "com",
     "overall": 6.9,
     "performance": 8,
-    "buzz": 0.8,
+    "buzz": 0.7,
     "easeOfUse": 8,
     "costPerformance": 8,
     "lastCalculated": "2026-12-28"
@@ -1335,7 +1335,7 @@
     "toolSlug": "hats",
     "overall": 7.8,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 9,
     "costPerformance": 10,
     "lastCalculated": "2026-12-28"
@@ -1362,7 +1362,7 @@
     "toolSlug": "udio",
     "overall": 6.4,
     "performance": 8,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 7,
     "costPerformance": 7,
     "lastCalculated": "2026-12-28"
@@ -1398,7 +1398,7 @@
     "toolSlug": "sora",
     "overall": 6.1,
     "performance": 9,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 6,
     "costPerformance": 6,
     "lastCalculated": "2026-12-28"
@@ -2667,7 +2667,7 @@
     "toolSlug": "plain",
     "overall": 7,
     "performance": 7,
-    "buzz": 1.1,
+    "buzz": 1,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-28"
@@ -2953,9 +2953,9 @@
   },
   {
     "toolSlug": "era",
-    "overall": 6.2,
+    "overall": 6.1,
     "performance": 8,
-    "buzz": 7.4,
+    "buzz": 6.7,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-28"
