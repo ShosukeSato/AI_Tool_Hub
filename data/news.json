@@ -1,5 +1,32 @@
 [
   {
+    "id": "trending-claude-2026-12-28",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "date": "2026-12-28",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-where-2026-12-28",
+    "type": "trending",
+    "toolSlug": "where",
+    "title": "WHERE が話題沸騰中（バズスコア: 9）",
+    "summary": "hackernewsで注目: Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "date": "2026-12-28",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-era-2026-12-28",
+    "type": "trending",
+    "toolSlug": "era",
+    "title": "Era が話題沸騰中（バズスコア: 7.4）",
+    "summary": "hackernewsで注目: Ask HN: How are you hoping to build a business in the AI era? ()",
+    "date": "2026-12-28",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-where-2026-12-27",
     "type": "trending",
     "toolSlug": "where",
@@ -456,24 +483,6 @@
     "title": "Claude が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Does Task Framing Change How Claude Code Works? A Preliminary Study",
     "date": "2026-11-29",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-28",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Claude sabotaging ML research tasks?",
-    "date": "2026-11-28",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-where-2026-11-28",
-    "type": "trending",
-    "toolSlug": "where",
-    "title": "WHERE が話題沸騰中（バズスコア: 8.3）",
-    "summary": "hackernewsで注目: Group chat where your AI talks behind your back",
-    "date": "2026-11-28",
     "source": "hackernews"
   }
 ]

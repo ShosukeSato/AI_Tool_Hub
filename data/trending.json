@@ -1,8 +1,56 @@
 [
   {
+    "toolSlug": "claude",
+    "toolName": "Claude",
+    "buzzScore": 10,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "score": 479,
+        "date": "2026-12-28"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+        "score": 26,
+        "date": "2026-12-28"
+      },
+      {
+        "source": "hackernews",
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "score": 143,
+        "date": "2026-12-28"
+      },
+      {
+        "source": "googlenews",
+        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
+        "score": 1,
+        "date": "2026-12-28"
+      },
+      {
+        "source": "googlenews",
+        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-28"
+      },
+      {
+        "source": "googlenews",
+        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-28"
+      }
+    ],
+    "firstSeen": "2026-04-02",
+    "lastSeen": "2026-12-28"
+  },
+  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 10,
+    "buzzScore": 9,
     "mentions": [
       {
         "source": "hackernews",
@@ -18,7 +66,7 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 8.2,
+    "buzzScore": 7.4,
     "mentions": [
       {
         "source": "hackernews",
@@ -31,138 +79,157 @@
     "lastSeen": "2026-12-27"
   },
   {
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1.1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Meredith Whittaker explains risks of Agentic AI [video]",
+        "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
+        "score": 4,
+        "date": "2026-12-28"
+      }
+    ],
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-28"
+  },
+  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.2,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "googlenews",
         "title": "12 Major Tech Launches of 2026: AI Agents, Ad Tools, and Hardware - DesignRush",
         "score": 1,
-        "date": "2026-12-27"
-      },
-      {
-        "source": "googlenews",
-        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
-        "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "source": "googlenews",
         "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "source": "techcrunch",
         "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "source": "techcrunch",
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "source": "techcrunch",
         "title": "AI agents are asking questions about their consciousness",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   {
     "toolSlug": "gemini",
     "toolName": "Gemini",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
         "title": "Introducing Gemini Helium - blog.google",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "source": "googlenews",
         "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent - Google Cloud",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "score": 1,
+        "date": "2026-12-28"
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   {
-    "toolSlug": "claude",
-    "toolName": "Claude",
-    "buzzScore": 1.1,
+    "toolSlug": "udio",
+    "toolName": "Udio",
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
+        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
         "score": 1,
-        "date": "2026-12-27"
-      },
-      {
-        "source": "googlenews",
-        "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-27"
-      },
-      {
-        "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
-    "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-27"
+    "firstSeen": "2026-12-11",
+    "lastSeen": "2026-12-28"
   },
   {
     "toolSlug": "chatgpt",
     "toolName": "ChatGPT",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
         "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "source": "techcrunch",
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-28"
+      }
+    ],
+    "firstSeen": "2026-12-24",
+    "lastSeen": "2026-12-28"
   },
   {
     "toolSlug": "devin",
     "toolName": "Devin",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "techcrunch",
         "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
         "score": 1,
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   {
     "toolSlug": "hats",
     "toolName": "HATS",
-    "buzzScore": 1.1,
+    "buzzScore": 1,
     "mentions": [
       {
         "source": "techcrunch",
@@ -175,39 +242,9 @@
     "lastSeen": "2026-12-27"
   },
   {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-12-27"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-27"
-  },
-  {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-27"
-      }
-    ],
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-27"
-  },
-  {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -222,7 +259,7 @@
   {
     "toolSlug": "yomel",
     "toolName": "YOMEL",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
