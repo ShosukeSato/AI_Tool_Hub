@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-claude-2026-12-29",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Removing a fraud prevention test from Claude",
+    "date": "2026-12-29",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-where-2026-12-29",
+    "type": "trending",
+    "toolSlug": "where",
+    "title": "WHERE が話題沸騰中（バズスコア: 7.3）",
+    "summary": "hackernewsで注目: Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "date": "2026-12-29",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-28",
     "type": "trending",
     "toolSlug": "claude",
@@ -474,15 +492,6 @@
     "title": "Claude が話題沸騰中（バズスコア: 10）",
     "summary": "hackernewsで注目: Claude and I found a dwarf planet candidate",
     "date": "2026-11-30",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-29",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "date": "2026-11-29",
     "source": "hackernews"
   }
 ]

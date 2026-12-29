@@ -6,59 +6,67 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Time to DeClaude",
-        "url": "https://de-claude.net/",
-        "score": 388,
-        "date": "2026-12-28"
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "score": 290,
+        "date": "2026-12-29"
       },
       {
         "source": "hackernews",
-        "title": "Check if Claude's trojan ran on your device",
+        "title": "Time to DeClaude",
+        "url": "https://de-claude.net/",
+        "score": 1490,
+        "date": "2026-12-29"
+      },
+      {
+        "source": "hackernews",
+        "title": "Check if Claude Desktop's hidden device check ran on your computer",
         "url": "https://github.com/LayoutXML/Umber-Finch-check",
-        "score": 237,
-        "date": "2026-12-28"
+        "score": 842,
+        "date": "2026-12-29"
+      },
+      {
+        "source": "hackernews",
+        "title": "Anthropic under fire for hoovering up metadata on Claude users",
+        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+        "score": 8,
+        "date": "2026-12-29"
       },
       {
         "source": "hackernews",
         "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
         "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "score": 2706,
-        "date": "2026-12-28"
+        "score": 2974,
+        "date": "2026-12-29"
       },
       {
         "source": "hackernews",
         "title": "Claude Desktop ran hidden system checks on users' PCs",
         "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
-        "score": 31,
-        "date": "2026-12-28"
+        "score": 73,
+        "date": "2026-12-29"
       },
       {
         "source": "hackernews",
         "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
         "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-        "score": 579,
-        "date": "2026-12-28"
+        "score": 610,
+        "date": "2026-12-29"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-28"
-      },
-      {
-        "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-29"
   },
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 8.1,
+    "buzzScore": 7.3,
     "mentions": [
       {
         "source": "hackernews",
@@ -74,7 +82,7 @@
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 6.7,
+    "buzzScore": 6,
     "mentions": [
       {
         "source": "hackernews",
@@ -92,38 +100,51 @@
     "buzzScore": 1,
     "mentions": [
       {
+        "source": "hackernews",
+        "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+        "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+        "score": 3,
+        "date": "2026-12-29"
+      },
+      {
         "source": "googlenews",
-        "title": "In 2026, AI agents got better at doing tasks? What comes next? - Science News",
+        "title": "In 2026, AI agents got better at doing tasks. What comes next? - Science News",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
+      },
+      {
+        "source": "googlenews",
+        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
+        "score": 1,
+        "date": "2026-12-29"
       },
       {
         "source": "googlenews",
         "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       },
       {
         "source": "techcrunch",
         "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       },
       {
         "source": "techcrunch",
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       },
       {
         "source": "techcrunch",
         "title": "AI agents are asking questions about their consciousness",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-29"
   },
   {
     "toolSlug": "sora",
@@ -134,32 +155,11 @@
         "source": "googlenews",
         "title": "From Sora to GPT-4o, the AI tools and features we said goodbye to in 2026 - Tom's Guide",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       }
     ],
     "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
-  },
-  {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Introducing Gemini Helium - blog.google",
-        "score": 1,
-        "date": "2026-12-28"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "score": 1,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-29"
   },
   {
     "toolSlug": "chatgpt",
@@ -170,22 +170,37 @@
         "source": "googlenews",
         "title": "広告リサーチ・AIツール「アド.com」、ChatGPT広告のデータ提供を開始！どんな会話で、どの企業の広告が出ているのかを検索可能に | 株式会社アドドットコムのプレスリリース - PR TIMES",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       },
       {
         "source": "techcrunch",
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
         "score": 1,
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       }
     ],
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-28"
+    "lastSeen": "2026-12-29"
+  },
+  {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "score": 1,
+        "date": "2026-12-29"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-29"
   },
   {
     "toolSlug": "devin",
     "toolName": "Devin",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "techcrunch",
@@ -200,7 +215,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -216,7 +231,7 @@
   {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -231,7 +246,7 @@
   {
     "toolSlug": "microsoft-copilot",
     "toolName": "Microsoft Copilot",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -246,7 +261,7 @@
   {
     "toolSlug": "hats",
     "toolName": "HATS",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "techcrunch",
@@ -261,7 +276,7 @@
   {
     "toolSlug": "com",
     "toolName": "アド.com",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
