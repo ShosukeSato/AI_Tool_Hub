@@ -8,91 +8,58 @@
         "source": "hackernews",
         "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
         "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-        "score": 697,
-        "date": "2026-12-29"
+        "score": 922,
+        "date": "2026-12-30"
+      },
+      {
+        "source": "hackernews",
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "score": 5,
+        "date": "2026-12-30"
+      },
+      {
+        "source": "hackernews",
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "score": 196,
+        "date": "2026-12-30"
       },
       {
         "source": "hackernews",
         "title": "Anthropic removes Claude feature that silently scanned your devices",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "score": 539,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-        "score": 146,
-        "date": "2026-12-29"
+        "score": 640,
+        "date": "2026-12-30"
       },
       {
         "source": "hackernews",
         "title": "Removing a fraud prevention test from Claude",
         "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "score": 1062,
-        "date": "2026-12-29"
+        "score": 1091,
+        "date": "2026-12-30"
       },
       {
         "source": "hackernews",
-        "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
-        "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
-        "score": 32,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "Why Was Claude Counting Keystrokes? [video]",
-        "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
-        "score": 16,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "Time to DeClaude",
-        "url": "https://de-claude.net/",
-        "score": 2007,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "Check if Claude Desktop's hidden device check ran on your computer",
-        "url": "https://github.com/LayoutXML/Umber-Finch-check",
-        "score": 1115,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "Anthropic under fire for hoovering up metadata on Claude users",
-        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-        "score": 77,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "googlenews",
-        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
-        "score": 1,
-        "date": "2026-12-29"
+        "title": "How Claude Code's compaction changed and what it means for your context",
+        "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+        "score": 21,
+        "date": "2026-12-30"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "googlenews",
-        "title": "MagicPod、AIネイティブなテスト自動化を加速させる新しいMCPサーバーを提供開始。国産テスト自動化ツールとして初めてClaudeのコネクタ一覧に掲載 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
   },
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 5.4,
+    "buzzScore": 4.9,
     "mentions": [
       {
         "source": "hackernews",
@@ -105,57 +72,73 @@
     "lastSeen": "2026-12-27"
   },
   {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1.5,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "ChatGPT is not your friend",
+        "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+        "score": 138,
+        "date": "2026-12-30"
+      },
+      {
+        "source": "techcrunch",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "score": 1,
+        "date": "2026-12-30"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-30"
+  },
+  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.1,
+    "buzzScore": 1.4,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+        "url": "https://github.com/colombo-77/trapman",
+        "score": 85,
+        "date": "2026-12-30"
+      },
       {
         "source": "hackernews",
         "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
         "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-        "score": 25,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "hackernews",
-        "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
-        "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
-        "score": 23,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "googlenews",
-        "title": "How Agentic AI defined shifting work trends and cybersecurity 2026: What to expect in 2027 - The Times of India",
-        "score": 1,
-        "date": "2026-12-29"
+        "score": 43,
+        "date": "2026-12-30"
       },
       {
         "source": "googlenews",
         "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
         "score": 1,
-        "date": "2026-12-29"
+        "date": "2026-12-30"
+      },
+      {
+        "source": "googlenews",
+        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping - Adobe Newsroom",
+        "score": 1,
+        "date": "2026-12-30"
       },
       {
         "source": "googlenews",
         "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
         "score": 1,
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       },
       {
         "source": "techcrunch",
         "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
         "score": 1,
-        "date": "2026-12-29"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "score": 1,
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
   },
   {
     "toolSlug": "sora",
@@ -166,11 +149,26 @@
         "source": "googlenews",
         "title": "From Sora to GPT-4o, the AI tools and features we said goodbye to in 2026 - Tom's Guide",
         "score": 1,
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       }
     ],
     "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
+  },
+  {
+    "toolSlug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
+        "score": 1,
+        "date": "2026-12-30"
+      }
+    ],
+    "firstSeen": "2026-12-24",
+    "lastSeen": "2026-12-30"
   },
   {
     "toolSlug": "com",
@@ -181,16 +179,31 @@
         "source": "googlenews",
         "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
         "score": 1,
-        "date": "2026-12-29"
+        "date": "2026-12-30"
       }
     ],
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
+  },
+  {
+    "toolSlug": "gemini",
+    "toolName": "Gemini",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "score": 1,
+        "date": "2026-12-30"
+      }
+    ],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-30"
   },
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 1,
+    "buzzScore": 0.9,
     "mentions": [
       {
         "source": "googlenews",
@@ -203,39 +216,9 @@
     "lastSeen": "2026-12-29"
   },
   {
-    "toolSlug": "gemini",
-    "toolName": "Gemini",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "score": 1,
-        "date": "2026-12-29"
-      }
-    ],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-29"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "score": 1,
-        "date": "2026-12-29"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-29"
-  },
-  {
     "toolSlug": "devin",
     "toolName": "Devin",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "techcrunch",
@@ -250,7 +233,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "hackernews",
@@ -266,7 +249,7 @@
   {
     "toolSlug": "udio",
     "toolName": "Udio",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
@@ -279,24 +262,9 @@
     "lastSeen": "2026-12-28"
   },
   {
-    "toolSlug": "microsoft-copilot",
-    "toolName": "Microsoft Copilot",
-    "buzzScore": 0.7,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
-        "score": 1,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-28"
-  },
-  {
     "toolSlug": "hats",
     "toolName": "HATS",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",

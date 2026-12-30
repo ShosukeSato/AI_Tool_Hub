@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-claude-2026-12-30",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: I'm starting to feel like I need a lawyer present when talking to Claude",
+    "date": "2026-12-30",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-29",
     "type": "trending",
     "toolSlug": "claude",
@@ -483,15 +492,6 @@
     "title": "Agent が話題沸騰中（バズスコア: 8.6）",
     "summary": "hackernewsで注目: Show HN: A GUI for polishing the text your coding agent writes",
     "date": "2026-12-01",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-11-30",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Claude and I found a dwarf planet candidate",
-    "date": "2026-11-30",
     "source": "hackernews"
   }
 ]
