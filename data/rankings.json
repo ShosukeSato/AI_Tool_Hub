@@ -1,9 +1,9 @@
 [
   {
     "toolSlug": "chatgpt",
-    "overall": 7.3,
+    "overall": 7.2,
     "performance": 9,
-    "buzz": 1.5,
+    "buzz": 1,
     "easeOfUse": 9,
     "costPerformance": 7,
     "lastCalculated": "2026-12-30"
@@ -37,9 +37,9 @@
   },
   {
     "toolSlug": "grok",
-    "overall": 5.4,
+    "overall": 5.8,
     "performance": 6,
-    "buzz": 0.6,
+    "buzz": 2.7,
     "easeOfUse": 7,
     "costPerformance": 6,
     "lastCalculated": "2026-12-30"
@@ -219,7 +219,7 @@
     "toolSlug": "devin",
     "overall": 5.2,
     "performance": 7,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 6,
     "costPerformance": 5,
     "lastCalculated": "2026-12-30"
@@ -451,9 +451,9 @@
   },
   {
     "toolSlug": "agent",
-    "overall": 6.5,
+    "overall": 6.7,
     "performance": 6,
-    "buzz": 1.4,
+    "buzz": 3.2,
     "easeOfUse": 7,
     "costPerformance": 9,
     "lastCalculated": "2026-12-30"
@@ -741,7 +741,7 @@
     "toolSlug": "where",
     "overall": 5.5,
     "performance": 9,
-    "buzz": 0.9,
+    "buzz": 0.8,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-30"
@@ -1360,9 +1360,9 @@
   },
   {
     "toolSlug": "udio",
-    "overall": 6.3,
+    "overall": 6.4,
     "performance": 8,
-    "buzz": 0.6,
+    "buzz": 1,
     "easeOfUse": 7,
     "costPerformance": 7,
     "lastCalculated": "2026-12-30"
@@ -1398,7 +1398,7 @@
     "toolSlug": "sora",
     "overall": 6.1,
     "performance": 9,
-    "buzz": 1,
+    "buzz": 0.9,
     "easeOfUse": 6,
     "costPerformance": 6,
     "lastCalculated": "2026-12-30"
@@ -2667,7 +2667,7 @@
     "toolSlug": "plain",
     "overall": 6.9,
     "performance": 7,
-    "buzz": 0.7,
+    "buzz": 0.6,
     "easeOfUse": 8,
     "costPerformance": 9,
     "lastCalculated": "2026-12-30"
@@ -2953,9 +2953,9 @@
   },
   {
     "toolSlug": "era",
-    "overall": 5.8,
+    "overall": 5.3,
     "performance": 8,
-    "buzz": 4.9,
+    "buzz": 1,
     "easeOfUse": 6,
     "costPerformance": 4,
     "lastCalculated": "2026-12-30"

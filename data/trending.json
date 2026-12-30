@@ -6,44 +6,50 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-        "score": 922,
+        "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+        "url": "https://github.com/mishafyi/OpenDesign-MCP",
+        "score": 4,
+        "date": "2026-12-30"
+      },
+      {
+        "source": "hackernews",
+        "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+        "url": "https://thenewstack.io/no-claude-license-mitnc/",
+        "score": 28,
         "date": "2026-12-30"
       },
       {
         "source": "hackernews",
         "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
         "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-        "score": 5,
+        "score": 1349,
         "date": "2026-12-30"
       },
       {
         "source": "hackernews",
-        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-        "score": 196,
+        "title": "Claude Sent My Production Credential to Anthropic",
+        "url": "https://twitter.com/lahmish/status/2138241985475477600",
+        "score": 7,
         "date": "2026-12-30"
       },
       {
         "source": "hackernews",
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "score": 640,
+        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+        "score": 1017,
         "date": "2026-12-30"
       },
       {
         "source": "hackernews",
-        "title": "Removing a fraud prevention test from Claude",
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "score": 1091,
+        "title": "Claude is refusing to do a ton of math now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "score": 85,
         "date": "2026-12-30"
       },
       {
-        "source": "hackernews",
-        "title": "How Claude Code's compaction changed and what it means for your context",
-        "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
-        "score": 21,
+        "source": "googlenews",
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+        "score": 1,
         "date": "2026-12-30"
       },
       {
@@ -57,76 +63,27 @@
     "lastSeen": "2026-12-30"
   },
   {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 4.9,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Ask HN: How are you hoping to build a business in the AI era? ()",
-        "score": 208,
-        "date": "2026-12-27"
-      }
-    ],
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-27"
-  },
-  {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
-    "buzzScore": 1.5,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "ChatGPT is not your friend",
-        "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-        "score": 138,
-        "date": "2026-12-30"
-      },
-      {
-        "source": "techcrunch",
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "score": 1,
-        "date": "2026-12-30"
-      }
-    ],
-    "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-30"
-  },
-  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 1.4,
+    "buzzScore": 3.2,
     "mentions": [
+      {
+        "source": "hackernews",
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "score": 329,
+        "date": "2026-12-30"
+      },
       {
         "source": "hackernews",
         "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
         "url": "https://github.com/colombo-77/trapman",
-        "score": 85,
-        "date": "2026-12-30"
-      },
-      {
-        "source": "hackernews",
-        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-        "score": 43,
+        "score": 188,
         "date": "2026-12-30"
       },
       {
         "source": "googlenews",
-        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
-        "score": 1,
-        "date": "2026-12-30"
-      },
-      {
-        "source": "googlenews",
-        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping - Adobe Newsroom",
-        "score": 1,
-        "date": "2026-12-30"
-      },
-      {
-        "source": "googlenews",
-        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "title": "In 2026, AI agents got better at doing tasks. What comes next? - Science News",
         "score": 1,
         "date": "2026-12-30"
       },
@@ -141,18 +98,50 @@
     "lastSeen": "2026-12-30"
   },
   {
-    "toolSlug": "sora",
-    "toolName": "Sora",
+    "toolSlug": "grok",
+    "toolName": "Grok",
+    "buzzScore": 2.7,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "SpaceX used Anthropic AI to train Grok",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "score": 403,
+        "date": "2026-12-30"
+      }
+    ],
+    "firstSeen": "2026-12-30",
+    "lastSeen": "2026-12-30"
+  },
+  {
+    "toolSlug": "era",
+    "toolName": "Era",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+        "url": "https://arxiv.org/abs/2612.38354",
+        "score": 9,
+        "date": "2026-12-30"
+      }
+    ],
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-30"
+  },
+  {
+    "toolSlug": "udio",
+    "toolName": "Udio",
     "buzzScore": 1,
     "mentions": [
       {
         "source": "googlenews",
-        "title": "From Sora to GPT-4o, the AI tools and features we said goodbye to in 2026 - Tom's Guide",
+        "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - PR TIMES",
         "score": 1,
         "date": "2026-12-30"
       }
     ],
-    "firstSeen": "2026-12-28",
+    "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-30"
   },
   {
@@ -201,9 +190,39 @@
     "lastSeen": "2026-12-30"
   },
   {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "techcrunch",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "score": 1,
+        "date": "2026-12-30"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-30"
+  },
+  {
+    "toolSlug": "sora",
+    "toolName": "Sora",
+    "buzzScore": 0.9,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "From Sora to GPT-4o, the AI tools and features we said goodbye to in 2026 - Tom's Guide",
+        "score": 1,
+        "date": "2026-12-30"
+      }
+    ],
+    "firstSeen": "2026-12-28",
+    "lastSeen": "2026-12-30"
+  },
+  {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -218,7 +237,7 @@
   {
     "toolSlug": "devin",
     "toolName": "Devin",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "techcrunch",
@@ -233,7 +252,7 @@
   {
     "toolSlug": "plain",
     "toolName": "Plain",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "hackernews",
@@ -245,35 +264,5 @@
     ],
     "firstSeen": "2026-12-28",
     "lastSeen": "2026-12-28"
-  },
-  {
-    "toolSlug": "udio",
-    "toolName": "Udio",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "googlenews",
-        "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場 - Apple",
-        "score": 1,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-28"
-  },
-  {
-    "toolSlug": "hats",
-    "toolName": "HATS",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "score": 1,
-        "date": "2026-12-27"
-      }
-    ],
-    "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-27"
   }
 ]
