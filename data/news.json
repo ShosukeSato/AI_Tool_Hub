@@ -9,6 +9,15 @@
     "source": "hackernews"
   },
   {
+    "id": "trending-chatgpt-2026-12-31",
+    "type": "trending",
+    "toolSlug": "chatgpt",
+    "title": "ChatGPT が話題沸騰中（バズスコア: 7.8）",
+    "summary": "hackernewsで注目: ChatGPT Desktop uploads local code with training and analytics off",
+    "date": "2026-12-31",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-30",
     "type": "trending",
     "toolSlug": "claude",

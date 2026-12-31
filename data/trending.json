@@ -6,30 +6,30 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Request Your Claude Data",
-        "url": "https://declauding.org/",
-        "score": 7,
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "score": 1288,
         "date": "2026-12-31"
       },
       {
         "source": "hackernews",
-        "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-        "url": "https://github.com/mishafyi/OpenDesign-MCP",
-        "score": 17,
+        "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+        "score": 145,
         "date": "2026-12-31"
       },
       {
         "source": "hackernews",
-        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-        "score": 1384,
+        "title": "Unrequested \"safety\" changes by Claude",
+        "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+        "score": 99,
         "date": "2026-12-31"
       },
       {
         "source": "hackernews",
-        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-        "score": 1028,
+        "title": "Anthropic Claude Desktop Privacy Class Action",
+        "url": "https://www.hallattorneys.com/anthropic",
+        "score": 73,
         "date": "2026-12-31"
       },
       {
@@ -49,22 +49,38 @@
     "lastSeen": "2026-12-31"
   },
   {
+    "toolSlug": "chatgpt",
+    "toolName": "ChatGPT",
+    "buzzScore": 7.8,
+    "mentions": [
+      {
+        "source": "hackernews",
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "score": 1000,
+        "date": "2026-12-31"
+      }
+    ],
+    "firstSeen": "2026-11-07",
+    "lastSeen": "2026-12-31"
+  },
+  {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 3.9,
+    "buzzScore": 5.8,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Shrooms.md – recreational drugs for your agent",
         "url": "https://github.com/xraymemory/shrooms.md",
-        "score": 467,
+        "score": 688,
         "date": "2026-12-31"
       },
       {
         "source": "hackernews",
-        "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-        "url": "https://github.com/colombo-77/trapman",
-        "score": 191,
+        "title": "I stopped letting coding agents pretend to be me",
+        "url": "https://www.alexghr.me/blog/coding-agent-identity/",
+        "score": 15,
         "date": "2026-12-31"
       },
       {
@@ -92,13 +108,13 @@
   {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 3.2,
+    "buzzScore": 4.8,
     "mentions": [
       {
         "source": "hackernews",
         "title": "SpaceX used Anthropic AI to train Grok",
         "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "score": 490,
+        "score": 552,
         "date": "2026-12-31"
       }
     ],
@@ -106,19 +122,34 @@
     "lastSeen": "2026-12-31"
   },
   {
-    "toolSlug": "era",
-    "toolName": "Era",
-    "buzzScore": 1.1,
+    "toolSlug": "plain",
+    "toolName": "Plain",
+    "buzzScore": 1.5,
     "mentions": [
       {
         "source": "hackernews",
-        "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
-        "url": "https://arxiv.org/abs/2612.38354",
-        "score": 15,
+        "title": "Nice Plaintext Formats",
+        "url": "https://aartaka.me/plaintext-formats.html",
+        "score": 72,
         "date": "2026-12-31"
       }
     ],
-    "firstSeen": "2026-12-12",
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
+  },
+  {
+    "toolSlug": "openclaw",
+    "toolName": "OpenClaw",
+    "buzzScore": 1,
+    "mentions": [
+      {
+        "source": "googlenews",
+        "title": "From OpenClaw to Muse, 2026 Was the Year of the AI Agent - CNET",
+        "score": 1,
+        "date": "2026-12-31"
+      }
+    ],
+    "firstSeen": "2026-12-31",
     "lastSeen": "2026-12-31"
   },
   {
@@ -182,24 +213,25 @@
     "lastSeen": "2026-12-31"
   },
   {
-    "toolSlug": "chatgpt",
-    "toolName": "ChatGPT",
+    "toolSlug": "era",
+    "toolName": "Era",
     "buzzScore": 1,
     "mentions": [
       {
-        "source": "techcrunch",
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "score": 1,
+        "source": "hackernews",
+        "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+        "url": "https://arxiv.org/abs/2612.38354",
+        "score": 15,
         "date": "2026-12-31"
       }
     ],
-    "firstSeen": "2026-11-07",
+    "firstSeen": "2026-12-12",
     "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "sora",
     "toolName": "Sora",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
@@ -214,7 +246,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 0.7,
+    "buzzScore": 0.6,
     "mentions": [
       {
         "source": "googlenews",
