@@ -6,128 +6,120 @@
     "mentions": [
       {
         "source": "hackernews",
-        "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
-        "url": "https://github.com/mishafyi/OpenDesign-MCP",
-        "score": 4,
-        "date": "2026-12-30"
+        "title": "Request Your Claude Data",
+        "url": "https://declauding.org/",
+        "score": 7,
+        "date": "2026-12-31"
       },
       {
         "source": "hackernews",
-        "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
-        "url": "https://thenewstack.io/no-claude-license-mitnc/",
-        "score": 28,
-        "date": "2026-12-30"
+        "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+        "url": "https://github.com/mishafyi/OpenDesign-MCP",
+        "score": 17,
+        "date": "2026-12-31"
       },
       {
         "source": "hackernews",
         "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
         "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-        "score": 1349,
-        "date": "2026-12-30"
-      },
-      {
-        "source": "hackernews",
-        "title": "Claude Sent My Production Credential to Anthropic",
-        "url": "https://twitter.com/lahmish/status/2138241985475477600",
-        "score": 7,
-        "date": "2026-12-30"
+        "score": 1384,
+        "date": "2026-12-31"
       },
       {
         "source": "hackernews",
         "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
         "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-        "score": 1017,
-        "date": "2026-12-30"
-      },
-      {
-        "source": "hackernews",
-        "title": "Claude is refusing to do a ton of math now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "score": 85,
-        "date": "2026-12-30"
+        "score": 1028,
+        "date": "2026-12-31"
       },
       {
         "source": "googlenews",
-        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+        "title": "Amazon opens its seller tools to outside AI agents, starting with Anthropic’s Claude - GeekWire",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       },
       {
         "source": "googlenews",
         "title": "「Claude Startups」にAIリスキルが採択 AIツールギャラリー新サイトの開発作業の約8割をClaude Codeと共同で実施 - PR TIMES",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-04-02",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "agent",
     "toolName": "Agent",
-    "buzzScore": 3.2,
+    "buzzScore": 3.9,
     "mentions": [
       {
         "source": "hackernews",
         "title": "Shrooms.md – recreational drugs for your agent",
         "url": "https://github.com/xraymemory/shrooms.md",
-        "score": 329,
-        "date": "2026-12-30"
+        "score": 467,
+        "date": "2026-12-31"
       },
       {
         "source": "hackernews",
         "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
         "url": "https://github.com/colombo-77/trapman",
-        "score": 188,
-        "date": "2026-12-30"
+        "score": 191,
+        "date": "2026-12-31"
       },
       {
         "source": "googlenews",
-        "title": "In 2026, AI agents got better at doing tasks. What comes next? - Science News",
+        "title": "The 10 Coolest AI Tools And Agentic Products Of 2026 - CRN",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
+      },
+      {
+        "source": "googlenews",
+        "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents - Microsoft Source",
+        "score": 1,
+        "date": "2026-12-31"
       },
       {
         "source": "techcrunch",
         "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-04-16",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "grok",
     "toolName": "Grok",
-    "buzzScore": 2.7,
+    "buzzScore": 3.2,
     "mentions": [
       {
         "source": "hackernews",
         "title": "SpaceX used Anthropic AI to train Grok",
         "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "score": 403,
-        "date": "2026-12-30"
+        "score": 490,
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-12-30",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "era",
     "toolName": "Era",
-    "buzzScore": 1,
+    "buzzScore": 1.1,
     "mentions": [
       {
         "source": "hackernews",
         "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
         "url": "https://arxiv.org/abs/2612.38354",
-        "score": 9,
-        "date": "2026-12-30"
+        "score": 15,
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "udio",
@@ -138,11 +130,11 @@
         "source": "googlenews",
         "title": "【新サービス】Ragate株式会社、AI導入オールインワンツール「AX STUDIO」の先行提供を開始 - PR TIMES",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "microsoft-copilot",
@@ -153,11 +145,11 @@
         "source": "googlenews",
         "title": "【2026年生成AIツール利用実態】法人導入率1位は「Microsoft Copilot」、しかし利用者の8割以上が「実務レベル不足」を指摘 - PR TIMES",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "com",
@@ -168,11 +160,11 @@
         "source": "googlenews",
         "title": "【新機能】広告リサーチ・AIツール「アド.com」、1枚の画像を複数パーツに分解して個別編集を可能にする「レイヤー編集」機能をリリース！ - PR TIMES",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "gemini",
@@ -183,11 +175,11 @@
         "source": "techcrunch",
         "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "chatgpt",
@@ -198,16 +190,16 @@
         "source": "techcrunch",
         "title": "Popular to-do app Things now works with ChatGPT and Claude",
         "score": 1,
-        "date": "2026-12-30"
+        "date": "2026-12-31"
       }
     ],
     "firstSeen": "2026-11-07",
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   {
     "toolSlug": "sora",
     "toolName": "Sora",
-    "buzzScore": 0.9,
+    "buzzScore": 0.8,
     "mentions": [
       {
         "source": "googlenews",
@@ -222,7 +214,7 @@
   {
     "toolSlug": "where",
     "toolName": "WHERE",
-    "buzzScore": 0.8,
+    "buzzScore": 0.7,
     "mentions": [
       {
         "source": "googlenews",
@@ -233,36 +225,5 @@
     ],
     "firstSeen": "2026-12-21",
     "lastSeen": "2026-12-29"
-  },
-  {
-    "toolSlug": "devin",
-    "toolName": "Devin",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "techcrunch",
-        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "score": 1,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-28"
-  },
-  {
-    "toolSlug": "plain",
-    "toolName": "Plain",
-    "buzzScore": 0.6,
-    "mentions": [
-      {
-        "source": "hackernews",
-        "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-        "url": "https://www.youtube.com/shorts/1iT2IlCkCE8",
-        "score": 4,
-        "date": "2026-12-28"
-      }
-    ],
-    "firstSeen": "2026-12-28",
-    "lastSeen": "2026-12-28"
   }
 ]

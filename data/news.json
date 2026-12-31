@@ -1,5 +1,14 @@
 [
   {
+    "id": "trending-claude-2026-12-31",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Request Your Claude Data",
+    "date": "2026-12-31",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2026-12-30",
     "type": "trending",
     "toolSlug": "claude",
@@ -465,33 +474,6 @@
     "title": "Plain が話題沸騰中（バズスコア: 8.2）",
     "summary": "hackernewsで注目: Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
     "date": "2026-12-02",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-claude-2026-12-01",
-    "type": "trending",
-    "toolSlug": "claude",
-    "title": "Claude が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: People report Claude sabotages any ML-related projects/tasks",
-    "date": "2026-12-01",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-gemini-2026-12-01",
-    "type": "trending",
-    "toolSlug": "gemini",
-    "title": "Gemini が話題沸騰中（バズスコア: 9）",
-    "summary": "hackernewsで注目: I built an LLM where Gemini 4 wrote the initial weights as code",
-    "date": "2026-12-01",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-12-01",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 8.6）",
-    "summary": "hackernewsで注目: Show HN: A GUI for polishing the text your coding agent writes",
-    "date": "2026-12-01",
     "source": "hackernews"
   }
 ]
