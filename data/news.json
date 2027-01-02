@@ -1,5 +1,23 @@
 [
   {
+    "id": "trending-claude-2027-01-02",
+    "type": "trending",
+    "toolSlug": "claude",
+    "title": "Claude が話題沸騰中（バズスコア: 10）",
+    "summary": "hackernewsで注目: Newer Claude seems more willing to implement user tracking",
+    "date": "2027-01-02",
+    "source": "hackernews"
+  },
+  {
+    "id": "trending-chatgpt-2027-01-02",
+    "type": "trending",
+    "toolSlug": "chatgpt",
+    "title": "ChatGPT が話題沸騰中（バズスコア: 8）",
+    "summary": "hackernewsで注目: ChatGPT Desktop uploads local code with training and analytics off",
+    "date": "2027-01-02",
+    "source": "hackernews"
+  },
+  {
     "id": "trending-claude-2027-01-01",
     "type": "trending",
     "toolSlug": "claude",
@@ -429,33 +447,6 @@
     "title": "Claude が話題沸騰中（バズスコア: 8.1）",
     "summary": "hackernewsで注目: Claude still falls for old jailbreak exploits",
     "date": "2026-12-04",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-agent-2026-12-03",
-    "type": "trending",
-    "toolSlug": "agent",
-    "title": "Agent が話題沸騰中（バズスコア: 10）",
-    "summary": "hackernewsで注目: Agent harnesses need their eBPF",
-    "date": "2026-12-03",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-factory-2026-12-03",
-    "type": "trending",
-    "toolSlug": "factory",
-    "title": "Factory が話題沸騰中（バズスコア: 8.4）",
-    "summary": "hackernewsで注目: The bitter lesson ate your AI factory",
-    "date": "2026-12-03",
-    "source": "hackernews"
-  },
-  {
-    "id": "trending-plain-2026-12-03",
-    "type": "trending",
-    "toolSlug": "plain",
-    "title": "Plain が話題沸騰中（バズスコア: 7.4）",
-    "summary": "hackernewsで注目: Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-    "date": "2026-12-03",
     "source": "hackernews"
   }
 ]
